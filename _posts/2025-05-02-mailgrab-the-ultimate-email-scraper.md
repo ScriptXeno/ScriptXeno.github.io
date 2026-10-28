@@ -248,3 +248,6 @@ Not at this time.
 
 **Q5: Can I contribute to MailGrab?**
 Yes! Fork it on GitHub and submit your pull requests.
+
+**Q6: Where can I see every version and release?**
+On the [MailGrab project page](https://ndcompany.in/open-source/mailgrab), which lists every release with its notes and explains how to use the tool responsibly.
