@@ -32,3 +32,6 @@ tools/blog-mcp/build/
 
 # Local-only scratch data, never pushed
 GA4_DATA_28_DAYS/
+
+# private analytics exports
+stats/

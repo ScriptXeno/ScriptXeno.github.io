@@ -9,6 +9,7 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-vs-claude-code-vs-opencode-images@main/2026-08-19-github-copilot-vs-claude-code-vs-opencode.webp
   alt: Price-scale comparison graphic for GitHub Copilot, Claude Code, and OpenCode
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 ## GitHub Copilot vs Claude Code vs OpenCode for Small Teams: Which Is Worth Paying For?
 

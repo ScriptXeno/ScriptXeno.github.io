@@ -11,7 +11,7 @@ image:
 twitter_embed: "true"
 category: [AI, Google]
 ---
-# Benchmark's Investment in Chinese AI Startup Manus Under U.S. Review
+## Benchmark's Investment in Chinese AI Startup Manus Under U.S. Review
 
 Benchmark, one of Silicon Valley's most prominent venture capital firms, led a $75 million funding round into Manus AI, a fast-growing startup in the AI agent space. According to [Semafor's original reporting](https://www.semafor.com/article/05/09/2025/us-treasury-examining-benchmark-capitals-ties-to-chinese-startup-manus-ai), the U.S. Treasury Department has opened a review to determine whether the investment complies with 2023 rules restricting American financial flows into Chinese technology ventures.
 

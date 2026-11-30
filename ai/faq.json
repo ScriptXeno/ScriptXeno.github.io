@@ -1,0 +1,15 @@
+---
+layout: null
+sitemap: false
+---
+{
+  "faqs": [
+    {"question": "What is ScriptXeno?", "answer": {{ site.description | strip | prepend: 'ScriptXeno is an independent blog with practical guides for developers and indie makers. ' | jsonify }}, "url": {{ '/' | absolute_url | jsonify }}},
+    {"question": "Who writes ScriptXeno?", "answer": "Nakshatra Ranjan Saha, online as oceanofanything. The About page lists his profiles.", "url": {{ '/about/' | absolute_url | jsonify }}},
+    {"question": "What topics does ScriptXeno cover?", "answer": "Four hubs: Claude Code and AI coding agents, open-source email outreach tools, self-hosted automation with n8n, and GitHub projects worth using.", "url": {{ '/claude-code/' | absolute_url | jsonify }}},
+    {"question": "What are the best open-source bulk email senders?", "answer": "ScriptXeno compares listmonk, BillionMail, Mautic, Keila, phpList and paid PHP options like Sendy and MailWizz by licence, GitHub stars and setup effort.", "url": {{ '/posts/best-bulk-email-sender-free/' | absolute_url | jsonify }}},
+    {"question": "Can Claude Code be used without a Claude Max subscription?", "answer": "Yes. Claude Code can point at other providers such as Opencode Zen or OpenCode Go, which are cheaper but not unlimited; the guide lists current limits and costs.", "url": {{ '/posts/claude-code-unlimited-opencode-zen/' | absolute_url | jsonify }}},
+    {"question": "Is MailGrab affiliated with ScriptXeno?", "answer": "Yes. MailGrab is an open-source email scraper built by the author of ScriptXeno, and posts that mention it say so.", "url": {{ '/posts/mailgrab-the-ultimate-email-scraper/' | absolute_url | jsonify }}},
+    {"question": "Can I write for ScriptXeno?", "answer": "Yes. Guest posts are accepted; the Write for us page explains the guidelines.", "url": {{ '/write-for-us/' | absolute_url | jsonify }}}
+  ]
+}

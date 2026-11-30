@@ -47,6 +47,17 @@ refactor: true
   {% endfor %}
 {% endif %}
 
+{% if paginator.page == 1 %}
+  <section class="home-intro px-xl-1 mt-4">
+    <h1 class="h3 mb-2">{{ site.title }}: {{ site.home_title }}</h1>
+    <p class="mb-2">{{ site.description }}</p>
+    <p class="mb-0">
+      Start with a topic:
+      {% assign hubs = site.tabs | where_exp: 't', 't.order <= 4' %}{% for hub in hubs %}<a href="{{ hub.url | relative_url }}">{{ hub.title }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+    </p>
+  </section>
+{% endif %}
+
 <div id="post-list" class="flex-grow-1 px-xl-1">
   {% for post in posts %}
     <article class="card-wrapper card">
@@ -87,7 +98,7 @@ refactor: true
 
         <div class="col-md-{{ card_body_col }}">
           <div class="card-body d-flex flex-column">
-            <h1 class="card-title my-2 mt-md-0">{{ post.title }}</h1>
+            <h2 class="card-title my-2 mt-md-0">{{ post.title }}</h2>
 
             <div class="card-text content mt-0 mb-3">
               <p>{% include post-description.html %}</p>

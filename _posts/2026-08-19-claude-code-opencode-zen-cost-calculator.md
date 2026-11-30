@@ -9,6 +9,7 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-claude-code-opencode-zen-cost-calculator-images@main/2026-08-19-claude-code-opencode-zen-cost-calculator.webp
   alt: A cost comparison graphic contrasting Claude Max's flat monthly subscription with Opencode Zen's pay-as-you-go pricing that increases with usage.
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 ## Claude Code + Opencode Zen Real-World Cost Calculator: What You'll Actually Pay
 

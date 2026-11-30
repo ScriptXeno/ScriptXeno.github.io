@@ -1,5 +1,5 @@
 ---
-title: "OpenCode: The Open Source AI Agent Transforming Software Development in 2026"
+title: "OpenCode: The Open Source AI Agent Transforming Software Development"
 description: Discover OpenCode, the open-source AI coding agent competing with Claude Code, Cursor, and Copilot. Explore features, architecture, real-world use cases, user experiences, case studies, and expert analysis.
 author: oceanofanything
 date: 2026-06-13
@@ -9,6 +9,7 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-13-opencode-open-source-ai-agent@main/2026-06-13-opencode-open-source-ai-agent.webp
   alt: Among the most talked-about tools in this category is OpenCode.
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 
 ## OpenCode: The Open Source AI Agent Transforming Software Development

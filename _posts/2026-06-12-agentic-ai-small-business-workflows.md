@@ -1,5 +1,5 @@
 ---
-title: "Beyond Chatbots: Implementing Agentic AI in Your Small Business Workflow (2026 Guide)"
+title: "Beyond Chatbots: Implementing Agentic AI in Your Small Business Workflow"
 description: Learn how Agentic AI is transforming small business workflows in 2026. Discover practical use cases, implementation strategies, tools, and real-world benefits beyond traditional AI chatbots.
 author: oceanofanything
 date: 2026-06-12
@@ -146,7 +146,7 @@ Marketing is one of the strongest applications of Agentic AI.
 
 An AI marketing agent can:
 
-* [Research](https://scriptxeno.github.io/tags/ai-research/) keywords
+* Research keywords
 * Analyze competitors
 * Create content briefs
 * Generate blog posts
@@ -420,7 +420,7 @@ Begin with a single workflow, define measurable objectives, integrate key system
 
 ---
 
-# Conclusion
+## Conclusion
 
 Agentic AI represents a major shift from conversational AI toward outcome-driven automation.
 

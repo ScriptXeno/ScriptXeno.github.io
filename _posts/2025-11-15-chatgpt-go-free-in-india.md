@@ -1,5 +1,5 @@
 ---
-title: ChatGPT Go free in India (2025) — How to claim 12 months, features & FAQ
+title: "ChatGPT Go Free in India: How to Claim 12 Months, Features and FAQ"
 description: OpenAI is offering ChatGPT Go free for 12 months to eligible users in India (started Nov 4, 2025). Step-by-step redemption, features (GPT-5, image generation, custom GPTs), eligibility, caveats and tips to get the most from the offer.
 author: oceanofanything
 date: 2025-11-15
@@ -11,7 +11,7 @@ image:
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 
-# Introduction — what happened and why it matters
+## Introduction — what happened and why it matters
 
 In early November 2025, OpenAI made a big move for the Indian market: the company announced a limited-time promotion granting eligible users in India **12 months of ChatGPT Go for free**. This marks one of the largest country-specific promotions from OpenAI to date and is aimed at accelerating adoption in one of the company’s fastest-growing markets. The offer unlocks ChatGPT Go features — including access to GPT-5, enhanced image generation and higher usage limits — without the usual monthly fee for a full year. ([OpenAI Help Center][1])
 
@@ -117,12 +117,12 @@ A: OpenAI indicated web and Android redemption was available first; Apple App St
 
 OpenAI release notes and help pages on the ChatGPT Go promotion; Reuters coverage on ChatGPT Go India launch; reporting and step-by-step guides from The Times of India, Indian Express, NDTV, Mint and India Today. Key sources used above: OpenAI help/release pages, Reuters, Indian Express, Times of India, NDTV and Mint. ([OpenAI Help Center][1])
 
-[1]: https://help.openai.com/en/articles/6825453-chatgpt-release-notes?utm_source=chatgpt.com "ChatGPT — Release Notes"
-[2]: https://indianexpress.com/article/technology/artificial-intelligence/openai-offers-1-year-free-chatgpt-go-access-in-india-starting-november-4-10331315/?utm_source=chatgpt.com "OpenAI offers 1-year free ChatGPT Go access in India ..."
-[3]: https://help.openai.com/en/articles/11989085-what-is-chatgpt-go?utm_source=chatgpt.com "What is ChatGPT Go?"
-[4]: https://timesofindia.indiatimes.com/technology/tech-news/chatgpt-go-subscription-now-free-for-12-months-in-india-complete-guide-on-features-and-how-to-get-the-deal/articleshow/125076755.cms?utm_source=chatgpt.com "ChatGPT Go subscription now free for 12 months in India"
-[5]: https://www.reuters.com/world/india/openai-rolls-out-cheapest-chatgpt-plan-46-india-chase-growth-2025-08-19/?utm_source=chatgpt.com "OpenAI rolls out cheapest ChatGPT plan at $4.6 in India to chase growth"
-[6]: https://www.livemint.com/technology/tech-news/openai-offers-chatgpt-go-free-for-one-year-what-it-offers-and-how-to-activate-your-plan-11762223107562.html?utm_source=chatgpt.com "ChatGPT Go now free for one year: What it offers and how to ..."
-[7]: https://indianexpress.com/article/technology/artificial-intelligence/chatgpt-go-free-offer-india-benefits-terms-availability-10344967/?utm_source=chatgpt.com "ChatGPT Go is free for 12 months: Here's how to claim it"
-[8]: https://www.livemint.com/technology/tech-news/chatgpt-go-is-now-free-in-india-here-s-what-happens-if-you-already-paid-for-the-plan-11762246232596.html?utm_source=chatgpt.com "ChatGPT Go is now free in India: here's what happens if ... - Mint"
-[9]: https://www.reuters.com/world/india/indias-reliance-jio-users-get-18-month-free-access-googles-gemini-ai-pro-2025-10-30/?utm_source=chatgpt.com "India's Reliance Jio users to get 18-month free access to Google's Gemini Pro in broader AI push"
+[1]: https://help.openai.com/en/articles/6825453-chatgpt-release-notes "ChatGPT — Release Notes"
+[2]: https://indianexpress.com/article/technology/artificial-intelligence/openai-offers-1-year-free-chatgpt-go-access-in-india-starting-november-4-10331315/ "OpenAI offers 1-year free ChatGPT Go access in India ..."
+[3]: https://help.openai.com/en/articles/11989085-what-is-chatgpt-go "What is ChatGPT Go?"
+[4]: https://timesofindia.indiatimes.com/technology/tech-news/chatgpt-go-subscription-now-free-for-12-months-in-india-complete-guide-on-features-and-how-to-get-the-deal/articleshow/125076755.cms "ChatGPT Go subscription now free for 12 months in India"
+[5]: https://www.reuters.com/world/india/openai-rolls-out-cheapest-chatgpt-plan-46-india-chase-growth-2025-08-19/ "OpenAI rolls out cheapest ChatGPT plan at $4.6 in India to chase growth"
+[6]: https://www.livemint.com/technology/tech-news/openai-offers-chatgpt-go-free-for-one-year-what-it-offers-and-how-to-activate-your-plan-11762223107562.html "ChatGPT Go now free for one year: What it offers and how to ..."
+[7]: https://indianexpress.com/article/technology/artificial-intelligence/chatgpt-go-free-offer-india-benefits-terms-availability-10344967/ "ChatGPT Go is free for 12 months: Here's how to claim it"
+[8]: https://www.livemint.com/technology/tech-news/chatgpt-go-is-now-free-in-india-here-s-what-happens-if-you-already-paid-for-the-plan-11762246232596.html "ChatGPT Go is now free in India: here's what happens if ... - Mint"
+[9]: https://www.reuters.com/world/india/indias-reliance-jio-users-get-18-month-free-access-googles-gemini-ai-pro-2025-10-30/ "India's Reliance Jio users to get 18-month free access to Google's Gemini Pro in broader AI push"

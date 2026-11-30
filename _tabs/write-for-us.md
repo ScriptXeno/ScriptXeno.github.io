@@ -8,7 +8,7 @@ image:
   path: /assets/logo/logo.png
   alt: ScriptXeno logo
 icon: fas fa-pen-nib
-order: 3
+order: 7
 ---
 
 ## Share Your Knowledge with ScriptXeno

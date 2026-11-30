@@ -10,8 +10,10 @@ image:
   alt: Rising Cigarette Prices in India Causes and Economic Impacts
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
+noindex: true
+sitemap: false
 ---
-# Rising Cigarette Prices in India: Causes and Economic Impacts
+## Rising Cigarette Prices in India: Causes and Economic Impacts
 
 In late 2025 India's Parliament approved a major tax overhaul on tobacco, driving cigarette prices sharply higher. Under the new rules (effective Feb. 1, 2026) a value-based excise duty of ₹2,050-8,500 per 1,000 sticks will be levied in addition to the existing 28% GST. In effect this raises the total tax incidence on cigarettes from roughly 50-55% to about 60-70% of retail price[\[1\]](https://timesofindia.indiatimes.com/business/india-business/cigarette-tax-hike-experts-warn-of-surge-in-illicit-trade-fear-major-revenue-losses-for-government/articleshow/126334324.cms#:~:text=A%20sharp%20increase%20in%20taxes,move%20marks%20a%20transition%20from)[\[2\]](https://au.investing.com/news/stock-market-news/itc-downgraded-as-indias-cigarette-tax-hike-threatens-volumes-earnings-4188411#:~:text=Under%20the%20revised%20framework%2C%20specific,existing%20GST%20compensation%20cess%20structure). Finance Minister Nirmala Sitharaman framed the move as a deliberate discouragement of smoking: "Certainly we don't want cigarettes to become affordable," she told Parliament[\[3\]](https://www.reuters.com/world/india/indias-parliament-approves-law-that-could-raise-taxes-cigarettes-2025-12-03/#:~:text=,parliament%27s%20approval%20for%20the%20measure). Indeed, total taxes on Indian cigarettes now cover only about 53% of retail price - well below the 75% benchmark recommended by the WHO for effective tobacco control[\[4\]](https://www.reuters.com/world/india/indias-parliament-approves-law-that-could-raise-taxes-cigarettes-2025-12-03/#:~:text=Total%20taxes%20on%20cigarettes%20in,not%20increased%2C%20she%20added%2C%20citing). The new law aligns India more closely with global best practices, while also boosting government revenue (see Table 1).
 

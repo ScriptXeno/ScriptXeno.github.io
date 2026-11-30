@@ -1,5 +1,5 @@
 ---
-title: "OpenClaw AI: The Autonomous AI Agent That Automates Your Life (Full 2026 Guide)"
+title: "OpenClaw AI: The Autonomous AI Agent That Automates Your Life"
 description: Discover OpenClaw AI, the autonomous AI agent that runs tasks locally. Features, use cases, security risks, and future potential explained.
 author: oceanofanything
 date: 2026-02-16
@@ -9,8 +9,9 @@ image:
   path: https://oceanofanything.github.io/scriptxeno-images-2-17-26/2026-02-16-openclaw-ai-agent-automates-everything-for-free.webp
   alt: OpenClaw AI - The Autonomous AI That *Actually Does Things
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: github-projects
 ---
-# 🔥 OpenClaw AI: The Autonomous AI That *Actually Does Things*
+## 🔥 OpenClaw AI: The Autonomous AI That *Actually Does Things*
 
 Artificial Intelligence has leapt from chat-only assistants (those that *talk*) to autonomous agents that *act* — working independently on behalf of the user. At the forefront of this shift is **OpenClaw AI**, an open-source autonomous AI assistant that’s rapidly gaining attention from developers, power users, tech journalists, and cybersecurity experts alike.
 
@@ -204,16 +205,16 @@ In a landscape where AI is moving from reactive tools to proactive agents, **Ope
 
 ---
 
-[1]: https://en.wikipedia.org/wiki/OpenClaw?utm_source=chatgpt.com "OpenClaw"
-[2]: https://openclaw.ai/?utm_source=chatgpt.com "OpenClaw — Personal AI Assistant"
-[3]: https://www.deeplearning.ai/the-batch/issue-339/?utm_source=chatgpt.com "OpenClaw Runs Amok, Kimi's Open Model, Ministral ..."
-[4]: https://milvus.io/blog/openclaw-formerly-clawdbot-moltbot-explained-a-complete-guide-to-the-autonomous-ai-agent.md?utm_source=chatgpt.com "What Is OpenClaw? Complete Guide to the Open-Source ..."
-[5]: https://github.com/VoltAgent/awesome-openclaw-skills?utm_source=chatgpt.com "VoltAgent/awesome-openclaw-skills"
-[6]: https://www.linkedin.com/posts/samanyougarg_something-wild-just-happened-in-ai-this-week-activity-7423624907072348160-m5ZI?utm_source=chatgpt.com "OpenClaw AI Project Hits 100k GitHub Stars ..."
-[7]: https://www.theverge.com/news/874011/openclaw-ai-skill-clawhub-extensions-security-nightmare?utm_source=chatgpt.com "OpenClaw's AI 'skill' extensions are a security nightmare"
-[8]: https://www.aftonbladet.se/nyheter/a/XMqjRo/it-experten-om-openclaw-extremt-imponerande-anvand-den-inte?utm_source=chatgpt.com "Expertens dom om OpenClaw: \"Extremt imponerande - använd den inte\""
-[9]: https://www.sophos.com/en-us/blog/the-openclaw-experiment-is-a-warning-shot-for-enterprise-ai-security?utm_source=chatgpt.com "The OpenClaw experiment is a warning shot for enterprise AI security | SOPHOS"
-[10]: https://arxiv.org/abs/2602.02625?utm_source=chatgpt.com "OpenClaw Agents on Moltbook: Risky Instruction Sharing and Norm Enforcement in an Agent-Only Social Network"
-[11]: https://arxiv.org/abs/2602.08412?utm_source=chatgpt.com "From Assistant to Double Agent: Formalizing and Benchmarking Attacks on OpenClaw for Personalized Local AI Agent"
-[12]: https://arxiv.org/abs/2602.07432?utm_source=chatgpt.com "The Moltbook Illusion: Separating Human Influence from Emergent Behavior in AI Agent Societies"
-[13]: https://timesofindia.indiatimes.com/technology/tech-news/chinas-baidu-adds-ai-agent-in-search-app-for-700-million-users-that-companies-in-korea-have-restricted-and-security-companies-are-warning-users-about/articleshow/128320638.cms?utm_source=chatgpt.com "China's Baidu adds AI Agent in Search app for 700 million users that companies in Korea have 'restricted' and security companies are warning users about"
+[1]: https://en.wikipedia.org/wiki/OpenClaw "OpenClaw"
+[2]: https://openclaw.ai/ "OpenClaw — Personal AI Assistant"
+[3]: https://www.deeplearning.ai/the-batch/issue-339/ "OpenClaw Runs Amok, Kimi's Open Model, Ministral ..."
+[4]: https://milvus.io/blog/openclaw-formerly-clawdbot-moltbot-explained-a-complete-guide-to-the-autonomous-ai-agent.md "What Is OpenClaw? Complete Guide to the Open-Source ..."
+[5]: https://github.com/VoltAgent/awesome-openclaw-skills "VoltAgent/awesome-openclaw-skills"
+[6]: https://www.linkedin.com/posts/samanyougarg_something-wild-just-happened-in-ai-this-week-activity-7423624907072348160-m5ZI "OpenClaw AI Project Hits 100k GitHub Stars ..."
+[7]: https://www.theverge.com/news/874011/openclaw-ai-skill-clawhub-extensions-security-nightmare "OpenClaw's AI 'skill' extensions are a security nightmare"
+[8]: https://www.aftonbladet.se/nyheter/a/XMqjRo/it-experten-om-openclaw-extremt-imponerande-anvand-den-inte "Expertens dom om OpenClaw: \"Extremt imponerande - använd den inte\""
+[9]: https://www.sophos.com/en-us/blog/the-openclaw-experiment-is-a-warning-shot-for-enterprise-ai-security "The OpenClaw experiment is a warning shot for enterprise AI security | SOPHOS"
+[10]: https://arxiv.org/abs/2602.02625 "OpenClaw Agents on Moltbook: Risky Instruction Sharing and Norm Enforcement in an Agent-Only Social Network"
+[11]: https://arxiv.org/abs/2602.08412 "From Assistant to Double Agent: Formalizing and Benchmarking Attacks on OpenClaw for Personalized Local AI Agent"
+[12]: https://arxiv.org/abs/2602.07432 "The Moltbook Illusion: Separating Human Influence from Emergent Behavior in AI Agent Societies"
+[13]: https://timesofindia.indiatimes.com/technology/tech-news/chinas-baidu-adds-ai-agent-in-search-app-for-700-million-users-that-companies-in-korea-have-restricted-and-security-companies-are-warning-users-about/articleshow/128320638.cms "China's Baidu adds AI Agent in Search app for 700 million users that companies in Korea have 'restricted' and security companies are warning users about"

@@ -5,5 +5,5 @@ description: "A Complete List of Categories for All Posts on ScriptXeno. Browse 
 permalink: /categories/
 author: oceanofanything
 icon: fas fa-stream
-order: 1
+order: 5
 ---

@@ -9,9 +9,11 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-day-2-images@main/1.webp
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
   alt: "Operation Sindoor Day 2: Tensions Escalate Between India and Pakistan"
+noindex: true
+sitemap: false
 ---
 
-# **Operation Sindoor Day 2: Tensions Escalate Between India and Pakistan**
+## **Operation Sindoor Day 2: Tensions Escalate Between India and Pakistan**
 
 Operation Sindoor, India’s military response to Pakistan’s provocations, has entered its second day, with tensions intensifying between the two nations. India’s airstrikes on key Pakistani military installations, coupled with an increased military presence along the border, have escalated the conflict. Pakistan has condemned the strikes, calling them an act of aggression, while India maintains that the operation is a defensive measure to safeguard its sovereignty. 
 

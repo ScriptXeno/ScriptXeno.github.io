@@ -1,0 +1,23 @@
+---
+layout: null
+sitemap: false
+---
+# ai.txt for {{ site.url }}
+# How AI systems may use this site. Crawler access rules live in /robots.txt.
+
+User-Agent: *
+Allow: /
+
+# Search, answers and citations: allowed. Please cite the post URL and "ScriptXeno".
+# Training: allowed.
+# Disallowed: none.
+
+Site: {{ site.title }}
+Description: {{ site.description | strip }}
+Author: Nakshatra Ranjan Saha (oceanofanything)
+Topics: Claude Code and AI coding agents; open-source email outreach tools; self-hosted automation with n8n; GitHub project reviews
+Index: {{ '/llms.txt' | absolute_url }}
+Full-Text: {{ '/llms-full.txt' | absolute_url }}
+Summary: {{ '/ai/summary.json' | absolute_url }}
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+Feed: {{ '/feed.xml' | absolute_url }}

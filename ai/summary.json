@@ -1,0 +1,22 @@
+---
+layout: null
+sitemap: false
+---
+{
+  "name": {{ site.title | jsonify }},
+  "description": {{ site.description | strip | jsonify }},
+  "url": {{ site.url | append: '/' | jsonify }},
+  "author": {"name": "Nakshatra Ranjan Saha", "alternateName": "oceanofanything", "url": {{ '/about/' | absolute_url | jsonify }}},
+  "language": "en",
+  "topics": [
+    {%- assign hubs = site.tabs | where_exp: 't', 't.order <= 4' -%}
+    {%- for hub in hubs %}
+    {"name": {{ hub.title | jsonify }}, "url": {{ hub.url | absolute_url | jsonify }}, "description": {{ hub.description | jsonify }}}{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ],
+  "postCount": {{ site.posts | where_exp: 'p', 'p.noindex != true' | size }},
+  "llms": {{ '/llms.txt' | absolute_url | jsonify }},
+  "llmsFull": {{ '/llms-full.txt' | absolute_url | jsonify }},
+  "feed": {{ '/feed.xml' | absolute_url | jsonify }},
+  "lastModified": {{ site.time | date: '%Y-%m-%d' | jsonify }}
+}

@@ -9,9 +9,11 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-06-secret-ai-model-crushed-dall-e-images@main/1.webp
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
   alt: "Recraft AI"
+noindex: true
+sitemap: false
 ---
 
-# **The Secret AI Model That Quietly Crushed DALL·E and Midjourney — Now Backed With \$30M**
+## **The Secret AI Model That Quietly Crushed DALL·E and Midjourney — Now Backed With \$30M**
 
 Meet **Recraft**, the stealthy AI powerhouse that’s redefining the future of visual design—quietly outclassing giants like DALL·E and Midjourney with its precision-driven, brand-focused model, *red\_panda*. Now backed by \$30 million in funding and led by visionary founder Anna Veronika Dorogush, Recraft is setting a new standard for AI-generated imagery, blending cutting-edge technology with real-world branding needs—making it the next big disruptor in the world of creative AI.
 

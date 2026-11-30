@@ -6,7 +6,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta
     name="viewport"
-    content="width=device-width, user-scalable=no initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
+    content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
   >
 
   {%- capture seo_tags -%}
@@ -49,6 +49,12 @@
   {% endif %}
 
   {{ seo_tags }}
+
+  {% if page.noindex %}
+    <!-- Off-niche, dated or duplicate post kept for readers but kept out of search
+         (front matter `noindex: true`; `sitemap: false` drops it from sitemap.xml). -->
+    <meta name="robots" content="noindex, follow">
+  {% endif %}
 
   {% if page.layout == 'tag' or page.layout == 'category' %}
     {% if page.posts.size < 5 %}
@@ -116,10 +122,11 @@
   {% endif %}
 
   <title>
-    {%- unless page.layout == 'home' -%}
-      {{ page.title | append: ' | ' }}
-    {%- endunless -%}
-    {{ site.title }}
+    {%- if page.layout == 'home' -%}
+      {{ site.title }}{% if paginator.page > 1 %} | Page {{ paginator.page }}{% else %}: {{ site.home_title }}{% endif %}
+    {%- else -%}
+      {{ page.title | append: ' | ' }}{{ site.title }}
+    {%- endif -%}
   </title>
 
   {% include_cached favicons.html %}
@@ -157,10 +164,6 @@
 
   {% if site.toc and page.toc %}
     <link rel="stylesheet" href="{{ site.data.origin[type].toc.css | relative_url }}">
-  {% endif %}
-
-  {% if page.layout == 'post' or page.layout == 'page' or page.layout == 'home' %}
-    <link rel="stylesheet" href="{{ site.data.origin[type]['lazy-polyfill'].css | relative_url }}">
   {% endif %}
 
   {% if page.layout == 'page' or page.layout == 'post' %}

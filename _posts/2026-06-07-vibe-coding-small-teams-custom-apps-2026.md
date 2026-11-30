@@ -1,5 +1,5 @@
 ---
-title: "The Rise of Vibe Coding in 2026: How Small Teams Build Custom Apps for 70% Less"
+title: "The Rise of Vibe Coding: How Small Teams Build Custom Apps for 70% Less"
 description: "Discover how vibe coding and no-code platforms are helping small businesses build custom software faster while cutting development costs by up to 70% in 2026."
 author: oceanofanything
 date: 2026-06-07

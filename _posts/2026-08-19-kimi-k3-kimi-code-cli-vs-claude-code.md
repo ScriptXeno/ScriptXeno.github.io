@@ -9,6 +9,7 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-kimi-k3-kimi-code-cli-vs-claude-code-images@main/2026-08-19-kimi-k3-kimi-code-cli-vs-claude-code.webp
   alt: Price comparison bar chart showing Kimi K3's lower per-million-token cost against Claude
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 ## Kimi K3 and Kimi Code CLI: Is Moonshot's Free Coding Agent Worth a Look
 

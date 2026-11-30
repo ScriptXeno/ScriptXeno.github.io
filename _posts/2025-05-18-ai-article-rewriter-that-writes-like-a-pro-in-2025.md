@@ -9,6 +9,8 @@ image:
   path: https://oceanofanything.github.io/ai-human-like-article-rewriter/images/ai-human-like-article-rewriter.webp
   alt: AI Human-Like Article Rewriter Banner
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+noindex: true
+sitemap: false
 ---
 
 ## **What If AI Could Write Like Humans?**

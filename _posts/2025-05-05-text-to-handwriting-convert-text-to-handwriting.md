@@ -9,9 +9,11 @@ image:
   path: https://oceanofanything.github.io/text-to-handwriting/images/text-to-handwriting.webp
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
   alt: "Text to Handwriting Tool"
+noindex: true
+sitemap: false
 ---
 
-# Text-to-Handwriting Tool: Convert Typed Text to Realistic Handwriting for Assignments
+## Text-to-Handwriting Tool: Convert Typed Text to Realistic Handwriting for Assignments
 
 Tired of spending hours manually writing assignments just to make them look handwritten—and struggling to find a free, reliable tool to do it for you? The **Text-to-Handwriting Tool** solves that exact problem by instantly converting your typed text into ultra-realistic handwriting, completely free of charge. 
 

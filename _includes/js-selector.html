@@ -7,7 +7,7 @@
 <!-- layout specified -->
 
 {% if page.layout == 'post' or page.layout == 'page' or page.layout == 'home' %}
-  {% assign urls = urls | append: ',' | append: site.data.origin[type]['lazy-polyfill'].js %}
+  {%- comment -%} loading-attribute polyfill removed: native loading="lazy" is supported by all current browsers {%- endcomment -%}
 
   {% unless page.layout == 'home' %}
     <!-- image lazy-loading & popup & clipboard -->

@@ -10,9 +10,11 @@ image:
   alt: Operation Sindoor
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 permalink: /operation-sindoor-7th-may/
+noindex: true
+sitemap: false
 ---
 
-# Operation Sindoor: India’s Precision Strikes on Terror Camps After Pahalgam Attack
+## Operation Sindoor: India’s Precision Strikes on Terror Camps After Pahalgam Attack
 
 India's military has launched **Operation Sindoor** — a series of precision strikes on terrorist camps across Pakistan and Pakistan-administered Kashmir. The operation is a direct response to the **Pahalgam terror attack**, where 25 Indian civilians and one Nepali tourist lost their lives.
 

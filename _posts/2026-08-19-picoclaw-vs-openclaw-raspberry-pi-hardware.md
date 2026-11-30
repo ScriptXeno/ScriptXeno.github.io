@@ -10,6 +10,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-picoclaw-vs-openclaw-raspberry-pi-hardware-images@main/thumb-800w.webp
   alt: Hardware cost comparison graphic for PicoClaw versus OpenClaw on a Raspberry Pi
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: self-hosted-automation
 ---
 ## Self-Hosting an AI Agent on $10 Hardware: PicoClaw vs OpenClaw on a Raspberry Pi
 

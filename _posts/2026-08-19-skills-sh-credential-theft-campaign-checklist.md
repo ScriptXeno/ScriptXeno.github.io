@@ -10,6 +10,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-skills-sh-credential-theft-campaign-checklist-images@main/thumb-800w.webp
   alt: A puzzle-piece skill icon with a key being extracted into an open padlock, labeled 1.7 million installs
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 ## The skills.sh Credential Theft Campaign: What to Check on Your Machine Right Now
 

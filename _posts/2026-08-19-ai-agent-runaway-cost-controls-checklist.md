@@ -9,6 +9,7 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-agent-runaway-cost-controls-checklist-images@main/2026-08-19-ai-agent-runaway-cost-controls-checklist.webp
   alt: A cost line chart spiking upward off the frame, with a limit marker placed before the spike begins
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 ## Quick answer
 

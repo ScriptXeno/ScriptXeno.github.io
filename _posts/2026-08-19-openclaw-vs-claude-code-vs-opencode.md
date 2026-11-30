@@ -10,6 +10,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-vs-claude-code-vs-opencode-images@main/thumb-800w.webp
   alt: Three-column comparison graphic for OpenClaw, Claude Code, and OpenCode
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 ## OpenClaw vs Claude Code vs OpenCode: Which Should Actually Run Your Workflow?
 

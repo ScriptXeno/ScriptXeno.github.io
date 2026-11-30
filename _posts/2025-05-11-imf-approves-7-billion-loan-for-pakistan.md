@@ -8,9 +8,11 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-11-imf-approves-7-billion-loan-for-pakistan-images@main/1.webp
   alt: IMF approves $7 billion loan to Pakistan amid economic stabilization efforts
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+noindex: true
+sitemap: false
 ---
 
-# **IMF Approves $1.4 Billion Climate Resilience Loan for Pakistan and Releases $1 Billion in Support**
+## **IMF Approves $1.4 Billion Climate Resilience Loan for Pakistan and Releases $1 Billion in Support**
 
 The International Monetary Fund (IMF) has officially approved a fresh **$1.4 billion climate resilience loan** to Pakistan while simultaneously **releasing $1 billion in support** as part of an ongoing **$7 billion economic reform program**. This move comes amidst global financial uncertainty and heightened geopolitical tensions in South Asia.
 

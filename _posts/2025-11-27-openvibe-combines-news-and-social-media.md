@@ -10,9 +10,11 @@ image:
   alt: Openvibe Combines News and Social Media in One App
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
+noindex: true
+sitemap: false
 ---
 
-# **Openvibe Now Combines News, Blogs & Social Media in One App**
+## **Openvibe Now Combines News, Blogs & Social Media in One App**
 
 Openvibe, the app known for bringing open social networks like **Bluesky**, **Mastodon**, **Threads**, and **Nostr** together, has now taken a major step forward. The platform has introduced **RSS support**, allowing users to follow news websites, blogs, and content feeds right alongside their social streams.
 

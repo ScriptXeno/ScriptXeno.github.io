@@ -10,9 +10,11 @@ image:
   alt: Apple may increase iPhone prices in 2025 due to tariffs and new features
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
+noindex: true
+sitemap: false
 ---
 
-# **Apple's Upcoming iPhones May Get a Price Hike Amid Tariff Pressures and New Features**
+## **Apple's Upcoming iPhones May Get a Price Hike Amid Tariff Pressures and New Features**
 
 Apple is reportedly gearing up to raise prices for its upcoming iPhone lineup expected to launch this fall. While the tech giant hasn’t officially commented, sources cited by *The Wall Street Journal* suggest Apple is tactically distancing the price increase from the ongoing U.S.-China tariff tension, instead attributing it to advanced features and cutting-edge designs.
 
@@ -40,13 +42,13 @@ Apple is expected to raise iPhone prices in 2025, likely tying the increase to d
 
 ### 🔗 **Related Links**
 
-- [The Wall Street Journal](https://shrinkme.ink/7GBH)
-- [Bloomberg](https://shrinkme.ink/4fOgdO)
-- [Apple Insider](https://shrinkme.ink/v5fxb5O)
-- [TechCrunch](https://shrinkme.ink/O90j4Z9)
-- [MacRumors](https://shrinkme.ink/Q7LLp)
-- [The Verge](https://shrinkme.ink/JA109q)
-- [CNET](https://shrinkme.ink/bjyIRts)
-- [Engadget](https://shrinkme.ink/qG32hz7C)
-- [Gizmodo](https://shrinkme.ink/JetbrUHW)
-- [9to5Mac](https://shrinkme.ink/ifkIfmAX)
+- [The Wall Street Journal](https://www.wsj.com/)
+- [Bloomberg](https://www.bloomberg.com/)
+- [Apple Insider](https://appleinsider.com/)
+- [TechCrunch](https://techcrunch.com/)
+- [MacRumors](https://www.macrumors.com/)
+- [The Verge](https://www.theverge.com/)
+- [CNET](https://www.cnet.com/)
+- [Engadget](https://www.engadget.com/)
+- [Gizmodo](https://gizmodo.com/)
+- [9to5Mac](https://9to5mac.com/)

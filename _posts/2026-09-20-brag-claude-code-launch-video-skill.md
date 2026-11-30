@@ -9,6 +9,7 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-brag-claude-code-launch-video-skill-images@main/2026-09-20-brag-claude-code-launch-video-skill.webp
   alt: Hand-drawn poster illustration of a person with a red retro TV/camera for a head, screen showing a play button, headline reading Your Project Just Shipped, Now Let It Brag
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 **TL;DR**
 - `/brag` is a Claude Code Agent Skill that turns a finished project into a 20-second launch video — one command, no video editor required.
@@ -30,7 +31,7 @@ Two flags round out the surface area. Voiceover is off by default — when you w
 
 ## The Clever Part: One Skill Directory, Four Agent Homes
 
-The more interesting engineering story here isn't the video output — it's distribution. Every AI coding agent that supports "skills" looks for them in its own directory convention: Claude Code checks `.claude/skills/`, opencode checks `.opencode/skills/`, and so on. Normally that means a skill author either picks one agent and ignores the rest, or maintains near-duplicate copies of the same instructions in multiple folders.
+The more interesting engineering story here isn't the video output — it's distribution. Every AI coding agent that supports "skills" looks for them in its own directory convention: Claude Code checks `.claude/skills/`, [opencode](/posts/opencode-open-source-ai-agent/) checks `.opencode/skills/`, and so on. Normally that means a skill author either picks one agent and ignores the rest, or maintains near-duplicate copies of the same instructions in multiple folders.
 
 `/brag` sidesteps this with git symlinks. There's exactly one real directory, `skills/brag/`, and `.claude/skills/brag/`, `.agents/skills/brag/`, and `.opencode/skills/brag/` are all symlinks pointing back to it — confirmed by pulling the repo's [raw git tree via the GitHub API](https://api.github.com/repos/latent-spaces/brag/git/trees/main) and seeing those paths listed as mode-`120000` (symlink) blobs, not real directories. Clone the repo, and whichever agent you're using finds the skill sitting right where it expects, because as far as the filesystem is concerned, it is.
 
@@ -44,7 +45,7 @@ Beyond the symlinks, `/brag` is also installable the more conventional way: thro
 
 ## What the GitHub Numbers Actually Say
 
-As of September 20, 2026, `/brag` sits at roughly 5,954 stars, 373 forks, 23 watchers, and 8 "open issues" on a repo created June 16, 2026 — about three months old. That last number is worth pulling apart before you repeat it, because GitHub's `open_issues_count` field silently bundles issues and pull requests together. The real breakdown is 2 open issues and 6 open PRs. One of the two issues is pure praise with nothing actionable in it ([#17](https://github.com/latent-spaces/brag/issues/17): "this is the best repo i have ever seen"); the other is a real, still-open feature request for PR-scoped demo videos ([#23](https://github.com/latent-spaces/brag/issues/23)).
+As of September 20, 2026, `/brag` sits at roughly 5,954 stars, 373 forks, 23 watchers, and 8 "open issues" on a repo created June 16, 2026 — about three months old. That last number is worth pulling apart before you repeat it, because GitHub's `open_issues_count` field silently bundles issues and pull requests together. The real breakdown is 2 open issues and 6 open PRs. One of the two issues is pure praise with nothing actionable in it ([#17](https://github.com/latent-spaces/brag/issues/17): "this is the best repo i have ever seen"); the other is a real, still-open feature request for PR-scoped demo videos ([#23](https://github.com/latent-spaces/brag/issues/23)). We read repo numbers the same way in our [Google Maps Scraper Kit review](/posts/google-maps-scraper-kit-claude-code-review/), another Claude Code project where the headline counts hid a more useful split.
 
 Here's that split as a chart, since it's a clean, real, traceable distinction rather than a raw headline number:
 
@@ -109,6 +110,8 @@ One more thing worth flagging so search and your own memory don't conflate two u
 `/brag` reads as early and small but real — a different pattern than the "significant tool with a hype gap" ScriptXeno found when we dug into the larger HyperFrames project itself. It's genuinely useful and narrowly differentiated rather than a novelty wrapper: the "thin on purpose" architecture is backed by a maintainer who has actually turned down a 10,400-line rewrite and a sibling-command proposal specifically to preserve it, and the cross-agent symlink distribution is a legitimately clever piece of engineering that goes further than any competitor's packaging in this space. The Hyperframes dependency is a real structural risk, not a criticism invented by skeptics — the project has no independent value without it, and that's worth saying plainly rather than softening.
 
 Community engagement so far looks organic rather than manufactured: bug reports fixed within a day, unsolicited feature PRs from people actually building on it (even the ones that got declined), an accidental corporate-fork data point from Simform, and three weeks of documented star growth in early independent press. But broad discourse is thin, and for a six-thousand-star, three-month-old repo, that's expected rather than damning — no Reddit or Hacker News thread, no Product Hunt listing, no creator announcement post, no long-form review anywhere. Worth watching, not yet worth calling either a breakout hit or a thin gimmick.
+
+If you are still choosing the agent to run skills like this in, our [Cursor vs Claude Code comparison](/posts/cursor-vs-claude-code-comparison/) and [GitHub Copilot vs Claude Code vs OpenCode](/posts/github-copilot-vs-claude-code-vs-opencode/) cover the tradeoffs. More Claude Code guides are collected on our [Claude Code hub](/claude-code/).
 
 ## FAQ
 

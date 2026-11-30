@@ -10,6 +10,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-n8n-vs-openclaw-vs-custom-agent-images@main/thumb-800w.webp
   alt: Three diverging path graphic comparing n8n, OpenClaw, and a custom agent
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: self-hosted-automation
 ---
 ## n8n vs OpenClaw vs a Custom Agent: Choosing the Right Automation Backbone for Your Small Business
 

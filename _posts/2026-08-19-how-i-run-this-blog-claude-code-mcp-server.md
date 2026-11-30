@@ -1,5 +1,5 @@
 ---
-title: How I Run This Blog with Claude Code, a CLAUDE.md File, and a Custom MCP Server (Real Setup, 2026)
+title: How I Run This Blog with Claude Code, a CLAUDE.md File, and a Custom MCP Server (Real Setup)
 description: "A first-hand look at the actual tooling behind this blog: the CLAUDE.md file that documents this repo's real Jekyll and Chirpy conventions, and blog-mcp, the custom local MCP server that handles front matter, tag casing, image hosting, and publishing."
 author: oceanofanything
 date: 2026-08-19
@@ -9,6 +9,7 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-how-i-run-this-blog-claude-code-mcp-server-images@main/2026-08-19-how-i-run-this-blog-claude-code-mcp-server.webp
   alt: Diagram of the five-step Claude Code and MCP server publishing pipeline used to run this blog
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 ## How I Run This Blog With Claude Code, a CLAUDE.md File, and a Custom MCP Server
 

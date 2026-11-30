@@ -9,7 +9,7 @@ image:
   path: /assets/logo/logo.png
   alt: ScriptXeno logo
 icon: fas fa-info-circle
-order: 4
+order: 8
 ---
 
 Welcome to **ScriptXeno** — a modern tech blog for the curious, the builders, the coders, and the creators.

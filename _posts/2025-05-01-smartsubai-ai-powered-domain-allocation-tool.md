@@ -10,9 +10,11 @@ image:
   path: https://oceanofanything.github.io/SmartSubAI/docs/images/SMARTSUBAI.png
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
   alt: SmartSubAI
+noindex: true
+sitemap: false
 ---
 
-# Introduction to SmartSubAI
+## Introduction to SmartSubAI
 
 Ever found yourself tangled in endless lists of subdomains during reconnaissance, wishing there was a smarter way to filter out the noise and prioritize threats?
 

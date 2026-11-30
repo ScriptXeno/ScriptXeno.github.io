@@ -9,8 +9,10 @@ image:
   alt: "India-Pakistan Ceasefire Agreement"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
+noindex: true
+sitemap: false
 ---
-# India-Pakistan Ceasefire Announced Amid Escalations and Violations
+## India-Pakistan Ceasefire Announced Amid Escalations and Violations
 
 The fragile relationship between India and Pakistan took a pivotal turn on **May 10, 2025**, as both nations agreed to a [sudden ceasefire](https://www.aljazeera.com/news/2025/5/10/india-and-pakistan-agree-to-an-immediate-ceasefire-after-days-of-escalation), bringing a brief pause to days of cross-border violence and political hostility. However, celebrations were short-lived as [explosions and violations](https://www.cnn.com/world/live-news/india-pakistan-operation-sindoor-05-10-25) were reported just hours after the agreement took effect.
 

@@ -9,9 +9,10 @@ image:
   path: https://oceanofanything.github.io/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease.png
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
   alt: "GitHub Badges"
+hub: github-projects
 ---
 
-# Achieve Pull Shark and Pair Extraordinaire Badge with Ease
+## Achieve Pull Shark and Pair Extraordinaire Badge with Ease
 
 If you've ever scrolled through someone's profile and seen those cool little badges like “Pull Shark” or “Pair Extraordinaire,” you’ve probably wondered: How do I get those?
 Well, you're in luck. Today, we’re diving deep into a smart automation tool that helps you earn these GitHub badges without breaking a sweat.

@@ -9,8 +9,9 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-n8n-ai-agent-node-rebuild-august-2026-images@main/2026-08-19-n8n-ai-agent-node-rebuild-august-2026.webp
   alt: A row of five wrench and gear icons with one highlighted and checked, representing incremental fixes
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: self-hosted-automation
 ---
-# n8n's August AI Agent update: what's actually worth turning on
+## n8n's August AI Agent update: what's actually worth turning on
 
 n8n shipped a lot of AI Agent and MCP related changes between late July and mid-August 2026, and secondhand coverage has flattened that into a single "rebuild." This is a check of what n8n's own release notes actually say, and a practical read on what a small business builder should do about it.
 

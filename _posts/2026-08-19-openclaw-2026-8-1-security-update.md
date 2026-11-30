@@ -11,7 +11,7 @@ image:
   alt: Three security checklist tiles showing two fixes checked and the ClawHub skill problem left open
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
-# OpenClaw 2026.8.1: what the new security hardening actually fixes
+## OpenClaw 2026.8.1: what the new security hardening actually fixes
 
 OpenClaw shipped a security-focused release in mid-August 2026, and it is worth checking against what we actually know is broken. We have covered OpenClaw's security problems in detail before, including the specific attack chains and a full hardening checklist, and separately dug into how bad the ClawHub skill marketplace's malicious-skill problem got. So the real question for this release is not whether OpenClaw cares about security, it clearly does, it is whether this update touches any of the specific things that have actually gone wrong.
 

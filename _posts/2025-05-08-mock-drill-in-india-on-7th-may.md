@@ -9,9 +9,11 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-08-mock-drill-in-india-on-7th-may-images@main/1.webp
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
   alt: "Operation Abhyaas 2025 Civil Defence Mock Drill in India"
+noindex: true
+sitemap: false
 ---
 
-# Operation Abhyaas: India's Nationwide Civil Defence Mock Drill on May 7, 2025
+## Operation Abhyaas: India's Nationwide Civil Defence Mock Drill on May 7, 2025
 
 In response to escalating tensions and emerging threats, India conducted a comprehensive civil defence mock drill, codenamed **Operation Abhyaas**, on **May 7, 2025**. This large-scale exercise spanned **244 districts** across the nation, aiming to bolster emergency preparedness and public awareness.
 
@@ -186,14 +188,14 @@ Furthermore, in Himachal Pradesh, a post-drill briefing was held at Bachat Bhawa
 
 Overall, the successful execution of Operation Abhyaas across various states and districts underscores India's commitment to enhancing civil defence preparedness and ensuring public safety in the face of emerging threats.([Hindustan Times][8])
 
-[1]: https://indianexpress.com/article/india/india-civil-defence-mock-drill-on-may-7-full-list-244-locations-9987589/?utm_source=chatgpt.com "India to conduct nationwide civil defence mock drill on May 7"
-[2]: https://en.wikipedia.org/wiki/2025_India_civil_defence_mock_drill?utm_source=chatgpt.com "2025 India civil defence mock drill - Wikipedia"
-[3]: https://www.livemint.com/news/mock-drill-in-india-on-7th-may-live-updates-civil-defense-list-of-district-cities-tomorrow-india-pakistan-tension-11746536712028.html?utm_source=chatgpt.com "Mock Drill LIVE: Blackouts take place in Delhi, Patna, UP and ... - Mint"
-[4]: https://timesofindia.indiatimes.com/india/mock-drill-in-india-on-7-may-live-updates-civil-defence-blackout-operation-abhyaas-time-bihar-delhi-india-pakistan-tensions/liveblog/120941521.cms?utm_source=chatgpt.com "Several states observe blackouts as part of civil defence drills"
-[5]: https://www.hindustantimes.com/cities/mumbai-news/swift-and-ready-mumbai-clears-mock-drill-in-3-minutes-101746644810842.html?utm_source=chatgpt.com "Swift and ready: Mumbai clears mock drill in 3 minutes"
-[6]: https://www.uniindia.com/news/south/telangana-operation-abhyas/3457683.html?utm_source=chatgpt.com "Operation Abhyas : Mock drill conducted in Hyderabad"
-[7]: https://www.tribuneindia.com/news/himachal/mock-drills-under-operation-abhyas-test-disaster-preparedness/?utm_source=chatgpt.com "Mock drills under 'Operation Abhyas' test disaster preparedness"
-[8]: https://www.hindustantimes.com/india-news/nationwide-civil-defence-mock-drills-begin-at-4pm-today-dos-and-donts-10-updates-pahalgam-operation-sindoor-101746604445883.html?utm_source=chatgpt.com "Mock drill begins across India: Dos and don'ts to follow during safety ..."
+[1]: https://indianexpress.com/article/india/india-civil-defence-mock-drill-on-may-7-full-list-244-locations-9987589/ "India to conduct nationwide civil defence mock drill on May 7"
+[2]: https://en.wikipedia.org/wiki/2025_India_civil_defence_mock_drill "2025 India civil defence mock drill - Wikipedia"
+[3]: https://www.livemint.com/news/mock-drill-in-india-on-7th-may-live-updates-civil-defense-list-of-district-cities-tomorrow-india-pakistan-tension-11746536712028.html "Mock Drill LIVE: Blackouts take place in Delhi, Patna, UP and ... - Mint"
+[4]: https://timesofindia.indiatimes.com/india/mock-drill-in-india-on-7-may-live-updates-civil-defence-blackout-operation-abhyaas-time-bihar-delhi-india-pakistan-tensions/liveblog/120941521.cms "Several states observe blackouts as part of civil defence drills"
+[5]: https://www.hindustantimes.com/cities/mumbai-news/swift-and-ready-mumbai-clears-mock-drill-in-3-minutes-101746644810842.html "Swift and ready: Mumbai clears mock drill in 3 minutes"
+[6]: https://www.uniindia.com/news/south/telangana-operation-abhyas/3457683.html "Operation Abhyas : Mock drill conducted in Hyderabad"
+[7]: https://www.tribuneindia.com/news/himachal/mock-drills-under-operation-abhyas-test-disaster-preparedness/ "Mock drills under 'Operation Abhyas' test disaster preparedness"
+[8]: https://www.hindustantimes.com/india-news/nationwide-civil-defence-mock-drills-begin-at-4pm-today-dos-and-donts-10-updates-pahalgam-operation-sindoor-101746604445883.html "Mock drill begins across India: Dos and don'ts to follow during safety ..."
 
 ---
 

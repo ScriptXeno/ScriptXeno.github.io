@@ -9,6 +9,7 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-17-leaked-llm-system-prompts-images@main/2025-05-17-leaked-llm-system-prompts.webp
   alt: leaked llm system prompts from popular ai platforms exposed in open source whistleblower repo
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: github-projects
 ---
 
 ## **Introduction**

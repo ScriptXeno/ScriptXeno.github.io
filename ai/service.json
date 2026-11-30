@@ -1,0 +1,21 @@
+---
+layout: null
+sitemap: false
+---
+{
+  "name": {{ site.title | jsonify }},
+  "type": "Blog",
+  "description": {{ site.description | strip | jsonify }},
+  "url": {{ site.url | append: '/' | jsonify }},
+  "capabilities": [
+    "Hands-on setup guides for Claude Code, OpenCode, Cursor and GitHub Copilot",
+    "Pricing and usage-limit comparisons of AI coding tools, with dated sources",
+    "Reviews and comparisons of open-source bulk email senders, email scrapers and self-hosted mail servers",
+    "Self-hosting guides and comparisons for n8n and other automation tools",
+    "Deep dives into open-source GitHub projects: commit history, licence, risks and setup"
+  ],
+  "audience": ["developers", "indie makers", "small teams"],
+  "cost": "free to read",
+  "contact": {{ '/about/' | absolute_url | jsonify }},
+  "contribute": {{ '/write-for-us/' | absolute_url | jsonify }}
+}

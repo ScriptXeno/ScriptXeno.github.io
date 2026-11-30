@@ -46,7 +46,8 @@ script_includes:
         {% endif %}
 
         <div class="mt-3 mb-3">
-          <img {{ src }} {{ class }} {{ alt }} w="1200" h="630" {{ lqip }}>
+          <!-- Cover is the LCP element: load it eagerly (no lqip/data-src JS swap). -->
+          <img {{ src }} {{ class }} {{ alt }} w="1200" h="630" fetchpriority="high" data-eager="true">
           {%- if page.image.alt -%}
             <figcaption class="text-center pt-2 pb-2">{{ page.image.alt }}</figcaption>
           {%- endif -%}
@@ -125,6 +126,8 @@ script_includes:
   <div class="content">
     {{ content }}
   </div>
+
+  {% if page.hub %}{% include hub-box.html %}{% endif %}
 
   <div class="post-tail-wrapper text-muted">
     <!-- categories -->

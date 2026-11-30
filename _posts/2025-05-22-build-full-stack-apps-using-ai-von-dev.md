@@ -9,6 +9,8 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-22-build-full-stack-apps-using-ai-von-dev-images@main/2025-05-22-build-full-stack-apps-using-ai-von-dev.webp
   alt: AI-powered full-stack development with Von.dev platform
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+noindex: true
+sitemap: false
 ---
 Back in May 2025, this post covered Von.dev as a promising new entrant in browser-based AI coding: a free, VS Code-style IDE that ran entirely in the browser, with GPT-4o built in and support for bringing your own OpenRouter API key. It was in early beta at the time, sign-up was gated by email, and the team was actively shipping small updates like cheaper model costs and bug fixes.
 

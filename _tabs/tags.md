@@ -5,5 +5,5 @@ description: "List of all tags used in posts on ScriptXeno. Browse all tags and 
 permalink: /tags/
 author: oceanofanything
 icon: fas fa-tags
-order: 2
+order: 6
 ---

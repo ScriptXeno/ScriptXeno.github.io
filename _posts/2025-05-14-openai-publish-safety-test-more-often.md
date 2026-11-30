@@ -11,9 +11,11 @@ image:
   alt: OpenAI increases transparency by publishing AI safety test results
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
+noindex: true
+sitemap: false
 ---
 
-# OpenAI Amplifies Transparency: Regularly Publishing AI Safety Test Outcomes
+## OpenAI Amplifies Transparency: Regularly Publishing AI Safety Test Outcomes
 
 What does it really mean when a company at the frontlines of artificial intelligence pledges to “show their work” more often? That’s the latest big move from OpenAI, the trailblazer behind ChatGPT and other headline-grabbing AI breakthroughs. In an industry where the pace is breathtaking, and the stakes are sky-high, OpenAI is seeking to turn the dial up on transparency in a way that just might reset expectations across the AI world.
 

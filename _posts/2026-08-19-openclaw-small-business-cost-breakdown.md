@@ -10,6 +10,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-small-business-cost-breakdown-images@main/thumb-800w.webp
   alt: Bar chart graphic showing three monthly cost tiers for running OpenClaw in a small business
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: self-hosted-automation
 ---
 ## How Much Does It Actually Cost to Run OpenClaw for a Small Business? A Real Budget Breakdown
 

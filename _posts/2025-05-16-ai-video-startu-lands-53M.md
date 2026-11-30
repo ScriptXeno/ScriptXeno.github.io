@@ -10,9 +10,11 @@ image:
   alt: Moonvalley AI video startup secures funding and innovates in video creation
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
+noindex: true
+sitemap: false
 ---
 
-# Moonvalley’s Meteoric Rise: How This AI Video Startup Is Rewriting the Rulebook on Generative Media
+## Moonvalley’s Meteoric Rise: How This AI Video Startup Is Rewriting the Rulebook on Generative Media
 
 Moonvalley is lighting up the tech world’s radar—as if a meteor had just streaked across the creative skies of Los Angeles. This AI-powered video startup, not even out of its early launch phase, continues to rack up astonishing investment. In the middle of a market flooded with new players and fierce innovation, what exactly is making Moonvalley stand out from the crowd?
 

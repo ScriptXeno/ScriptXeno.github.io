@@ -1,0 +1,13 @@
+{%- comment -%}
+  Lists every post whose front matter has `hub: <include.hub>`, newest first.
+  Used on the hub pages in _tabs/ so a new spoke appears there automatically.
+{%- endcomment -%}
+{% assign hub_posts = site.posts | where: 'hub', include.hub %}
+<ul class="hub-list">
+  {% for p in hub_posts %}
+    <li>
+      <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      {% if p.description %}<br><small class="text-muted">{{ p.description }}</small>{% endif %}
+    </li>
+  {% endfor %}
+</ul>
