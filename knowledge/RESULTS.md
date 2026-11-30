@@ -1,0 +1,21 @@
+# Results
+
+## 2026-11-30 — SEO growth week 1–2 (commits d928245, fedf3f7)
+
+Shipped: 4 topic hubs + hub boxes, 21 posts noindexed, bulk-email post retargeted to open-source intent, comparison tables, internal links, JSON-LD normaliser, real lastmod, eager LCP cover, deferred GA4, AI discovery files, generated llms.txt/llms-full.txt. Time: one session (~3 h with 4 parallel content agents).
+
+Baseline (before, measured 2026-11-30):
+
+| Metric | Value | Source |
+|---|---|---|
+| SEO health score | 70/100 (was 63 on 2026-08-19) | claude-seo audit, scriptxeno-audit-2026-11-30/ |
+| GEO score | homepage 77, sitemap avg 76.6 (127 URLs) | geo-optimizer 4.31.0 |
+| Pages with Google impressions (90 d) | 20 | GSC |
+| Key posts "URL is unknown to Google" | 9 of 17 inspected | GSC URL Inspection |
+| Google clicks / month | 50–71 (Sep–Nov 2026) | GSC |
+| Organic Search users / month (GA4) | Oct 188, Nov 140 | GA4 488085470 |
+| Organic sessions by engine (90 d) | google 240, bing 209, duckduckgo 55 | GA4 |
+| Mobile Lighthouse (home / post) | perf 50 / 59, LCP 6.7 s / 6.4 s, TBT 1,271 / 671 ms | local Lighthouse 13.6 |
+| Sitemap URLs | 127 (incl. stats PDFs, Naver file) | live sitemap.xml |
+
+After: re-measure ~2026-12-14 (indexing) and ~2027-01-25 (traffic), same sources. Note GA4 user totals will drop because gtag now loads on interaction (bots no longer counted); compare Organic Search engaged sessions only.
