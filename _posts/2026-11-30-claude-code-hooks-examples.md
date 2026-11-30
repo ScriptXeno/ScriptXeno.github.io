@@ -8,7 +8,7 @@ tags: [Claude Code Guide, Claude Code Configuration, ai coding tools, Claude Cod
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-claude-code-hooks-examples-images@main/2026-11-30-claude-code-hooks-examples.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-claude-code-hooks-examples-images@main/thumb-800w.webp
-  alt: "Risograph-style cover in blue and pink: the word Hooks, the six Claude Code hook events most people use with the ones where exit 2 blocks highlighted, and a Stop hook from settings.json"
+  alt: "The six Claude Code hook events most people use first; exit code 2 blocks UserPromptSubmit, PreToolUse and Stop"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

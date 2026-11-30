@@ -8,7 +8,7 @@ tags: [ai code review, code review, ai coding tools, GitHub Copilot, Claude, Cod
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-06-ai-code-review-tools-images@main/2026-12-06-ai-code-review-tools.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-06-ai-code-review-tools-images@main/thumb-800w.webp
-  alt: "Boxed poster cover: AI code review tools, a code diff where an off-by-one bug is struck out and the fix highlighted in yellow with the reviewer note, 17 tools compared, and GitHub, GitLab, Bitbucket, Gitea and Forgejo logos"
+  alt: "An AI reviewer flags an off-by-one bug in a pull request and suggests the fix; 17 review tools compared"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

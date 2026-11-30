@@ -44,9 +44,15 @@ script_includes:
           {%- capture lqip -%}lqip="{{ page.image.lqip }}"{%- endcapture -%}
         {% endif %}
 
+        <!-- Responsive cover: phones take the 800px variant when the post has one (path_sm), desktops the 1200px. -->
+        {% assign srcset = '' %}
+        {% if page.image.path_sm %}
+          {%- capture srcset -%}srcset="{{ page.image.path_sm }} 800w, {{ page.image.path }} 1200w" sizes="(min-width: 1200px) 820px, (min-width: 768px) 70vw, 100vw"{%- endcapture -%}
+        {% endif %}
+
         <div class="mt-3 mb-3">
           <!-- Cover is the LCP element: load it eagerly (no lqip/data-src JS swap). -->
-          <img {{ src }} {{ class }} {{ alt }} w="1200" h="630" fetchpriority="high" data-eager="true">
+          <img {{ src }} {{ srcset }} {{ class }} {{ alt }} w="1200" h="630" fetchpriority="high" data-eager="true">
           {%- if page.image.alt -%}
             <figcaption class="text-center pt-2 pb-2">{{ page.image.alt }}</figcaption>
           {%- endif -%}

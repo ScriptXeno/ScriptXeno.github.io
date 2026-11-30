@@ -8,7 +8,7 @@ tags: [local llm, Ollama, ai coding tools, Claude Code alternative, OpenCode wit
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-02-local-llm-for-coding-tested-images@main/2026-12-02-local-llm-for-coding-tested.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-02-local-llm-for-coding-tested-images@main/thumb-800w.webp
-  alt: "Results-sheet cover: local LLMs on a ThinkPad and an RTX 3050 ranked against Claude by coding tasks passed out of 12, with tokens per second, and the best local score of 8 of 12 highlighted"
+  alt: "Coding tasks passed out of 12: Claude 12, the best local model 8, measured on a ThinkPad and an RTX 3050"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

@@ -8,7 +8,7 @@ tags: [self-hosted email, self-hosted, mail server, email hosting, open-source, 
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-04-best-self-hosted-email-server-images@main/2026-12-04-best-self-hosted-email-server.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-04-best-self-hosted-email-server-images@main/thumb-800w.webp
-  alt: "Blueprint-style cover: mail flowing from a sending server over port 25 to a self-hosted server (mailcow, docker-mailserver, Stalwart) and an inbox, with a RAM range of 512 MB to 6 GiB and sample MX, SPF and DMARC records"
+  alt: "Mail reaches a self-hosted server over port 25; the 12 servers compared need between 512 MB and 6 GiB of RAM"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: email-outreach
 ---
