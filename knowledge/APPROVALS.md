@@ -1,0 +1,10 @@
+# Approvals
+
+## Standing rules
+- 2026-11-30 (owner, chat): no post goes live without the owner's approval; send a preview to review first.
+- 2026-11-30 (owner, chat): site stays on scriptxeno.github.io, no custom domain.
+
+## Log
+- 2026-11-30 (owner, chat): approved week 1-2 SEO work, push, shrinkme replacement, softer Zen title, AI discovery files.
+- 2026-11-30 (owner, chat): asked to run the GSC steps in the oceanofanything browser (sitemap resubmit, stale feeds removed, 10 indexing requests).
+- 2026-11-30 (owner, chat): approved publishing 'Trending GitHub Repos, Fall 2026' and doing the rest (images repo via the ScriptXeno token in tools/blog-mcp/.env, push, IndexNow, GSC indexing).
