@@ -176,7 +176,8 @@
 
   <!-- Icon fonts are tiny (about 9 KB together); preloading them means they arrive before first paint,
        so late icon swaps can't reflow the post cards (was the remaining CLS source). -->
-  {% for face in "fa-solid-900,fa-regular-400,fa-brands-400" | split: "," %}
+  {% assign fa_faces = 'fa-solid-900,fa-regular-400,fa-brands-400' | split: ',' %}
+  {% for face in fa_faces %}
     <link rel="preload" href="{{ '/assets/fonts/fontawesome-subset/' | append: face | append: '.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   {% endfor %}
 
