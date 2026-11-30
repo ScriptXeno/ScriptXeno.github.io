@@ -1,7 +1,7 @@
 // Font Awesome Free 6.7.1 -- hand-built subset
 //
 // Replaces the CDN's `all.min.css` (~102 KB CSS + 3 webfonts totalling ~295 KB, the full ~2000-icon
-// free set) with only the glyphs this site actually renders: 30 solid, 7 regular, 22 brand icons,
+// free set) with only the glyphs this site actually renders: 31 solid, 9 regular, 22 brand icons,
 // grep-verified across _includes/, _layouts/, _data/, _tabs/ and this mixin. @font-face src paths,
 // font-family names, font-weights and the shared base/utility rules below are copied verbatim from
 // Font Awesome Free 6.7.1's own official all.min.css (fetched from its jsDelivr CDN build) so icons
@@ -11,6 +11,8 @@
 // --unicodes list for the matching style (solid/regular/brands) documented in
 // assets/fonts/fontawesome-subset/, regenerate that one woff2, and add a `.fa-<name>:before` rule
 // below.
+// 2026-11-30: added fa-display (\e163, solid), fa-moon (\f186) and fa-sun (\f185, regular) for Chirpy 7.6's
+// three-way theme switcher; subsets rebuilt with fontTools from the official 6.7.1 webfonts.
 
 @font-face {
   font-family: 'Font Awesome 6 Free';
@@ -223,7 +225,19 @@
   content: '\f505';
 }
 
+.fa-display:before {
+  content: '\e163';
+}
+
 // --- Regular icons (fa-regular / far) ---
+.fa-moon:before {
+  content: '\f186';
+}
+
+.fa-sun:before {
+  content: '\f185';
+}
+
 .fa-calendar:before {
   content: '\f133';
 }

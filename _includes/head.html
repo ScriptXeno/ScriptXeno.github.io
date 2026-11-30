@@ -2,8 +2,6 @@
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f7f7">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1b1e">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta
     name="viewport"
     content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
@@ -147,6 +145,11 @@
     {% endif %}
   {% endif %}
 
+  {%- if site.social.fediverse_handle %}
+    <!-- Fediverse handle/creator -->
+    <meta name="fediverse:creator" content="{{ site.social.fediverse_handle }}">
+  {% endif %}
+
   <title>
     {%- if page.layout == 'home' -%}
       {{ site.title }}{% if paginator.page > 1 %} | Page {{ paginator.page }}{% else %}: {{ site.home_title }}{% endif %}
@@ -168,7 +171,7 @@
 
   <!-- Bootstrap -->
   {% unless jekyll.environment == 'production' %}
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ site.data.origin.cors.bootstrap.css }}">
   {% endunless %}
 
   <!-- Icon fonts are tiny (about 9 KB together); preloading them means they arrive before first paint,
@@ -213,8 +216,8 @@
 
   <!-- Scripts -->
 
-  <!-- Inlined snapshot of jekyll-theme-chirpy v7.2.4's theme.min.js, added to avoid a render-blocking HTTP request while preserving synchronous FOUC-prevention behavior; if the gem version ever changes, this inlined copy must be re-synced. -->
-  <script>var Theme=function(){"use strict";function t(t,e,i){if("function"==typeof t?t===e:t.has(e))return arguments.length<3?e:i;throw new TypeError("Private element is not present on this object")}function e(e,i,s){return s(t(e,i))}var i;class s{static get DARK(){return"dark"}static get LIGHT(){return"light"}static get ID(){return"theme-mode"}static get visualState(){return e(s,this,o)?e(s,this,n):e(s,this,h)?this.DARK:this.LIGHT}static getThemeMapper(t,e){return{[this.LIGHT]:t,[this.DARK]:e}}static init(){this.switchable&&(t(s,this,b)._.addEventListener("change",(()=>{const i=e(s,this,n);t(s,this,c).call(this),i!==this.visualState&&t(s,this,l).call(this)})),e(s,this,o)&&(e(s,this,r)?t(s,this,a).call(this):t(s,this,u).call(this)))}static flip(){e(s,this,o)?t(s,this,c).call(this):e(s,this,h)?t(s,this,u).call(this):t(s,this,a).call(this),t(s,this,l).call(this)}}function n(e){return sessionStorage.getItem(t(i,e,g)._)}function r(t){return e(i,t,n)===t.DARK}function o(t){return null!==e(i,t,n)}function h(e){return t(i,e,b)._.matches}function a(){document.documentElement.setAttribute(t(i,this,v)._,this.DARK),sessionStorage.setItem(t(i,this,g)._,this.DARK)}function u(){document.documentElement.setAttribute(t(i,this,v)._,this.LIGHT),sessionStorage.setItem(t(i,this,g)._,this.LIGHT)}function c(){document.documentElement.removeAttribute(t(i,this,v)._),sessionStorage.removeItem(t(i,this,g)._)}function l(){window.postMessage({id:this.ID},"*")}i=s;var m,f,d,g={_:"mode"},v={_:"data-mode"},b={_:window.matchMedia("(prefers-color-scheme: dark)")};return m=s,f="switchable",d=!document.documentElement.hasAttribute(t(i,i,v)._),(f=function(t){var e=function(t,e){if("object"!=typeof t||!t)return t;var i=t[Symbol.toPrimitive];if(void 0!==i){var s=i.call(t,e||"default");if("object"!=typeof s)return s;throw new TypeError("@@toPrimitive must return a primitive value.")}return("string"===e?String:Number)(t)}(t,"string");return"symbol"==typeof e?e:e+""}(f))in m?Object.defineProperty(m,f,{value:d,enumerable:!0,configurable:!0,writable:!0}):m[f]=d,s.init(),s}();</script>
+  <!-- Inlined snapshot of jekyll-theme-chirpy v7.6.0's theme.min.js, added to avoid a render-blocking HTTP request while preserving synchronous FOUC-prevention behavior; if the gem version ever changes, this inlined copy must be re-synced. -->
+  <script>var Theme=function(){"use strict";function t(t,e,i){if("function"==typeof t?t===e:t.has(e))return arguments.length<3?e:i;throw new TypeError("Private element is not present on this object")}function e(e,i,s){return s(t(e,i))}function i(t,e,i){return(e=function(t){var e=function(t,e){if("object"!=typeof t||!t)return t;var i=t[Symbol.toPrimitive];if(void 0!==i){var s=i.call(t,e);if("object"!=typeof s)return s;throw new TypeError("@@toPrimitive must return a primitive value.")}return("string"===e?String:Number)(t)}(t,"string");return"symbol"==typeof e?e:e+""}(e))in t?Object.defineProperty(t,e,{value:i,enumerable:!0,configurable:!0,writable:!0}):t[e]=i,t}var s;class r{static get resolvedTheme(){return e(r,this,n)||e(r,this,o)}static get isSystemTheme(){return null===e(r,this,n)}static get isDark(){return this.resolvedTheme===this.Mode.DARK}static newThemeMap(t,e){return{[this.Mode.LIGHT]:t,[this.Mode.DARK]:e}}static init(){if(!this.isToggleable)return void t(r,this,l).call(this);const i=e(r,this,n);i?t(r,this,a).call(this,i,{domPersist:!0}):t(r,this,a).call(this,e(r,this,o)),t(r,this,m)._.addEventListener("change",()=>{e(r,this,n)||(t(r,this,a).call(this,e(r,this,o)),t(r,this,c).call(this))})}static update(i){const s=i===this.Mode.SYSTEM?e(r,this,o):i;s!==this.resolvedTheme&&t(r,this,c).call(this),t(r,this,a).call(this,s,{persist:i!==this.Mode.SYSTEM}),i===this.Mode.SYSTEM&&t(r,this,l).call(this)}}function n(e){return localStorage.getItem(t(s,e,u)._)}function o(t){return e(s,t,h)?t.Mode.DARK:t.Mode.LIGHT}function h(e){return t(s,e,m)._.matches}function a(e){let i=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{},r=i.persist,n=void 0!==r&&r,o=i.domPersist,h=void 0!==o&&o;t(s,this,d)._.dataset.bsTheme=e,n&&localStorage.setItem(t(s,this,u)._,e),(h||n)&&t(s,this,d)._.toggleAttribute("data-theme-persisted",!0)}function l(){localStorage.removeItem(t(s,this,u)._),t(s,this,d)._.toggleAttribute("data-theme-persisted",!1)}function c(){window.postMessage({id:this.eventId},"*")}s=r;var u={_:"theme"};i(r,"Mode",Object.freeze({DARK:"dark",LIGHT:"light",SYSTEM:"system"}));var d={_:document.documentElement},m={_:window.matchMedia("(prefers-color-scheme: dark)")};return i(r,"isToggleable",null===e(s,s,function(e){return t(s,e,d)._.dataset.bsTheme||null})),i(r,"eventId","theme-updated"),r.init(),r}();</script>
 
   {% include js-selector.html lang=lang %}
 

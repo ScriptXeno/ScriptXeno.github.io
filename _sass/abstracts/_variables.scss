@@ -30,3 +30,9 @@ $code-icon-width: 1.75rem !default;
 // fallback, and Microsoft YaHei draws ' and " as wide CJK punctuation.
 $font-family-base: 'Source Sans Pro', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Microsoft Yahei', sans-serif !default;
 $font-family-heading: Lato, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Microsoft Yahei', sans-serif !default;
+
+/* Theme mode settings */
+
+$theme-attr: 'data-bs-theme'; /* the attribute used to indicate the resolved theme */
+$theme-options: light, dark;
+$theme: null !default; /* set by Jekyll site configuration */
