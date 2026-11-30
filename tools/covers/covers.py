@@ -207,6 +207,53 @@ h1{font:800 88px/.94 var(--display);letter-spacing:-.015em;text-transform:upperc
 <div class="logos">{svg("ollama", 30, "var(--ink)")}{svg("nvidia", 32, "var(--ink)")}{svg("intel", 32, "var(--ink)")}{svg("claude", 30, "var(--ink)")}<span>Ollama 0.40, 30 Nov 2026</span></div>'''
     return page(fonts, css, body)
 
+# ---------------------------------------------------------------- 5. trending repos: newsprint front page
+def trending():
+    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700'
+             '&family=Spectral:wght@400;500&family=Libre+Franklin:wght@500&display=block">')
+    css = """
+:root{--paper:oklch(94% .011 92);--paper-2:oklch(90.5% .015 88);--ink:oklch(17% .012 60);--muted:oklch(46% .014 60);
+ --rule:oklch(68% .016 75);--rule-2:oklch(34% .012 60);--brick:oklch(44% .13 32);
+ --display:"Zilla Slab",serif;--body:"Spectral",serif;--agate:"Libre Franklin",sans-serif}
+body{color:var(--ink);font-family:var(--body)}
+.mast{position:absolute;left:48px;right:48px;top:30px;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;padding-bottom:10px}
+.mast .l,.mast .r{font:500 15px var(--body);color:var(--muted)}.mast .r{text-align:right}
+.mast .t{font:700 58px/1 var(--display);letter-spacing:-.02em;display:flex;align-items:center;gap:14px}
+.dbl{position:absolute;left:48px;right:48px;height:4px;border-top:1px solid var(--rule-2);border-bottom:1px solid var(--rule-2)}
+h1{position:absolute;left:48px;right:48px;top:128px;font:700 50px/1.05 var(--display);letter-spacing:-.02em}
+.cols{position:absolute;left:48px;right:48px;top:262px;bottom:34px;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr) minmax(0,1fr)}
+.col{padding:0 22px;border-left:1px solid var(--rule)}.col:first-child{padding-left:0;border-left:0}.col:last-child{padding-right:0}
+.kick{font:500 15px var(--body);color:var(--muted);padding-bottom:8px;border-bottom:1px solid var(--rule);margin-bottom:6px}
+.box b{display:block;font:700 46px/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.box span{display:block;font:400 15.5px/1.3 var(--body);margin:4px 0 12px}
+.box .brick{color:var(--brick)}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;border-bottom:1px solid var(--rule);padding:6px 0}
+.li .n{font:700 19px var(--display)}.li .d{font:400 13.5px var(--body);color:var(--muted);display:block}
+.li .s{font:500 16px var(--agate);font-variant-numeric:tabular-nums}
+.bars{display:flex;align-items:flex-end;gap:18px;height:190px;margin-top:10px;border-bottom:1px solid var(--rule-2)}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar i{display:block;width:100%;background:var(--ink)}
+.bar em{font:500 15px var(--agate);font-style:normal;margin-bottom:6px;font-variant-numeric:tabular-nums}
+.bl{display:flex;gap:18px;margin-top:6px}.bl span{flex:1;text-align:center;font:500 14px var(--body);color:var(--muted)}
+.note{font:400 14px/1.35 var(--body);color:var(--muted);margin-top:12px}
+"""
+    picks = [('PhotoCraft', 'Photoshop-style editor in Rust', '82,269'), ('CleanYourTV', 'Debloats Android TV', '62,083'),
+             ('Strata', 'Large models on your own PC', '49,374'), ('magpie', 'One pool for all your AI plans', '43,590'),
+             ('Laya', 'Typed decisions for agents', '36,072')]
+    lis = ''.join(f'<div class="li"><span><span class="n">{n}</span><span class="d">{d}</span></span><span class="s">{s}</span></div>' for n, d, s in picks)
+    months = [('Sep', 2915), ('Oct', 3914), ('Nov', 4394)]
+    bars = ''.join(f'<div class="bar"><em>{v:,}</em><i style="height:{v / 4394 * 150:.0f}px"></i></div>' for _, v in months)
+    body = f'''<div class="mast"><span class="l">Fall 2026 edition</span><span class="t">{svg("github", 46, "var(--ink)")}Trending repos</span><span class="r">30 November 2026</span></div>
+<div class="dbl" style="top:104px"></div>
+<h1>11,223 new GitHub repos passed 100 stars this fall. I checked the top 300.</h1>
+<div class="dbl" style="top:246px"></div>
+<div class="cols">
+ <div class="col box"><div class="kick">The season in numbers</div><b>11,223</b><span>new public repos with 100+ stars</span><b class="brick">103</b><span>of the top 300 failed my activity check</span><b>60</b><span>passed 10,000 stars</span></div>
+ <div class="col"><div class="kick">Most-starred picks, stars on 30 Nov</div>{lis}</div>
+ <div class="col"><div class="kick">New repos by month</div><div class="bars">{bars}</div><div class="bl">{"".join(f"<span>{m}</span>" for m, _ in months)}</div><div class="note">November leads, despite the least time to collect.</div></div>
+</div>'''
+    return page(fonts, css, body)
+
 def render(name, html_text):
     out = os.path.join(HERE, 'out2'); os.makedirs(out, exist_ok=True)
     hp = os.path.join(out, name + '.html'); png = os.path.join(out, name + '@2x.png')
@@ -219,6 +266,6 @@ def render(name, html_text):
     im.resize((800, 420), Image.LANCZOS).save(os.path.join(out, name + '-800w.webp'), 'WEBP', quality=86)
     print('rendered', name)
 
-JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm}
+JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm, 'trending-github-repos': trending}
 if __name__ == '__main__':
     for n in (sys.argv[1:] or JOBS): render(n, JOBS[n]())

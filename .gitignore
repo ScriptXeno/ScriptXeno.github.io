@@ -35,3 +35,6 @@ GA4_DATA_28_DAYS/
 
 # private analytics exports
 stats/
+
+# cover renders (upload to the per-post images repo instead)
+tools/covers/out2/

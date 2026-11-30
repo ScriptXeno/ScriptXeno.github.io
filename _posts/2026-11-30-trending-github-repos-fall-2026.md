@@ -6,9 +6,9 @@ date: 2026-11-30 19:45:00 +0530
 categories: [AI Tools, Developer Platforms]
 tags: [best trending github repositories, github trending, github, open-source, ai coding tools, ai agents, MCP, self-hosted, docker]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-trending-github-repos-fall-2026-images@main/2026-11-30-trending-github-repos-fall-2026.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-trending-github-repos-fall-2026-images@main/thumb-800w.webp
-  alt: "Bar chart of 11,223 new GitHub repositories with 100 or more stars, created September to November 2026, by month"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-trending-github-repos-fall-2026-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-trending-github-repos-fall-2026-images@main/thumb-v2-800w.webp
+  alt: "Fall 2026 in numbers: 11,223 new repos passed 100 stars, 103 of the top 300 failed an activity check, and the most-starred picks"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
 ---
