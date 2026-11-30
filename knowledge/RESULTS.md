@@ -19,3 +19,7 @@ Baseline (before, measured 2026-11-30):
 | Sitemap URLs | 127 (incl. stats PDFs, Naver file) | live sitemap.xml |
 
 After: re-measure ~2026-12-14 (indexing) and ~2027-01-25 (traffic), same sources. Note GA4 user totals will drop because gtag now loads on interaction (bots no longer counted); compare Organic Search engaged sessions only.
+
+## 2026-11-30 — Post: Trending GitHub Repos, Fall 2026 (commit 62004cc)
+
+Data-backed roundup (11,223 new repos, top 300 activity-checked, 14 picks). Time: ~2 h including two ThinkPad studies. Live GEO score 87 (excellent; site sitemap average 80.1 the same day). Indexing requested in GSC and IndexNow 200 on 2026-11-30. Measure: GSC impressions/indexing ~2026-12-14; Bing/DDG organic sessions vs the June trending post (52 bing + 22 ddg sessions in the 90 days to 2026-11-30).
