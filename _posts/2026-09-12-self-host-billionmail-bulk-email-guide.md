@@ -10,12 +10,13 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/self-host-billionmail-bulk-email-guide-images@main/thumb-800w.webp
   alt: "A self-hosted mail server pipeline: DNS and authentication checks flowing into a server stack and out as verified email"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: email-outreach
 ---
-# Setting up BillionMail: a real self-hosted bulk email install
+## Setting up BillionMail: a real self-hosted bulk email install
 
 If you already know you want to self-host your bulk email sender and you are past the "which tool" stage, this is the walkthrough. It covers one tool end to end: what server and domain setup you need before you touch a terminal, the actual install commands, the DNS records a receiving mail server checks before it will trust you, and the part most guides skip, warming up a brand-new sending domain so your mail does not land in spam the moment you turn the tap on.
 
-If you have not picked a tool yet, start with [Best Open-Source Bulk Email Sender Tools (GitHub) to Use in 2025-2026](/posts/best-bulk-email-sender-free/) instead. It compares phpList, BillionMail, listmonk, and two smaller PHP and Flask options. This post does not repeat that comparison. It picks one of those tools, BillionMail, and shows the real setup.
+If you have not picked a tool yet, start with [Best Open-Source Bulk Email Senders on GitHub](/posts/best-bulk-email-sender-free/) instead. It compares listmonk, phpList, Mautic, BillionMail, Keila and a few smaller or paid PHP options. This post does not repeat that comparison. Both posts are part of our [open-source email outreach hub](/email-outreach/). It picks one of those tools, BillionMail, and shows the real setup.
 
 ## Why BillionMail for this walkthrough
 
@@ -23,7 +24,9 @@ BillionMail bundles a full mail server (Postfix for sending, Dovecot for mailbox
 
 One correction worth stating up front, also made in the comparison post above: the name implies unlimited sending, and there is no such thing in practice. Your actual throughput is set by your VPS, your SMTP rate limits, and your sender reputation, not by the software. What follows is how to get the software running and correctly authenticated. Reputation still has to be earned, and the last section covers that.
 
-BillionMail is AGPLv3-licensed, developed under the aaPanel GitHub organization, and has 15,578 GitHub stars and 1,697 forks as of this writing (roughly 15.6k stars, 1.7k forks). It supports Linux servers on amd64 or arm64.
+BillionMail is AGPLv3-licensed and has 16,507 GitHub stars and 1,841 forks as of November 2026. It started under the aaPanel GitHub organization and now lives at [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail); the old aaPanel URL redirects there. It supports Linux servers on amd64 or arm64.
+
+If you only want a mail server and plan to use a separate campaign tool such as listmonk, [docker-mailserver](/posts/docker-mailserver-self-hosted-mail-server/) is the more common choice. It covers the same Postfix, Dovecot and rspamd ground without the marketing layer.
 
 ## Before you start
 
@@ -42,7 +45,7 @@ Clone the repository and bring it up with Docker Compose:
 
 ```bash
 cd /opt
-git clone https://github.com/aaPanel/BillionMail
+git clone https://github.com/Billionmail/BillionMail
 cd BillionMail
 cp env_init .env
 docker compose up -d || docker-compose up -d
@@ -58,7 +61,7 @@ If you would rather skip Docker, the project ships a native installer that does 
 
 ```bash
 cd /opt
-git clone https://github.com/aaPanel/BillionMail
+git clone https://github.com/Billionmail/BillionMail
 cd BillionMail
 bash install.sh
 ```
@@ -120,6 +123,7 @@ This is not optional, and it is not specific to BillionMail. If any meaningful s
 A practical ramp for a new domain:
 
 * Start small, a few dozen to a few hundred messages a day, sent to your most engaged existing contacts, the people most likely to open and not mark it as spam.
+* Don't warm up with a scraped list. If you collected prospect addresses with a crawler like [MailGrab](/posts/mailgrab-the-ultimate-email-scraper/) (built by the author of this blog), check them first: its `--verify-mx` option drops addresses whose domain has no mail server. Hard bounces from dead addresses during warm-up do more damage than almost anything else.
 * Hold at each volume level for a couple of days before increasing it, and avoid jumps larger than roughly 50 percent day over day. A sudden 10x spike in sending from a domain with no history is exactly the pattern spam filters are built to catch.
 * Expect the full ramp to your target sending volume to take two to four weeks, not days.
 * Watch bounce and complaint rates the whole time. rspamd and Postfix logs on the server itself are your first read; BillionMail's own FAQ documentation includes a section on checking sender reputation, and it is worth pairing that with Google Postmaster Tools if Gmail addresses make up any real share of your list.
@@ -128,10 +132,10 @@ Skipping this step is the most common reason a correctly configured self-hosted 
 
 ## References
 
-* [BillionMail / aaPanel](https://github.com/aaPanel/BillionMail) - GitHub repository, install scripts, and license
+* [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) - GitHub repository, install scripts, and license
 * [BillionMail Docker installation](https://www.billionmail.com/start/docker.html) - official install steps and .env configuration
 * [BillionMail pre-deployment preparation](https://www.billionmail.com/start/preparation.html) - hardware requirements and port 25 guidance
 * [BillionMail domain configuration](https://www.billionmail.com/start/domain.html) - adding a sending domain and required DNS records
 * [DKIM, DMARC and SPF - docker-mailserver](https://docker-mailserver.github.io/docker-mailserver/latest/config/best-practices/dkim_dmarc_spf/) - background on how the three records work together
 * [Email sender guidelines - Google](https://support.google.com/a/answer/81126) - Gmail's bulk sender requirements and spam rate thresholds
-* [Best Open-Source Bulk Email Sender Tools (GitHub) to Use in 2025-2026](/posts/best-bulk-email-sender-free/) - comparison of BillionMail against phpList, listmonk, and other options
+* [Best Open-Source Bulk Email Senders on GitHub](/posts/best-bulk-email-sender-free/) - comparison of BillionMail against listmonk, phpList, Mautic, and other options

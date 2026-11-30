@@ -1,6 +1,6 @@
 ---
-title: "Google Antigravity: the AI-first VS Code fork that brings “vibe coding” to the browser"
-description: "Google Antigravity is an agent-first IDE (a VS Code fork) that combines tab completions, natural-language command requests, multi-model access (Gemini 3 Pro, Claude Sonnet 4.5, GPT-OSS), built-in browser control via a Chrome extension, and a free preview quota — a potential game-changer for frontend developers."
+title: "Google Antigravity IDE: Free Tier, Models and Browser Agent"
+description: "What Google Antigravity is, what the free tier includes, which Gemini and Claude models each plan gets, and how its browser agent tests your web app."
 author: oceanofanything
 date: 2025-11-30
 categories: [Technology, news, AI]
@@ -12,20 +12,22 @@ image:
 
 ---
 
-# **Google Antigravity: The AI-First VS Code Fork Bringing Vibe Coding & Browser-Controlled Frontend Development**
+## **Google Antigravity: The AI-First VS Code Fork Bringing Vibe Coding & Browser-Controlled Frontend Development**
 
-The developer ecosystem is shifting fast, but **Google’s new Antigravity IDE** marks one of the biggest transformations in coding workflows since the arrival of large language models. Built as a **full VS Code fork**, Antigravity is more than “an editor with an AI sidebar” — it’s an **agent-first development environment** that treats AI as a core collaborator, not an accessory.
+> **Update (November 30, 2026):** This post was written at launch in November 2025, and a few things have changed. There is no "free preview" any more: individuals get a free agent quota that refreshes weekly, while Google AI Pro and Ultra subscribers get larger quotas that refresh every five hours, and businesses buy seats through Google Cloud ([Antigravity pricing](https://antigravity.google/pricing)). The model lineup has moved on too. Per that page, the free plan now includes Gemini 4 Hydrogen, Claude Sonnet 5.5 and Opus 5.5 need a paid, non-trial Pro or Ultra subscription, and some older models (including Gemini 3.8 Flash and Claude 4.6) are being retired; check the pricing page for current dates. At Google I/O on May 19, 2026, Google also launched Antigravity 2.0, a standalone desktop app for running several agents at once, plus a new CLI and an SDK ([TechCrunch](https://techcrunch.com/2026/05/19/google-launches-antigravity-2-0-with-an-updated-desktop-app-and-cli-tool-at-io-2026/)). Model names further down describe the launch lineup.
+{: .prompt-info }
 
-With access to cutting-edge models like **Gemini 3 Pro, Claude Sonnet 4.5, and GPT-OSS**, plus **vibe coding**, inline natural-language commands, browser automation, and artifact-based verification, Antigravity offers a glimpse into what modern software building can look like.
+The developer ecosystem is shifting fast, but **Google’s new Antigravity IDE** marks one of the biggest transformations in coding workflows since the arrival of large language models. Widely understood to be a **VS Code fork** (Google hasn't said what it is built on, see [Visual Studio Magazine](https://visualstudiomagazine.com/articles/2025/11/21/googles-antigravity-ide-sparks-forking-debate.aspx)), Antigravity is more than “an editor with an AI sidebar” — it’s an **agent-first development environment** that treats AI as a core collaborator, not an accessory.
 
-The best part?
-Google has made it **completely free during the preview period**, with generous usage limits for the agent models.
+With access to Gemini and Claude models (at launch: **Gemini 3 Pro, Claude Sonnet 4.5, and GPT-OSS**), plus **vibe coding**, inline natural-language commands, browser automation, and artifact-based verification, Antigravity offers a glimpse into what modern software building can look like.
+
+At launch it was **free during the preview period**. Today there is still a free tier with a weekly quota, and paid Google AI plans raise the limits.
 
 This article explores how Antigravity works, why developers are excited, and why frontend engineers may experience the biggest productivity leap — thanks to native browser integration powered by a Chrome extension.
 
 ---
 
-# **What Exactly Is Google Antigravity?**
+## **What Exactly Is Google Antigravity?**
 
 Antigravity is an **AI-driven, agent-first IDE** built on top of the open-source codebase used by Visual Studio Code. Instead of simply suggesting code, it uses intelligent agents to:
 
@@ -38,10 +40,10 @@ Antigravity is an **AI-driven, agent-first IDE** built on top of the open-source
 
 This transforms the development experience into a **mission-control workflow**, where developers guide high-level outcomes and the agent handles the underlying steps.
 
-### **Official previews highlight several core pillars:**
+#### **Official previews highlight several core pillars:**
 
 * **AI Agents as first-class citizens**
-* **Multi-model selection** (Gemini 3 Pro, Claude Sonnet 4.5, GPT-OSS)
+* **Multi-model selection** (Gemini and Claude models; see the update above for the current list)
 * **Vibe coding** for inline conversational editing
 * **Browser subagent** for real-time UI validation
 * **Artifacts** (screenshots, videos, diffs) for trustworthy results
@@ -53,15 +55,17 @@ This transforms the development experience into a **mission-control workflow**, 
 
 ---
 
-# **Multi-Model Support: A Developer’s Dream**
+## **Multi-Model Support: A Developer’s Dream**
 
 Antigravity allows devs to switch between agent models depending on the task:
 
-### **Available model families include:**
+#### **Model families at launch (November 2025):**
 
-* **Gemini 3 Pro** (Google’s flagship reasoning model)
+* **Gemini 3 Pro** (Google’s flagship reasoning model at the time)
 * **Claude Sonnet 4.5** (strong reasoning + polished text output)
-* **GPT-OSS** (advanced open-source models)
+* **GPT-OSS** (OpenAI's open-weight models)
+
+The lineup has changed since then. As of November 30, 2026, the current models per plan are listed on the [official pricing page](https://antigravity.google/pricing).
 
 This flexibility is ideal because:
 
@@ -73,7 +77,7 @@ Each model powers Antigravity’s system of **task planning, editing, and verifi
 
 ---
 
-# **Vibe Coding: Natural Language Becomes the New Input Method**
+## **Vibe Coding: Natural Language Becomes the New Input Method**
 
 One of Antigravity’s most hyped features is **vibe coding** — a hybrid interaction model that lets developers:
 
@@ -92,11 +96,11 @@ This reduces repetitive manual work and keeps developers in the flow.
 
 ---
 
-# **Browser Integration: The Game-Changer for Frontend Developers**
+## **Browser Integration: The Game-Changer for Frontend Developers**
 
 One of Antigravity’s most transformative abilities is its **browser subagent**, enabled through a dedicated **Chrome extension**.
 
-### With it, the AI can:
+#### With it, the AI can:
 
 * Launch your web app
 * Click through UI flows
@@ -109,7 +113,7 @@ One of Antigravity’s most transformative abilities is its **browser subagent**
 
 This gives agents **real visibility into what’s happening in the browser**, not just the code. For frontend developers, this is massive.
 
-### **Why it’s revolutionary:**
+#### **Why it’s revolutionary:**
 
 * You can ask:
   “Fix the mobile navbar; it’s overlapping the logo,”
@@ -124,7 +128,7 @@ This hands-on browser automation is a **first for mainstream IDEs**, and it coul
 
 ---
 
-# **The Role of Artifacts: Build with Trust**
+## **The Role of Artifacts: Build with Trust**
 
 Instead of returning only text or code suggestions, Antigravity agents return **evidence**:
 
@@ -146,7 +150,7 @@ Developers get full traceability, reducing risk and improving quality.
 
 ---
 
-# **Terminal Access & Tooling Integration**
+## **Terminal Access & Tooling Integration**
 
 Antigravity agents can:
 
@@ -168,54 +172,50 @@ The workflow feels like pairing with a senior engineer who executes tasks quickl
 
 ---
 
-# **Free Preview: What You Actually Get**
+## **Free Tier and Paid Plans: What You Actually Get**
 
-Google currently offers Antigravity with a **free preview quota** for personal users.
-Early testers note:
+The free preview from launch has been replaced by plan-based quotas. Per Google's [pricing page](https://antigravity.google/pricing), as of November 30, 2026:
 
-* Access to all listed models
-* Generous usage limits
-* Ability to run real agent tasks
-* Browser extension support
-* All core features unlocked
+* **Individuals ($0):** a baseline agent quota that refreshes weekly, with Gemini 4 Hydrogen.
+* **Google AI Pro:** a higher quota that refreshes every five hours, more Gemini 4 models, Claude Sonnet 5.5 and Opus 5.5 (non-trial subscriptions only), and optional AI credit overages.
+* **Google AI Ultra:** the highest quota, refreshed every five hours, with full access to the partner models.
+* **Business (Google Cloud):** seat plans from $30 per seat per month, or pay-as-you-go with no seat fee.
 
-Depending on usage patterns, limits may be hit during extremely heavy workloads, but for normal development, it is genuinely free.
-
-This makes Antigravity accessible to solo developers, startups, students, and teams experimenting with AI-driven workflows.
+The free tier is enough to try real agent tasks, but heavy daily use will hit the weekly quota.
 
 ---
 
-# **Why Antigravity Could Reshape Frontend Engineering**
+## **Why Antigravity Could Reshape Frontend Engineering**
 
-### **1. Agents can see and interact with the UI**
+#### **1. Agents can see and interact with the UI**
 
 This is something static code LLMs cannot match.
 
-### **2. Faster debugging and QA cycles**
+#### **2. Faster debugging and QA cycles**
 
 By automating browser walkthroughs and UI validation.
 
-### **3. Shorter dev → test → deploy loops**
+#### **3. Shorter dev → test → deploy loops**
 
 Because the browser, terminal, and editor all work in sync.
 
-### **4. Easier cross-browser testing**
+#### **4. Easier cross-browser testing**
 
 Agents capture artifacts that help you validate changes across environments.
 
-### **5. High-level requests become implementable tasks**
+#### **5. High-level requests become implementable tasks**
 
 Developers can focus on design, architecture, and supervision.
 
 ---
 
-# **Getting Started**
+## **Getting Started**
 
 To begin using Antigravity, you’ll need to:
 
 1. Install the Antigravity client (Mac/Windows/Linux)
 2. Log into your Google account
-3. Select your preferred model (Gemini 3 Pro, Claude 4.5, GPT-OSS)
+3. Select your preferred model (the list depends on your plan)
 4. Install the **Antigravity Chrome extension**
 5. Create a workspace and start your first agent task
 
@@ -229,32 +229,15 @@ Once set up, you can start building with:
 
 ---
 
-# **Source Links (As Requested)**
+## **Sources**
 
-Below are the source URLs referenced across the research:
-
-* Google Developers — Antigravity announcement
-  [https://developers.googleblog.com](https://developers.googleblog.com)
-* Google Gemini 3 Pro details
-  [https://ai.google.dev/gemini](https://ai.google.dev/gemini)
-* Antigravity Codelab
-  [https://codelabs.developers.google.com](https://codelabs.developers.google.com)
-* Chrome Extension Documentation
-  [https://developer.chrome.com](https://developer.chrome.com)
-* Visual Studio Magazine Coverage
-  [https://visualstudiomagazine.com](https://visualstudiomagazine.com)
-* The New Stack Analysis
-  [https://thenewstack.io](https://thenewstack.io)
-* Hacker News Threads
-  [https://news.ycombinator.com](https://news.ycombinator.com)
-* Reddit Developer Discussions
-  [https://reddit.com/r/programming](https://reddit.com/r/programming)
-
-(These sources were referenced through research and cross-verification.)
+* [Google Antigravity plans and models (official pricing page)](https://antigravity.google/pricing)
+* [TechCrunch: Google launches Antigravity 2.0 with an updated desktop app and CLI tool at I/O 2026](https://techcrunch.com/2026/05/19/google-launches-antigravity-2-0-with-an-updated-desktop-app-and-cli-tool-at-io-2026/)
+* [Visual Studio Magazine: Google's Antigravity IDE sparks forking debate](https://visualstudiomagazine.com/articles/2025/11/21/googles-antigravity-ide-sparks-forking-debate.aspx)
 
 ---
 
-# **Final Thoughts**
+## **Final Thoughts**
 
 Google Antigravity is one of the most ambitious AI development tools to date. By fusing **VS Code familiarity** with **agentic intelligence**, **multi-model capabilities**, and **browser integration**, it cements itself as a potential turning point for developers — especially frontend engineers.
 

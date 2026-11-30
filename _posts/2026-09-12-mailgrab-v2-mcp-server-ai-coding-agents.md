@@ -10,6 +10,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/mailgrab-v2-mcp-server-ai-coding-agents-images@main/thumb-800w.webp
   alt: MailGrab's concurrent crawler connecting multiple websites through a central node to an AI coding agent
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: email-outreach
 ---
 ## MailGrab v2.0.0: A Concurrent Crawler With an MCP Server for AI Coding Agents
 
@@ -69,6 +70,8 @@ The more interesting addition is de-obfuscation. Sites that don't want to hand a
 
 Sitemap-seeded discovery (`--use-sitemap`) helps in the opposite direction: it reads a site's `sitemap.xml` and seeds the crawl from every URL listed there, including one level into a `sitemapindex` that points at other sitemap files. Sitemaps often list pages, older posts, deep product pages, that a shallow, link-following crawl within a small `--max-hops` would never reach on its own. Seeding from the sitemap catches those without forcing you to raise the hop limit and crawl far more of the site than you actually wanted.
 
+If your seed list is a set of local businesses rather than one site, the websites usually come from a Google Maps export. Our [google-maps-scraper-kit review](/posts/google-maps-scraper-kit-claude-code-review/) looks at one Claude Code setup for that step, and its CSV's website column can go straight into MailGrab as seed URLs.
+
 ### What you get back: CSV, JSON, and resumable runs
 
 MailGrab still writes the plain-text `_emails.txt` and `_scrappedUrls.txt` files it always has. Version 2.0.0 adds two structured formats: `_emails.csv`, one row per email address with its source URL, ready to open in a spreadsheet, and `_results.json`, which holds everything, emails, URLs, sources, and any social or contact links found alongside them, in one file.
@@ -79,7 +82,7 @@ MailGrab still writes the plain-text `_emails.txt` and `_scrappedUrls.txt` files
 
 Deduplication is now case-insensitive, so `Jane@Example.com` and `jane@example.com` collapse to one entry instead of two. MailGrab also filters out obvious placeholder addresses, the `email@example.com` style text left over in template HTML, before they reach your results.
 
-The last piece, `--verify-mx`, is opt-in rather than default: it looks up the MX record for each unique domain in the results and drops addresses whose domain has no mail server configured at all. It's opt-in because it adds a DNS lookup per domain, which costs time on a large crawl, but it catches typo domains and dead addresses that a text-pattern match alone can't tell apart from a working one.
+The last piece, `--verify-mx`, is opt-in rather than default: it looks up the MX record for each unique domain in the results and drops addresses whose domain has no mail server configured at all. It's opt-in because it adds a DNS lookup per domain, which costs time on a large crawl, but it catches typo domains and dead addresses that a text-pattern match alone can't tell apart from a working one. That matters if the list is headed for a mail server you run yourself: hard bounces from dead addresses are one of the fastest ways to damage a new sending domain, as our [BillionMail setup guide](/posts/self-host-billionmail-bulk-email-guide/) explains in its warm-up section.
 
 ### Fewer ways a long crawl can fail
 
@@ -101,4 +104,4 @@ If you already use MailGrab's CLI for occasional scraping, the practical changes
 
 If you're driving MailGrab through an AI coding agent, the MCP server is the actual reason to care about this release. It's the difference between telling an agent to shell out to a Python script and hoping it gets the flags right, and giving it a tool it can call directly as part of whatever it's already doing.
 
-MailGrab is MIT-licensed, runs on Python 3.9 and up, and works on Windows, Linux, and macOS. Full install steps and CLI basics are in [the original MailGrab review](/posts/mailgrab-the-ultimate-email-scraper/) from before this release; everything past installation is documented in the [GitHub Wiki](https://github.com/OCEANOFANYTHING/MailGrab/wiki). Every version and release, with notes on responsible use, is listed on [MailGrab's project page](https://ndcompany.in/open-source/mailgrab). If you're harvesting addresses to actually mail them afterward, [our roundup of open-source bulk email senders](/posts/best-bulk-email-sender-free/) covers the sending side of that workflow, and if you want to see how MailGrab stacks up against other scraper projects, [we've covered a few others](/posts/best-email-scraper-projects-github/) too.
+MailGrab is MIT-licensed, runs on Python 3.9 and up, and works on Windows, Linux, and macOS. Full install steps and CLI basics are in [the original MailGrab review](/posts/mailgrab-the-ultimate-email-scraper/) from before this release; everything past installation is documented in the [GitHub Wiki](https://github.com/OCEANOFANYTHING/MailGrab/wiki). Every version and release, with notes on responsible use, is listed on [MailGrab's project page](https://ndcompany.in/open-source/mailgrab). If you're harvesting addresses to actually mail them afterward, [our roundup of open-source bulk email senders](/posts/best-bulk-email-sender-free/) covers the sending side of that workflow, and if you want to see how MailGrab stacks up against other scraper projects, [we've covered a few others](/posts/best-email-scraper-projects-github/) too. All of these posts are collected in our [open-source email outreach hub](/email-outreach/).

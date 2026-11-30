@@ -9,8 +9,12 @@ image:
   path: https://oceanofanything.github.io/MailGrab/MailGrab.png
   alt: MailGrab Email Scraper Banner
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: email-outreach
 ---
-# MailGrab – The Ultimate Email Scraper That Does It All
+## MailGrab – The Ultimate Email Scraper That Does It All
+
+> **Update:** MailGrab v2.0.0 (September 2026) adds concurrent crawling, robots.txt compliance by default and an MCP server for AI coding agents. Read [the MailGrab v2.0.0 post](/posts/mailgrab-v2-mcp-server-ai-coding-agents/) for what changed. MailGrab is built by the author of this blog.
+{: .prompt-info }
 
 ## Table of Contents
 
@@ -177,6 +181,8 @@ MailGrab:
 3. Recursively visits sub-links
 4. Stores data into simple `.txt` files
 
+If you don't have a URL list yet, local business listings are a common source. A Google Maps scraper returns each business's website, which you can then feed to MailGrab to find addresses the listing doesn't show. Our [review of google-maps-scraper-kit](/posts/google-maps-scraper-kit-claude-code-review/) covers one such setup and the Terms of Service risk that comes with it.
+
 ---
 
 ## Best Practices for Email Scraping
@@ -204,8 +210,10 @@ MailGrab is open-source and runs locally. No data is sent anywhere. You're in co
 
 - Use proxies if needed
 - Focus on high-content domains
-- Validate emails after scraping
-- Filter duplicates with Python
+- Validate emails after scraping (v2.0.0 adds `--verify-mx` for this)
+- Filter duplicates with Python (v2.0.0 does case-insensitive dedup for you)
+
+Once you have a clean list, the next step is sending. Our [comparison of open-source bulk email senders](/posts/best-bulk-email-sender-free/) covers the self-hosted options, and the [BillionMail setup guide](/posts/self-host-billionmail-bulk-email-guide/) explains the SPF, DKIM, DMARC and warm-up work you need before sending at any volume. Both are part of our [open-source email outreach hub](/email-outreach/).
 
 ---
 

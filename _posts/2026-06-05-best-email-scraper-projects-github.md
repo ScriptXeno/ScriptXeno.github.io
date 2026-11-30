@@ -9,8 +9,9 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/best-email-scraper-projects-github@main/best-email-scraper-projects-github.webp
   alt: The best projects focus not only on extracting emails but also on ensuring data quality and usability
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: email-outreach
 ---
-# Best Email Scraper Projects on GitHub with Strong Community Support
+## Best Email Scraper Projects on GitHub with Strong Community Support
 
 Open-source email scrapers remain popular among developers, marketers, researchers, and cybersecurity professionals who need to extract publicly available contact information from websites. GitHub hosts hundreds of email extraction projects, though, which makes it hard to tell which repositories are actually maintained, trusted, and useful versus abandoned or barely tested.
 
@@ -30,11 +31,13 @@ This guide compares seven email scraper projects on GitHub using live data pulle
 | [GHunt](https://github.com/mxrch/GHunt) | 19,543 | 1,714 | Apr 10, 2026 | Python | Yes |
 | [MailGrab](https://github.com/OCEANOFANYTHING/MailGrab) | 10 | 5 | Sep 11, 2026 | Python | Yes |
 
-Numbers came from the GitHub API (`api.github.com/repos/<owner>/<repo>`) on September 12, 2026. "Actively maintained" means at least one real commit in the six months before that date, not just an open repository. Stars and forks change constantly, so treat this table as a dated snapshot and check the repo yourself before relying on any of these for real work.
+Numbers came from the GitHub API (`api.github.com/repos/<owner>/<repo>`) on September 12, 2026. "Actively maintained" means at least one real commit in the six months before that date, not just an open repository. Stars and forks change constantly, so treat this table as a dated snapshot and check the repo yourself before relying on any of these for real work. MailGrab is built by the author of this blog.
 
 Two things stand out. First, the star counts split into two clear tiers: theHarvester and GHunt sit at 17,000 to 19,500 stars because both are general OSINT tools that security researchers use for far more than email addresses, while the five purpose-built email scrapers on this list top out at under 1,000. Second, three of the seven repositories have gone more than a year without a commit. A high star count from years ago does not tell you whether the code still works against today's websites.
 
 ## What makes a good email scraper project
+
+Most of these tools need a list of websites to start from. For local businesses, that list often comes from Google Maps; our [google-maps-scraper-kit review](/posts/google-maps-scraper-kit-claude-code-review/) covers one way to get it and the Terms of Service risk involved.
 
 A quality email scraper project typically includes active maintenance, clear documentation, positive community engagement, export capabilities (CSV, JSON, Excel), efficient crawling, email validation, and sensible error handling with duplicate removal. The best projects extract emails and keep the resulting data usable afterward.
 
@@ -64,7 +67,7 @@ GHunt is a well-known OSINT tool focused specifically on Google accounts, pullin
 
 ## 7. MailGrab
 
-*Disclosure: MailGrab is maintained by this post's author.*
+*Disclosure: MailGrab is built by the author of this blog.*
 
 MailGrab shipped its first tagged release, v2.0.0, on September 3, 2026, and it's a genuinely different tool than the single-line description you'll see elsewhere. The rewrite moved it from a single-threaded scraper to a concurrent, robots.txt-aware crawler, backed by a 43-test suite. What's new in v2.0.0:
 
@@ -74,7 +77,7 @@ MailGrab shipped its first tagged release, v2.0.0, on September 3, 2026, and it'
 - Per-seed hop limiting, sitemap-seeded discovery, structured `_emails.csv` and `_results.json` output with per-email source URLs, append/resume support, and optional MX-record validation
 - An MCP server (`mailgrab_mcp_server.py`) that exposes crawling as a `crawl_website` tool over the Model Context Protocol, so Claude Code, Claude Desktop, Cursor, GitHub Copilot, and Codex CLI can crawl a site and pull emails directly instead of shelling out to the CLI
 
-The repository itself is still small next to theHarvester or GHunt (10 stars, 5 forks), but its commit history is the most active of any tool here, with a real release in the days before this comparison was written. We've covered the full feature set in more depth in [our dedicated MailGrab post](https://scriptxeno.github.io/posts/mailgrab-the-ultimate-email-scraper/). Best for automated workflows, larger website networks, and AI coding agents that need email extraction as a callable tool rather than a shell command.
+The repository itself is still small next to theHarvester or GHunt (10 stars, 5 forks), but its commit history is the most active of any tool here, with a real release in the days before this comparison was written. We've covered the install and basics in [our original MailGrab post](/posts/mailgrab-the-ultimate-email-scraper/), and the v2.0.0 changes, including how the MCP server isolates each crawl, in [the MailGrab v2.0.0 write-up](/posts/mailgrab-v2-mcp-server-ai-coding-agents/). Best for automated workflows, larger website networks, and AI coding agents that need email extraction as a callable tool rather than a shell command.
 
 ## How to evaluate GitHub email scraper projects yourself
 
@@ -85,6 +88,8 @@ Community signals matter too, but read them in context: stars and forks measure 
 ## Legal and ethical considerations
 
 Email scraping sits in a legal gray area depending on jurisdiction and how the data gets used. Scrape only publicly available information, respect robots.txt where it applies, follow the target website's terms of service, comply with GDPR and other relevant privacy regulations, and avoid unsolicited mass outreach with whatever you collect. Collecting data responsibly protects you and whoever you're collecting it about.
+
+If you do go on to email the people on a list, the sending side has its own rules. Our [comparison of open-source bulk email senders](/posts/best-bulk-email-sender-free/) covers the tools, and the [open-source email outreach hub](/email-outreach/) collects the rest of this series, from mail servers to domain warm-up.
 
 ## Final thoughts
 

@@ -10,9 +10,10 @@ image:
   alt: docker-mailserver secure self-hosted mail server with docker
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
+hub: email-outreach
 ---
 
-# **docker-mailserver: Self-Hosted, Full-Featured Mail Solution with Docker**
+## **docker-mailserver: Self-Hosted, Full-Featured Mail Solution with Docker**
 
 Are you tired of relying on third-party email providers? Want full control of your mail environment without giving up convenience or security? You’re not alone.
 
@@ -30,7 +31,7 @@ And yes, self-hosted email doesn’t have to be a nightmare.
 
 ## Meet docker-mailserver
 
-[**docker-mailserver**](https://shrinkme.ink/OzP2B2) is a fully-fledged, feature-rich, and secure mail server setup – all containerized and easy to deploy. With over **11K GitHub stars** and contributions from hundreds of developers, it’s one of the most trusted open-source mail server stacks.
+[**docker-mailserver**](https://github.com/docker-mailserver/docker-mailserver) is a fully-fledged, feature-rich, and secure mail server setup – all containerized and easy to deploy. With nearly **20,000 GitHub stars** (19,786 as of November 2026, MIT-licensed) and contributions from hundreds of developers, it’s one of the most trusted open-source mail server stacks.
 
 It combines the best open-source tools into a seamless Docker-based experience.
 
@@ -109,7 +110,7 @@ Managing users, setting up aliases, configuring DKIM? All of that is handled wit
 ./setup.sh config dkim
 ```
 
-Simple, right?
+Simple, right? Generating the DKIM key is only half the job: you still have to publish it, along with SPF and DMARC records, in your domain's DNS. The DNS section of our [BillionMail setup guide](/posts/self-host-billionmail-bulk-email-guide/) explains what each of those records does and how to roll out DMARC safely; the same records apply here.
 
 ### Dockerized Deployment
 
@@ -246,10 +247,10 @@ Integrated with Docker logging mechanisms, you can monitor your mail flow using 
 
 One of the best things about docker-mailserver is its **strong documentation and active community**.
 
-- 📖 [Official Docs](https://shrinkme.ink/0qQtFv)
-- 💬 [GitHub Discussions](https://shrinkme.ink/Hii5j)
-- 🐛 [Issue Tracker](https://shrinkme.ink/3ema)
-- 🌟 [GitHub Stars](https://shrinkme.ink/OzP2B2)
+- 📖 [Official Docs](https://docker-mailserver.github.io/docker-mailserver/latest/)
+- 💬 [GitHub Discussions](https://github.com/docker-mailserver/docker-mailserver/discussions)
+- 🐛 [Issue Tracker](https://github.com/docker-mailserver/docker-mailserver/issues)
+- 🌟 [GitHub Stars](https://github.com/docker-mailserver/docker-mailserver)
 
 The documentation is thorough, versioned, and constantly maintained – whether you’re a beginner or a sysadmin, everything is explained clearly.
 
@@ -261,6 +262,7 @@ The documentation is thorough, versioned, and constantly maintained – whether 
 - **Privacy Enthusiasts:** Host your mail on your terms, with no tracking or surveillance.
 - **Startups:** Custom domains, secure email, and no vendor lock-in.
 - **Developers & Sysadmins:** Easily script, backup, and automate your entire mail flow.
+- **Newsletters and bulk sending:** docker-mailserver handles delivery, not campaigns. Pair it with a sender such as listmonk or phpList; our [comparison of open-source bulk email senders](/posts/best-bulk-email-sender-free/) covers which one fits. If you'd rather have the mail server and campaign tool in one stack, [BillionMail](/posts/self-host-billionmail-bulk-email-guide/) bundles both.
 
 ---
 
@@ -277,10 +279,12 @@ It’s modern, secure, and incredibly flexible. Whether you’re a dev who wants
 
 ## Useful Resources
 
-- [Official GitHub Repository](https://shrinkme.ink/OzP2B2)
-- [Project Website and Docs](https://shrinkme.ink/0qQtFv)
-- [Docker Hub Image](https://shrinkme.ink/diBQMKY)
-- [Quick Start Guide](https://shrinkme.ink/ALXln)
+More on self-hosted email and sending at scale is collected in our [open-source email outreach hub](/email-outreach/).
+
+- [Official GitHub Repository](https://github.com/docker-mailserver/docker-mailserver)
+- [Project Website and Docs](https://docker-mailserver.github.io/docker-mailserver/latest/)
+- [Docker Hub Image](https://hub.docker.com/r/mailserver/docker-mailserver)
+- [Quick Start Guide](https://docker-mailserver.github.io/docker-mailserver/latest/usage/)
 
 ---
 

@@ -10,6 +10,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-google-maps-scraper-kit-claude-code-review-images@main/feature-sm.webp
   alt: "Hand-drawn poster illustration of a cracked, overheating Google Maps location pin spilling phone, email, and contact-card icons, headline reading You're one job away from a block"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: email-outreach
 ---
 ## TL;DR
 
@@ -90,6 +91,10 @@ The kit itself has a single commit author — the maintainer. Its two most subst
 ## The honest read
 
 This is a well-executed, honestly documented wrapper around someone else's substantial, actively used open-source scraper — not a novel scraping breakthrough, and it doesn't claim to be one. The engineering choices that matter (stripping 34 raw fields to 8 useful ones, doing social enrichment with zero LLM tokens, binding to localhost by default, warning before the fold instead of burying the ToS risk in a footnote) are good instincts. The parts that matter if you're deciding whether to depend on it: it's had zero commits to its core code in roughly three months, all three open pull requests are unaddressed bug fixes from strangers, and its maintainer's broader body of work suggests a build-and-move-on pattern rather than long-term stewardship. None of that makes it unsafe to try for a one-off lead list. It does mean you're on your own if the pinned Docker image breaks again the way PR #1 describes, at least until someone else's fork fixes it first.
+
+## Where this fits in a lead pipeline
+
+A Maps export is usually the first step, not the last. Many listings have a website but no email address, so the next step is crawling those websites for contact addresses. [MailGrab](/posts/mailgrab-the-ultimate-email-scraper/) takes a list of URLs and does that, and since [v2.0.0](/posts/mailgrab-v2-mcp-server-ai-coding-agents/) it can run as an MCP tool, so the same Claude Code session that drove this kit can pass the website column straight to it. MailGrab is built by the author of this blog. Our [comparison of email scraper projects on GitHub](/posts/best-email-scraper-projects-github/) covers the alternatives. After that come verification and sending, which our [guide to open-source bulk email senders](/posts/best-bulk-email-sender-free/) covers. The same personal-data rules apply at every step, and the whole series lives in our [open-source email outreach hub](/email-outreach/).
 
 If you're evaluating this kind of tool as part of a wider stack, our [comparison of seven GitHub email scraper projects](https://scriptxeno.github.io/posts/best-email-scraper-projects-github/) uses the same live-stats-over-star-count approach, and our running list of [trending GitHub repositories](https://scriptxeno.github.io/posts/best-trending-github-repositories-2026/) covers other projects riding the same kind of visibility spike. If the idea of an AI agent driving a local Docker service with no authentication gives you pause, our [vibe-coding security checklist](https://scriptxeno.github.io/posts/indie-hacker-vibe-coding-security-checklist/) and our piece on the [skills.sh credential-theft campaign](https://scriptxeno.github.io/posts/skills-sh-credential-theft-campaign-checklist/) are both relevant background before installing any third-party Claude Skill you didn't write yourself. And if you're curious how a small, single-maintainer setup like this one compares to a documented production workflow, we've written up [how this blog itself runs on Claude Code and a custom MCP server](https://scriptxeno.github.io/posts/how-i-run-this-blog-claude-code-mcp-server/).
 

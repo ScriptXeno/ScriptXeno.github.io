@@ -9,6 +9,7 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-free-ai-coding-tools-2026-solo-developers-images@main/2026-08-19-best-free-ai-coding-tools-2026-solo-developers.webp
   alt: Grid of six free AI coding tool tiles for solo developers
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 ## Best Free AI Coding Tools in 2026 for Solo Developers (No Credit Card Needed)
 
@@ -32,7 +33,7 @@ With that context, here's what actually holds up.
 
 GitHub Copilot's free plan gives you 2,000 code completions and 50 chat requests a month, running on Claude Haiku 3.5 and GPT-4o mini, inside VS Code, JetBrains, Neovim, and Copilot CLI. No credit card is needed since it rides on your existing GitHub account. It's the easiest on-ramp for anyone who just wants inline suggestions and the occasional chat answer without installing anything new.
 
-It's also the plan most people run out of fastest. Fifty chat requests a month is one or two short debugging sessions, not a daily workflow, and the free tier excludes agent mode entirely along with access to Claude Sonnet or GPT-4o. Starting April 24, 2026, GitHub also began using free-tier interactions, including code snippets, to train and improve its models, which is worth knowing if you work on anything you'd rather not have logged for that purpose.
+It's also the plan most people run out of fastest. Fifty chat requests a month is one or two short debugging sessions, not a daily workflow, and the free tier excludes agent mode entirely along with access to Claude Sonnet or GPT-4o. Starting April 24, 2026, GitHub also began using free-tier interactions, including code snippets, to train and improve its models, which is worth knowing if you work on anything you'd rather not have logged for that purpose. If you are deciding whether to move up to a paid Copilot seat, our [GitHub Copilot vs Claude Code vs OpenCode comparison](/posts/github-copilot-vs-claude-code-vs-opencode/) covers what each paid plan actually costs.
 
 ### OpenCode plus Opencode Zen's free models: the option most lists underweight
 
@@ -44,6 +45,8 @@ The honest caveat, which we broke down in detail in our [Opencode Zen cost calcu
 
 Cursor's Hobby tier is free with no time limit and no credit card required, and it gets you the core Cursor editing experience with limited Agent requests and limited Tab completions. It's a reasonable way to try Cursor's IDE-first approach before deciding whether the $20-a-month Pro plan is worth it. Cursor stopped publishing one fixed numeric quota for Hobby sometime in mid-2026, so exact request counts vary by account and promotion, but multiple current reviews agree the tier is workable for evaluation and casual use, not for a full workday of professional coding.
 
+**Update, November 2026:** Cursor has since renamed and repriced its plans. The no-card tier is now simply called Free, with limited Agent and Chat usage and no third-party models. The cheapest paid plan is Plus at $8/month, which covers only Cursor's own and Grok models; Claude, Gemini and GPT models need Premium ($30/month) or higher and are billed at API list price ([Cursor pricing docs](https://cursor.com/docs/account/pricing)). Our [Cursor vs Claude Code comparison](/posts/cursor-vs-claude-code-comparison/) has the full side-by-side.
+
 ### Amazon Q Developer: the free tier that doesn't need an AWS account
 
 This one gets skipped constantly because people assume anything with "Amazon" in the name requires a full AWS account and a card on file. It doesn't, not for the free tier. Amazon Q Developer's Free plan runs on an AWS Builder ID, a separate personal profile that Amazon explicitly designed to not require an AWS account or payment method. You get unlimited code completions plus roughly 50 agentic requests a month across chat, code transformation, and vulnerability scanning. It's a strong pick if you're already writing anything that touches AWS services, since Q's suggestions lean toward AWS-aware patterns that generic models don't always get right.
@@ -54,7 +57,7 @@ Windsurf (the product formerly branded as Codeium) offers a free plan with unlim
 
 ### Google Antigravity: what replaced the old free Gemini Code Assist
 
-Since Gemini Code Assist for individuals is no longer serving requests, Antigravity is Google's current free answer for solo developers, and it's worth including here precisely because so many older lists still point at the product it replaced. Antigravity remains in free public preview with no stated cost for the Individual plan, running on Gemini 3 Pro, but the daily allowance has already dropped from 250 agent requests to 20 since the tool launched. Treat it as a genuinely free way to try Google's current coding agent, not as a stable daily driver you can plan around long term. Google has changed the terms on this category of product before, and there's no indication it's done.
+Since Gemini Code Assist for individuals is no longer serving requests, Antigravity is Google's current free answer for solo developers, and it's worth including here precisely because so many older lists still point at the product it replaced. Antigravity remains in free public preview with no stated cost for the Individual plan, running on Gemini 3 Pro, but the daily allowance has already dropped from 250 agent requests to 20 since the tool launched. Treat it as a genuinely free way to try Google's current coding agent, not as a stable daily driver you can plan around long term. Google has changed the terms on this category of product before, and there's no indication it's done. Our earlier [look at Google Antigravity](/posts/google-antigravity/) covers what the tool does and how it started.
 
 ### A cheaper path if you have the hardware
 
@@ -62,7 +65,7 @@ If you're comfortable running models locally, OpenCode also connects to Ollama a
 
 ### How to actually choose, as one person
 
-If you mostly want inline suggestions inside an editor you already use, start with GitHub Copilot Free and don't overthink it. If you want an actual agent that can plan, edit across files, and run commands without you watching a spending counter, OpenCode with Opencode Zen's free models is the strongest fit precisely because the request allowance isn't the tightest number on this list. AWS-adjacent developers get more mileage from Amazon Q Developer's Builder ID tier than the generic options give them. And if your actual goal is running Claude models specifically, none of the truly free tiers get you there. Zen's pay-as-you-go rates are still the cheapest legitimate path, and we've done that math already.
+If you mostly want inline suggestions inside an editor you already use, start with GitHub Copilot Free and don't overthink it. If you want an actual agent that can plan, edit across files, and run commands without you watching a spending counter, OpenCode with Opencode Zen's free models is the strongest fit precisely because the request allowance isn't the tightest number on this list. AWS-adjacent developers get more mileage from Amazon Q Developer's Builder ID tier than the generic options give them. And if your actual goal is running Claude models specifically, none of the truly free tiers get you there. Zen's pay-as-you-go rates are still the cheapest legitimate path, and we've done that math already. If you are ready to pay and want the wider picture, our [ranked comparison of AI coding assistants](/posts/best-ai-coding-assistants-2026-tested-and-ranked/) covers the paid tools, and the [Claude Code hub](/claude-code/) collects all our guides in one place.
 
 ### Frequently asked questions
 

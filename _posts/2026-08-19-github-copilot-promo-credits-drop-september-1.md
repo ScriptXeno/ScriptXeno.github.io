@@ -1,6 +1,6 @@
 ---
-title: "GitHub Copilot's Promo Credits Drop September 1: What It Actually Costs Your Team"
-description: GitHub Copilot's boosted AI Credit allowance drops from 3,000 to 1,900 per Business seat (7,000 to 3,900 for Enterprise) on September 1, 2026. Real team-size scenarios, what actually consumes credits, and the budget controls to set before the deadline hits.
+title: "GitHub Copilot Credits After the Sept 1 Drop: Team Costs"
+description: Copilot's promo AI Credits ended September 1, 2026. Business seats fell from 3,000 to 1,900 credits a month, Enterprise from 7,000 to 3,900. Team cost math and budget controls.
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, AI, Developer Platforms]
@@ -9,22 +9,26 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-promo-credits-drop-september-1-images@main/2026-08-19-github-copilot-promo-credits-drop-september-1.webp
   alt: Bar chart showing GitHub Copilot's Business tier credits dropping from 3,000 to 1,900 on September 1
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
-## GitHub Copilot's Promo Credits Drop September 1: What It Actually Costs Your Team
+## GitHub Copilot's Promo Credits Dropped September 1: What It Costs Your Team
 
-GitHub moved Copilot to usage-based billing on June 1, 2026, replacing the old premium-request counter with a shared pool of "AI Credits" that gets spent per token instead of per request. To soften the landing, GitHub gave existing Copilot Business and Enterprise customers a bigger monthly credit allowance for the first three months of the new system. That boosted allowance ends on September 1, 2026, twelve days from when this is being written.
+> **Update (November 2026):** The promotional allowance is over. As of November 30, 2026, GitHub's [usage-based billing docs](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-organizations-and-enterprises) list only the standard allowances, 1,900 AI Credits per Business user and 3,900 per Enterprise user each month, with no promotional pool. GitHub also announced in an [August 28 changelog](https://github.blog/changelog/2026-08-28-upcoming-changes-to-github-copilot-policies-and-billing/) that, from October 1, 2026, existing Business and Enterprise customers paying by credit card or PayPal are charged upfront for assigned seats, and included usage may be prorated to match seat proration. Seat prices did not change. The scenarios below still apply to the standard allowance.
+{: .prompt-info }
 
-Most of the coverage of this change has repeated the two headline numbers (3,000 credits down to 1,900 for Business, 7,000 down to 3,900 for Enterprise) without showing what that actually means for a specific team's bill. That's the gap this post fills: real scenario math for a 3-person, 8-person, and 15-person team at light, medium, and heavy usage, plus the admin settings worth changing before the drop hits.
+GitHub moved Copilot to usage-based billing on June 1, 2026, replacing the old premium-request counter with a shared pool of "AI Credits" that gets spent per token instead of per request. To soften the landing, GitHub gave existing Copilot Business and Enterprise customers a bigger monthly credit allowance for the first three months of the new system. That boosted allowance ended on September 1, 2026. This post was first written on August 19, 2026, twelve days before the drop.
+
+Most of the coverage of this change has repeated the two headline numbers (3,000 credits down to 1,900 for Business, 7,000 down to 3,900 for Enterprise) without showing what that actually means for a specific team's bill. That's the gap this post fills: real scenario math for a 3-person, 8-person, and 15-person team at light, medium, and heavy usage, plus the admin settings worth changing.
 
 ### Quick answer
 
-On September 1, 2026, GitHub's temporary boosted AI Credit allowance for Copilot Business and Enterprise customers ends. Business seats fall from 3,000 credits a month back to the standard 1,900 (a 37 percent cut), and Enterprise seats fall from 7,000 to 3,900 (a 44 percent cut), while the seat price stays the same at $19 and $39. Nothing changes for autocomplete, since inline completions and Next Edit Suggestions remain free and unmetered; the squeeze lands on chat, agent mode, the Copilot coding agent, code review, and the CLI. The single most useful thing a team lead can do in the next twelve days is pull up the Copilot usage dashboard, compare current monthly credit burn against the smaller September number instead of the one the team has been living with since June, and decide now whether to allow metered overage or cap it, rather than finding out by surprise invoice.
+On September 1, 2026, GitHub's temporary boosted AI Credit allowance for Copilot Business and Enterprise customers ended. Business seats fell from 3,000 credits a month back to the standard 1,900 (a 37 percent cut), and Enterprise seats fell from 7,000 to 3,900 (a 44 percent cut), while the seat price stayed at $19 and $39. Nothing changed for autocomplete, since inline completions and Next Edit Suggestions remain free and unmetered; the squeeze lands on chat, agent mode, the Copilot coding agent, code review, and the CLI. The most useful thing a team lead can do is pull up the Copilot usage dashboard, compare monthly credit burn against the standard allowance rather than the promotional one from the summer, and decide whether to allow metered overage or cap it, rather than finding out by surprise invoice.
 
-### What actually changes on September 1
+### What changed on September 1
 
-Nothing about seat pricing moves. Copilot Business still costs $19 a user a month and Copilot Enterprise still costs $39. What shrinks is the included AI Credit allowance bundled into that seat price, and only for organizations that were already on Business or Enterprise before the usage-based system launched. GitHub gave those existing customers a temporary bump, roughly $30 worth of credits a month for Business and $70 worth for Enterprise, running from June 1 through September 1, 2026. After that, the allowance reverts to the standard rate that actually matches the seat price: 1,900 credits (about $19 worth) for Business and 3,900 credits (about $39 worth) for Enterprise, at the fixed conversion of 1 AI Credit equals $0.01.
+Nothing about seat pricing moved. Copilot Business still costs $19 a user a month and Copilot Enterprise still costs $39. What shrank is the included AI Credit allowance bundled into that seat price, and only for organizations that were already on Business or Enterprise before the usage-based system launched. GitHub gave those existing customers a temporary bump, roughly $30 worth of credits a month for Business and $70 worth for Enterprise, running from June 1 through September 1, 2026. After that, the allowance reverts to the standard rate that actually matches the seat price: 1,900 credits (about $19 worth) for Business and 3,900 credits (about $39 worth) for Enterprise, at the fixed conversion of 1 AI Credit equals $0.01.
 
-In other words, the last three months haven't been the normal state of Copilot billing. They've been a grace period, and any usage habits a team built up since June were built against a pool that's about to shrink by more than a third.
+In other words, June through August 2026 was not the normal state of Copilot billing. It was a grace period, and any usage habits a team built up over the summer were built against a pool that then shrank by more than a third.
 
 ### How AI Credits actually work
 
@@ -62,11 +66,11 @@ Because credits pool at the organization level, team size changes the risk profi
 
 The same mechanics apply one tier up. An 8-seat Enterprise org sees its pool fall from 56,000 credits (7,000 a seat) to 31,200 (3,900 a seat), a drop of nearly 25,000 credits, close to $250 worth of included usage disappearing on September 1 regardless of whether that org's usage habits have adjusted for it.
 
-### What to do before September 1
+### Budget controls worth setting
 
-A few concrete things are worth doing with the time left, most of them inside GitHub's own billing and AI Controls settings.
+A few concrete things are worth doing, most of them inside GitHub's own billing and AI Controls settings.
 
-1. Pull the Copilot usage dashboard now and look at actual monthly credit burn per seat, not the seat price. Compare that number against 1,900 (Business) or 3,900 (Enterprise), not against the promotional number the team has been running against since June.
+1. Pull the Copilot usage dashboard and look at actual monthly credit burn per seat, not the seat price. Compare that number against 1,900 (Business) or 3,900 (Enterprise), not against the old promotional number.
 2. Decide deliberately whether overage should be allowed at $0.01 a credit or blocked outright, rather than leaving whatever the default happens to be. GitHub's AI Controls include a policy toggle for this, and it's worth an explicit decision either way.
 3. Set a universal user-level budget above the per-license value if pooling across the team is the goal, and enable the "stop usage when budget limit is reached" toggle if a hard ceiling matters more than uninterrupted access.
 4. Give known heavy users an individual budget override instead of raising the cap for everyone. It targets the actual source of overage risk without loosening the limit for teammates who were never close to it.
@@ -74,19 +78,19 @@ A few concrete things are worth doing with the time left, most of them inside Gi
 6. Push routine, low-stakes work toward cheaper models in the model picker and save frontier or premium models for tasks that actually need them. Since cost is driven by tokens and model rate rather than a flat per-request charge, this single habit change moves the credit math more than almost anything else on this list.
 7. Remember that completions and Next Edit Suggestions don't touch the credit pool at all. Routing simple inline work through chat or agent mode when it doesn't need to be there is spending credits for no reason.
 
-None of this requires waiting for September 1. The dashboard, budgets, and model picker work the same way today as after the drop, so a team can simulate the smaller pool this week by watching how close current usage already sits to the standard number.
+The dashboard, budgets, and model picker are the same tools before and after the drop, so a team can check in any given week how close current usage sits to the standard number.
 
 If the numbers above make Copilot look expensive for a specific team's usage pattern, it's worth comparing against what else is out there, including tools that cost nothing for lighter workloads, rounded up separately in our [guide to free AI coding tools for solo developers](https://scriptxeno.github.io/posts/best-free-ai-coding-tools-2026-solo-developers/). We used a similar approach, real published rates against realistic usage tiers, in our [Claude Code and Opencode Zen cost calculator](https://scriptxeno.github.io/posts/claude-code-opencode-zen-cost-calculator/), for a side-by-side against a different tool's actual math.
 
 ### Frequently asked questions
 
-**When exactly does the Copilot credit drop happen?**
-September 1, 2026. The boosted promotional allowance runs from June 1 through September 1, 2026, and the standard, lower allowance takes over from that date.
+**When did the Copilot credit drop happen?**
+September 1, 2026. The boosted promotional allowance ran from June 1 through September 1, 2026, and the standard, lower allowance applies from that date.
 
-**Does the seat price go up on September 1?**
-No. Copilot Business stays at $19 a user a month and Copilot Enterprise stays at $39 a user a month. What changes is the size of the AI Credit allowance bundled into that price, not the price itself.
+**Did the seat price go up on September 1?**
+No. Copilot Business stayed at $19 a user a month and Copilot Enterprise at $39 a user a month. What changed was the size of the AI Credit allowance bundled into that price, not the price itself.
 
-**Will my team automatically get charged more after September 1?**
+**Does my team automatically get charged more now?**
 Only if usage exceeds the smaller pool and the organization has left metered overage enabled, which bills at $0.01 a credit. A team that disables the overage policy or sets a hard-stop budget instead loses access to credit-consuming features once the pool runs out, rather than accruing a bigger bill.
 
 **Do code completions get affected by this change?**

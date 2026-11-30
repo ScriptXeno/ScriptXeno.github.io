@@ -10,14 +10,28 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-n8n-vs-zapier-vs-make-comparison-images@main/thumb-800w.webp
   alt: "Hand-drawn illustration of n8n, Zapier, and Make personified on a winner's podium, with an unclaimed trophy in front"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: self-hosted-automation
 ---
 ## TL;DR
 
 - **The billing unit matters more than the sticker price.** n8n charges per **workflow execution**, Zapier charges per **task (each action step)**, and Make charges per **credit (each module call)** — so the same multi-step workflow run thousands of times a month can cost wildly different amounts on each platform, independent of list price ([n8n.io/pricing](https://n8n.io/pricing/), [zapier.com/pricing](https://zapier.com/pricing), [make.com/en/pricing](https://www.make.com/en/pricing)).
 - **n8n is the only one of the three you can self-host for free**, with no execution cap on its open-source Community edition. That control comes with a real maintenance burden: [The Hacker News](https://thehackernews.com/search/label/n8n) documented a CVSS 10.0 unauthenticated RCE and a separate CVSS 9.9 authenticated command-execution flaw, both disclosed in [January 2026](https://thehackernews.com/2026/01/critical-n8n-vulnerability-cvss-100-lets.html), plus [4,576 leaked API tokens exposing live self-hosted instances](https://thehackernews.com/2026/08/leaked-n8n-api-tokens-exposed-live.html) found by GitGuardian in August 2026.
 - **Zapier still wins decisively on raw integration count** — [9,000+ apps](https://zapier.com/developer-platform) versus Make's [3,000+](https://www.make.com/en/ai-agents) and n8n's 400 to 1,200+ built-in nodes, a range that depends entirely on counting method (see below).
-- **Make cut its paid plans roughly 25% in September 2026** — Core $12→$9, Pro $21→$16, Teams $38→$29 — in what reads as a direct response to n8n's growing cost advantage at scale ([neomanex.com](https://neomanex.com/news/make-cuts-paid-plan-pricing-september-2026)).
+- **Make cut its paid plans roughly 25% in September 2026** — Core $12→$9, Pro $21→$16, Teams $38→$29 — in what reads as a direct response to n8n's growing cost advantage at scale ([neomanex.com](https://neomanex.com/news/make-cuts-paid-plan-pricing-september-2026)). As of November 2026 we could not confirm the lower prices are still in place; see the note under the table below.
 - **All three shipped real agentic-AI products in 2026**: n8n's LangChain-native AI nodes, Zapier Agents, and Make's Maia copilot with Make AI Agents. Only n8n gives you full, self-hosted, code-level control over how that agent actually runs.
+
+## At a glance (prices as of November 2026)
+
+| | n8n | Zapier | Make |
+|---|---|---|---|
+| **Billing unit** | Workflow execution (any number of steps) | Task (each action step; triggers are free) | Credit (roughly one per module run) |
+| **Free tier** | Self-hosted Community Edition with no execution cap; n8n Cloud has a free trial only | Free plan: 100 tasks/month, two-step Zaps | Free plan: 1,000 credits/month |
+| **Entry paid plan** | Starter: €20/month billed annually, 2,500 executions | Professional: $19.99/month billed annually ($29.99 monthly), 750 tasks | Core: 10,000 credits; $9–12/month billed annually, depending on the source (see note) |
+| **Self-hosting** | Yes. Community Edition is free; Business (€667/month, annual) is self-hosted only for now | No | No |
+| **AI features** | AI Agent node, LangChain-based AI nodes, MCP connections | Zapier Agents, AI by Zapier (model-tiered pricing since June 15, 2026) | Maia copilot, Make AI Agents |
+| **Best for** | Complex, high-volume or self-hosted workflows | Non-technical users, simple two-app automations, niche integrations | Visual building with lower per-step cost, without running a server |
+
+n8n and Zapier figures are from [n8n.io/pricing](https://n8n.io/pricing/) and [zapier.com/pricing](https://zapier.com/pricing), checked November 30, 2026. Make's pricing page loads its prices in the browser, so we could not read them directly, and third-party trackers disagree: sources read in September 2026 showed Core at $9/month billed annually, while [Latenode's Make pricing page](https://latenode.com/blog/make-com-pricing), updated November 26, 2026, lists $12. Check [make.com/en/pricing](https://www.make.com/en/pricing) before you buy.
 
 If you've spent any time evaluating workflow automation tools, you already know the marketing pages all sound the same: thousands of integrations, drag-and-drop simplicity, "AI-powered" everything. What actually differentiates n8n, Zapier, and Make in September 2026 is less glamorous than that — it's how each one counts your usage and bills you for it, how much of the stack you're allowed to own, and how far each one has actually gotten with agentic AI versus just slapping the word on a feature page. This is the same territory we covered when comparing [n8n against OpenClaw and a custom-built agent](https://scriptxeno.github.io/posts/n8n-vs-openclaw-vs-custom-agent/) — but here the fight is specifically among the three tools most small businesses actually shortlist for "connect app A to app B."
 
@@ -27,12 +41,12 @@ If you've spent any time evaluating workflow automation tools, you already know 
 
 n8n's [pricing page](https://n8n.io/pricing/) lists four cloud tiers, billed annually:
 
-- **Starter**: €20/month — 2,500 executions/month, 5 concurrent executions, 1 shared project, 2,300 AI credits/month.
+- **Starter**: €20/month — 2,500 executions/month, 5 concurrent executions, 1 shared project, 1,600 Assistant credits/month (n8n's page showed 2,300 AI credits when this post was first written).
 - **Pro**: €50/month — 10,000 executions/month, 20 concurrent executions, 3 shared projects.
 - **Business**: €667/month — 40,000 executions/month, 6 shared projects, SSO/SAML/LDAP, Git-based version control.
 - **Enterprise**: custom, unlimited shared projects, 200+ concurrent executions.
 
-Every cloud tier includes unlimited users, unlimited workflows, and every integration — no premium-app gating, which is a real differentiator from the other two. The bigger story is the **self-hosted Community Edition**: free, open-source under n8n's fair-code license, with no cap on executions. You pay only for the server, commonly cited around $4–7/month on a small VPS ([nocode.mba](https://www.nocode.mba/articles/n8n-pricing), [goodspeed.studio](https://goodspeed.studio/blog/n8n-pricing)). A self-hosted Business tier also exists at $800/month billed annually, with a 50% startup discount for companies under 20 employees ([n8n pricing](https://n8n.io/pricing/)).
+Every cloud tier includes unlimited users, unlimited workflows, and every integration — no premium-app gating, which is a real differentiator from the other two. The bigger story is the **self-hosted Community Edition**: free, open-source under n8n's fair-code license, with no cap on executions. You pay only for the server, commonly cited around $4–7/month on a small VPS ([nocode.mba](https://www.nocode.mba/articles/n8n-pricing), [goodspeed.studio](https://goodspeed.studio/blog/n8n-pricing)). Our [self-hosted n8n installation guide](/posts/how-to-self-host-n8n-installation-guide/) covers the Docker Compose setup, VPS sizing and the encryption-key mistake that breaks saved credentials. As of November 2026, n8n's pricing page lists Business as self-hosted only, with a waitlist for a hosted version ([n8n pricing](https://n8n.io/pricing/)).
 
 ### Zapier
 
@@ -115,9 +129,9 @@ On migration patterns: the dominant direction is Zapier-to-n8n, driven mostly by
 
 If you're non-technical, need a native integration for some obscure tool, and your automations are simple two-app triggers, start with Zapier's Free or Professional plan. The 9,000-app catalog and the fastest setup of the three make it the lowest-friction choice, and you should just budget for the fact that costs climb fast once you add steps or scale volume.
 
-If you want a real visual builder with better cost-per-operation than Zapier and you're not ready to manage your own server, Make is the sensible middle ground — especially now that its paid tiers are 25% cheaper than they were in August 2026.
+If you want a real visual builder with better cost-per-operation than Zapier and you're not ready to manage your own server, Make is the sensible middle ground — especially if the September 2026 price cut is still in effect when you check.
 
-If your workflows are complex, high-volume, or need to touch an LLM in a genuinely agentic way — and especially if data residency or "nothing leaves our infrastructure" matters — self-hosted n8n is the strongest technical choice, provided you or someone on your team treats it like any other exposed service that needs patching. That's the same call-out we made comparing n8n against [OpenClaw and a custom agent build](https://scriptxeno.github.io/posts/n8n-vs-openclaw-vs-custom-agent/): the platform with the most control also carries the most operational responsibility, and pretending otherwise is how a "free" self-hosted tool ends up costing more in incident response than a SaaS subscription ever would. If reducing operating cost is the actual goal here rather than automation for its own sake, it's worth reading that goal against our broader piece on [smart technology and operational cost reduction](https://scriptxeno.github.io/posts/smart-technology-operational-cost-reduction/) before you commit to a platform.
+If your workflows are complex, high-volume, or need to touch an LLM in a genuinely agentic way — and especially if data residency or "nothing leaves our infrastructure" matters — self-hosted n8n is the strongest technical choice, provided you or someone on your team treats it like any other exposed service that needs patching. The [installation guide](/posts/how-to-self-host-n8n-installation-guide/) is the place to start, and our [self-hosted automation hub](/self-hosted-automation/) collects the rest of our n8n coverage. That's the same call-out we made comparing n8n against [OpenClaw and a custom agent build](https://scriptxeno.github.io/posts/n8n-vs-openclaw-vs-custom-agent/): the platform with the most control also carries the most operational responsibility, and pretending otherwise is how a "free" self-hosted tool ends up costing more in incident response than a SaaS subscription ever would. If reducing operating cost is the actual goal here rather than automation for its own sake, it's worth reading that goal against our broader piece on [smart technology and operational cost reduction](https://scriptxeno.github.io/posts/smart-technology-operational-cost-reduction/) before you commit to a platform.
 
 ## FAQ
 

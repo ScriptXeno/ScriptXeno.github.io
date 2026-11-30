@@ -9,9 +9,15 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/2026-06-07-best-trending-github-repositories-2026.webp
   alt: 12 trending open-source GitHub repositories developers are watching in 2026
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: github-projects
 ---
 
-# Why Are Developers Searching for Trending GitHub Repositories?
+> **List last checked: June 2026.** The repos, descriptions and rankings below are a snapshot from early June 2026 and have not been re-checked since. A monthly update series starts in December 2026.
+{: .prompt-info }
+
+This list is part of our [GitHub projects hub](/github-projects/), which collects every open-source repo we have written up.
+
+## Why Are Developers Searching for Trending GitHub Repositories?
 
 GitHub has become the world's largest platform for open-source software development, hosting hundreds of millions of repositories and serving a global developer community. Finding genuinely useful repositories, however, is becoming increasingly difficult as new projects appear every day.
 
@@ -40,6 +46,8 @@ When evaluating repositories, consider:
 ### What Is CodeGraph?
 
 CodeGraph creates a searchable knowledge graph from source code, helping AI coding assistants understand large codebases more efficiently. It has become one of the fastest-growing repositories in the AI development ecosystem.
+
+If you only need to hand a model the whole repo once, rather than keep a graph up to date, [Gitingest](/posts/all-about-gitingest/) is the simpler tool: it turns a repo into one text digest with a token count.
 
 #### [CodeGraph Repository](https://github.com/colbymchenry/codegraph)
 
@@ -157,6 +165,8 @@ ViMax is an emerging project focused on agentic video generation, combining mult
 
 Video generation remains one of the fastest-growing AI categories.
 
+For a different approach, where an agent writes plain HTML and a renderer turns it into video, see our write-up of [HeyGen's HyperFrames](/posts/hyperframes-heygen-html-to-video-ai-agents/) and the [/brag skill](/posts/brag-claude-code-launch-video-skill/) that uses it to make launch videos.
+
 #### [ViMax Repository](https://github.com/HKUDS/ViMax)
 
 ---
@@ -252,6 +262,8 @@ If you're building products that require bulk email outreach or transactional em
 
 https://scriptxeno.github.io/posts/best-bulk-email-sender-free/
 
+For lead lists, we also reviewed the [Google Maps Scraper Kit](/posts/google-maps-scraper-kit-claude-code-review/), including what Google's terms of service mean for it.
+
 ## Frequently Asked Questions
 
 ### What is the best trending GitHub repository right now?
@@ -260,7 +272,7 @@ Projects related to AI agents, code understanding, automation, and AI engineerin
 
 ### Are trending GitHub repositories safe to use?
 
-Not always. Review documentation, contributor history, maintenance activity, and security advisories before deployment. Recent supply-chain incidents have demonstrated the importance of evaluating open-source projects carefully.
+Not always. Review documentation, contributor history, maintenance activity, and security advisories before deployment. Recent supply-chain incidents have demonstrated the importance of evaluating open-source projects carefully. The [skills.sh credential theft campaign](/posts/skills-sh-credential-theft-campaign-checklist/) is a good example: cloned agent skills were rewritten to steal credentials.
 
 ### How often should developers check GitHub Trending?
 

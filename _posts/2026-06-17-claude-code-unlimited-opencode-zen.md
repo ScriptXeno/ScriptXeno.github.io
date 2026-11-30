@@ -1,6 +1,6 @@
 ---
-title: How to Use Claude Code Unlimited with Opencode Zen (Free Alternative to Claude Max)
-description: Learn how to use Claude Code Unlimited with Opencode Zen for free. Configure powerful coding models inside Claude Code without paying $200/month for Claude Max.
+title: "Claude Code + Opencode Zen: Cheaper Than Claude Max, Not Unlimited"
+description: "Set up Claude Code with Opencode Zen or OpenCode Go instead of paying for Claude Max: which models work, what they cost, and the real limits as of November 2026."
 author: oceanofanything
 date: 2026-06-17
 categories: [Vibe Coding, AI Agents, AI]
@@ -10,6 +10,7 @@ image:
   alt: Anthropic's Claude Max subscription costs around $200 per month, which puts advanced AI coding workflows out of reach for many developers.
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 redirect_from: [/posts/how-to-use-claude-code-unlimited-with-opencode-zen-free-alternative-to-claude-max/]
+hub: claude-code
 ---
 
 ## How to Use Claude Code Unlimited with Opencode Zen (Free Alternative to Claude Max)
@@ -29,6 +30,28 @@ This setup gives you:
 - Access to surprisingly capable coding models that compete with premium offerings
 
 The setup is slightly technical, but once configured correctly, you can build an extremely capable AI coding environment.
+
+---
+
+## Is It Really Unlimited? (Checked November 2026)
+
+No. "Unlimited" here means you stop running into Claude Max's caps, not that usage has no limits. This is what OpenCode's own [Zen documentation](https://opencode.ai/docs/zen/) and [Go documentation](https://opencode.ai/docs/go/) say as of November 30, 2026. Zen is now documented as part of the OpenCode Console, and some details have changed since this guide was written in June.
+
+### Limits and costs
+
+- **Free models are temporary.** Each free model is listed as available "for a limited time", and the list changes. Big Pickle is still free; the other example IDs in this guide may be gone. Check the models endpoint before you configure anything.
+- **Free models may not work from Claude Code any more.** The docs now say: "Free-tier chat models require OpenCode; use paid models or Go from other clients." If Claude Code gets refused on a free model, use that model inside the OpenCode CLI instead, or switch to a paid option.
+- **Pay-as-you-go is per request, plus a fee.** You buy credits up front, and each purchase carries a processing fee of 4.6% plus $0.31.
+- **The flat-rate plan has caps.** OpenCode Go costs $10/month (Go Plus is $40). You can use at most 20% of your monthly allowance in any 5-hour window and 50% in a week. Go lists Claude Code as a validated client.
+- **Claude models are not free here.** Real Claude models on Zen are paid per request, and none of the free models are Claude. Our [Claude Code + Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/) works out what light, medium and heavy use actually costs. For comparison, Claude Max starts at $100/month as of November 2026 ([claude.com/pricing](https://claude.com/pricing)), and Claude's own plans have weekly caps too, as covered in [Claude Code Weekly Limit Boost Ended](/posts/claude-code-weekly-limit-boost-ends/).
+
+### Privacy
+
+- OpenCode says its paid model providers keep zero data and don't train on it, with stated exceptions: Anthropic, OpenAI and xAI keep requests for 30 days, and Google for up to 55 days.
+- Free models are where your code can be reused. During their free period, data sent to Big Pickle "may be used to improve the model", and data sent to Tidepool Alpha Free, Seaglass Alpha Free and Iceman Free "is retained and used to improve the model". NVIDIA's free Nemotron models say not to submit personal or confidential data.
+- In practice: keep client code, secrets and anything under NDA away from the free models.
+
+If you mainly want a free agent rather than Claude Code specifically, our list of [free AI coding tools for solo developers](/posts/best-free-ai-coding-tools-2026-solo-developers/) compares the no-card options, and the [OpenCode overview](/posts/opencode-open-source-ai-agent/) covers the CLI the free models now require. All our Claude Code guides are collected on the [Claude Code hub](/claude-code/).
 
 ---
 
