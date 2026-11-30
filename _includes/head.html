@@ -65,6 +65,32 @@
     {% endif %}
   {% endif %}
 
+  {% if page.layout == 'home' and paginator.page == 1 %}
+    <!-- Organization JSON-LD for the brand (logo / knowledge panel signals), homepage only -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": {{ site.title | jsonify }},
+      "url": "{{ '/' | absolute_url }}",
+      "logo": {{ site.logo | jsonify }},
+      "description": {{ site.description | strip | jsonify }},
+      "founder": {
+        "@type": "Person",
+        "name": {{ site.data.authors.oceanofanything.name | jsonify }},
+        "url": "{{ '/about/' | absolute_url }}",
+        "sameAs": {{ site.social.links | jsonify }}
+      },
+      "sameAs": ["https://github.com/ScriptXeno"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "editorial",
+        "url": "{{ '/about/' | absolute_url }}"
+      }
+    }
+    </script>
+  {% endif %}
+
   {% if page.layout == 'post' %}
     <!-- BreadcrumbList JSON-LD, mirroring the visible Home > Post Title nav in topbar.html -->
     <script type="application/ld+json">
