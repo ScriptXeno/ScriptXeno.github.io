@@ -183,18 +183,26 @@
   <!-- Font Awesome Icons: subset bundled into the compiled theme stylesheet above
        (see _sass/base/_fontawesome.scss) instead of loading the full jsDelivr bundle here. -->
 
+  <!-- Speculation Rules: prefetch internal pages when a visitor shows intent (hover/touch). Prefetch only, never
+       prerender, so deferred analytics can't count pages nobody opened. Unsupported browsers ignore it. -->
+  <script type="speculationrules">
+    {"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/*.xml"}}, {"not": {"selector_matches": "[rel~=nofollow]"}}]}, "eagerness": "moderate"}]}
+  </script>
+
   <!-- RSS Feed Link -->
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/rss.xml' | relative_url }}">
 
   <!-- 3rd-party Dependencies -->
 
   {% if site.toc and page.toc %}
-    <link rel="stylesheet" href="{{ site.data.origin[type].toc.css | relative_url }}">
+    <link rel="stylesheet" href="{{ site.data.origin[type].toc.css | relative_url }}" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="{{ site.data.origin[type].toc.css | relative_url }}"></noscript>
   {% endif %}
 
   {% if page.layout == 'page' or page.layout == 'post' %}
     <!-- Image Popup -->
-    <link rel="stylesheet" href="{{ site.data.origin[type].glightbox.css | relative_url }}">
+    <link rel="stylesheet" href="{{ site.data.origin[type].glightbox.css | relative_url }}" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="{{ site.data.origin[type].glightbox.css | relative_url }}"></noscript>
   {% endif %}
 
   <!-- Scripts -->

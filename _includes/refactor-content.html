@@ -243,12 +243,15 @@
       {% endif %}
 
       {% assign id = snippet | split: '"' | first %}
+      {% assign left = snippet | split: mark_end | first %}
+      {% assign heading_text = left | split: '">' | last | strip_html | strip | escape %}
       {% assign anchor = '<a href="#'
         | append: id
-        | append: '" class="anchor text-muted"><i class="fas fa-hashtag"></i></a>'
+        | append: '" class="anchor text-muted" aria-label="Link to section: '
+        | append: heading_text
+        | append: '"><i class="fas fa-hashtag" aria-hidden="true"></i></a>'
       %}
 
-      {% assign left = snippet | split: mark_end | first %}
       {% assign right = snippet | slice: left.size, snippet.size %}
       {% assign left = left | replace_first: '">', '"><span class="me-2">' | append: '</span>' %}
 
