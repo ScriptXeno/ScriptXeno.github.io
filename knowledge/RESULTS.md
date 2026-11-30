@@ -23,3 +23,10 @@ After: re-measure ~2026-12-14 (indexing) and ~2027-01-25 (traffic), same sources
 ## 2026-11-30 — Post: Trending GitHub Repos, Fall 2026 (commit 62004cc)
 
 Data-backed roundup (11,223 new repos, top 300 activity-checked, 14 picks). Time: ~2 h including two ThinkPad studies. Live GEO score 87 (excellent; site sitemap average 80.1 the same day). Indexing requested in GSC and IndexNow 200 on 2026-11-30. Measure: GSC impressions/indexing ~2026-12-14; Bing/DDG organic sessions vs the June trending post (52 bing + 22 ddg sessions in the 90 days to 2026-11-30).
+
+## 2026-11-30 — Engine modernisation + Chirpy 7.6.0 (commits ef41d39..8e32cc6)
+
+- Accessibility (Lighthouse, posts): 92 -> 100. Homepage CLS: 0.28 (late font swap) -> 0.002 live (PSI mobile, 2026-11-30 17:52 UTC); homepage PSI mobile 94 / 100 / 100 / 100.
+- Hooks post LCP (local Lighthouse, live URL): 4.6 s -> 3.9 s after responsive 800w covers.
+- Chirpy 7.2.4 -> 7.6.0 via three-way merge; 624 built pages, 0 broken internal links.
+- Posts: hooks guide + refreshed free AI coding tools live Nov 30; local LLM Dec 2, email server Dec 4, AI code review Dec 6 via scheduled build. Measure GSC indexing ~2026-12-14.
