@@ -10,15 +10,16 @@ image:
   alt: MailGrab Email Scraper Banner
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: email-outreach
+last_modified_at: 2026-12-03 12:00:00 +0530
 ---
-## MailGrab – The Ultimate Email Scraper That Does It All
+## MailGrab: The Ultimate Email Scraper That Does It All
 
 > **Update:** MailGrab v2.0.0 (September 2026) adds concurrent crawling, robots.txt compliance by default and an MCP server for AI coding agents. Read [the MailGrab v2.0.0 post](/posts/mailgrab-v2-mcp-server-ai-coding-agents/) for what changed. MailGrab is built by the author of this blog.
 {: .prompt-info }
 
 ## Table of Contents
 
-- [MailGrab – The Ultimate Email Scraper That Does It All](#mailgrab--the-ultimate-email-scraper-that-does-it-all)
+- [MailGrab: The Ultimate Email Scraper That Does It All](#mailgrab-the-ultimate-email-scraper-that-does-it-all)
   - [Table of Contents](#table-of-contents)
   - [What is MailGrab?](#what-is-mailgrab)
   - [What's New in MailGrab v2.0.0](#whats-new-in-mailgrab-v200)
@@ -42,7 +43,7 @@ hub: email-outreach
   - [Is It Legal to Use MailGrab?](#is-it-legal-to-use-mailgrab)
   - [Security and Privacy Considerations](#security-and-privacy-considerations)
   - [Tips to Maximize Your Scraping Results](#tips-to-maximize-your-scraping-results)
-  - [MailGrab in Action – Real-World Use Cases](#mailgrab-in-action--real-world-use-cases)
+  - [MailGrab in Action: Real-World Use Cases](#mailgrab-in-action-real-world-use-cases)
   - [MailGrab Alternatives](#mailgrab-alternatives)
   - [Conclusion](#conclusion)
   - [Frequently Asked Questions](#frequently-asked-questions)
@@ -51,7 +52,7 @@ hub: email-outreach
 
 ## What is MailGrab?
 
-Have you ever needed to collect a bunch of email addresses from websites but didn't want to manually copy and paste them one by one? Enter **MailGrab**, your new best friend in web scraping! Built using Python, MailGrab is a powerful, multi-platform tool that automatically finds and extracts email addresses from a list of URLs—and even digs into sub-URLs to make sure nothing's missed.
+Have you ever needed to collect a bunch of email addresses from websites but didn't want to manually copy and paste them one by one? Enter **MailGrab**, your new best friend in web scraping! Built using Python, MailGrab is a powerful, multi-platform tool that automatically finds and extracts email addresses from a list of URLs, and even digs into sub-URLs to make sure nothing's missed.
 
 ---
 
@@ -110,7 +111,7 @@ MailGrab runs on:
 
 ## Requirements Before Installation
 
-- Python 3.9 (specifically 3.9.0)
+- Python 3.9 or newer for the crawler (the [README](https://github.com/OCEANOFANYTHING/MailGrab#requirements) asks for 3.9+). The v2.0.0 MCP server needs Python 3.10 or newer, because the [`mcp` package](https://pypi.org/project/mcp/) it depends on requires 3.10+
 - Internet connection
 - pip3 installed
 
@@ -120,8 +121,10 @@ MailGrab runs on:
 
 ```bash
 git clone https://github.com/oceanofanything/MailGrab
-cd MailGrab
-````
+cd MailGrab/install
+```
+
+The installer scripts (`install.bat` and `install.py`) live in the repo's [`install/` folder](https://github.com/OCEANOFANYTHING/MailGrab/tree/main/install), not the root, so run the commands below from there. MailGrab itself (`MailGrab.py`) sits one level up, in the repo root.
 
 ### Windows
 
@@ -196,7 +199,7 @@ If you don't have a URL list yet, local business listings are a common source. A
 
 ## Is It Legal to Use MailGrab?
 
-Scraping public data is legal in most cases—but **how you use** that data must comply with laws like **GDPR** and **CAN-SPAM**.
+Scraping public data is legal in most cases, but **how you use** that data must comply with laws like **GDPR** and **CAN-SPAM**.
 
 ---
 
@@ -217,7 +220,7 @@ Once you have a clean list, the next step is sending. Our [comparison of open-so
 
 ---
 
-## MailGrab in Action – Real-World Use Cases
+## MailGrab in Action: Real-World Use Cases
 
 - Marketers scraping leads
 - Students extracting faculty contacts

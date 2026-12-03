@@ -10,6 +10,7 @@ image:
   alt: Banner Art By Nakshatra Ranjan Saha
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
+last_modified_at: 2026-12-03 12:00:00 +0530
 ---
 ## Gitingest: turning a GitHub repo into an LLM-ready text digest
 
@@ -19,7 +20,7 @@ This post is part of our [GitHub projects hub](/github-projects/). If you are lo
 
 ### Quick answer
 
-Gitingest is an open source Python tool, usable as a CLI, a Python library, or a hosted web app at [gitingest.com](https://gitingest.com), that converts a Git repository or local directory into one text digest for feeding to an LLM. It is MIT licensed, actively maintained under the [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest) organization on GitHub (the project started under maintainer Romain Courtois's `cyclotruc` handle, and the old URL still redirects there), and has passed 15,000 GitHub stars as of September 2026. Install it with `pip install gitingest` or `pipx install gitingest`, or skip installing anything at all and just replace `github` with `ingest` in any GitHub repository URL to get the same digest in your browser.
+Gitingest is an open source Python tool, usable as a CLI, a Python library, or a hosted web app at [gitingest.com](https://gitingest.com), that converts a Git repository or local directory into one text digest for feeding to an LLM. It is MIT licensed and lives under the [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest) organization on GitHub (the project started under maintainer Romain Courtois's `cyclotruc` handle, and the old URL still redirects there). As of December 3, 2026 it has 16,220 GitHub stars and gitingest.com is still up, but development has gone quiet: the last commit on the main branch is from August 16, 2025, and the latest release, [v0.3.1](https://github.com/coderamp-labs/gitingest/releases/tag/v0.3.1) (also the [current PyPI version](https://pypi.org/project/gitingest/)), is from July 31, 2025. The CLI flags below still match that release. Install it with `pip install gitingest` or `pipx install gitingest`, or skip installing anything at all and just replace `github` with `ingest` in any GitHub repository URL to get the same digest in your browser.
 
 ### What it actually does
 

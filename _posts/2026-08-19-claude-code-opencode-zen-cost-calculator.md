@@ -3,6 +3,7 @@ title: "Claude Code + Opencode Zen Real-World Cost Calculator: What You'll Actua
 description: A real cost breakdown for running Claude Code through Opencode Zen, using Anthropic's own published token pricing to work out what light, medium, and heavy usage actually costs against a flat Claude Max subscription.
 author: oceanofanything
 date: 2026-08-19
+last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [Vibe Coding, AI Agents, AI]
 tags: [Opencode Zen, Claude Max Alternative, Claude, Anthropic, pricing, ai coding tools, vibe coding, OpenCode AI]
 image:
@@ -19,19 +20,19 @@ The honest answer is "it depends," but not in a hand-wavy way. It depends on whi
 
 ### Quick answer
 
-Running real Claude models through Opencode Zen costs exactly what Anthropic's own API charges, because Zen passes the rate through with no markup. For most solo developers doing a session or two a day, that lands somewhere between $5 and $30 a month, well under Claude Max's $100 or $200 flat fee. Heavy daily users doing several long sessions a day can cross into $150 to $400 a month on pay-as-you-go, at which point Max's flat rate starts to look better.
+Running real Claude models through Opencode Zen costs exactly what Anthropic's own API charges, because Zen passes the rate through with no markup. For most solo developers doing a session or two a day, that lands somewhere between $5 and $30 a month, well under the $100 flat fee for Claude Max or $200 for Ultra. Heavy daily users doing several long sessions a day can cross into $150 to $400 a month on pay-as-you-go, at which point a flat Claude plan starts to look better.
 
 ### Three different ways to pay, and they're not interchangeable
 
-**Claude Max** is a flat Anthropic subscription. $100 a month for the 5x tier, $200 a month for the 20x tier. You get Claude models directly, no token math, and a usage cap that Anthropic doesn't publish in exact numbers.
+**Claude Max** is a flat Anthropic subscription: $100 a month for 5x Pro usage. Above it sits Ultra at $200 a month, with 10x Pro's weekly usage and no 5-hour limit ([Claude pricing](https://claude.com/pricing)). You get Claude models directly, no token math, and a usage cap that Anthropic doesn't publish in exact numbers.
 
-**Opencode Go** is a flat $10-a-month subscription from Opencode ($5 for the first month), with hard dollar caps: $12 per 5-hour window, $30 a week, $60 a month. It gives access to 19 open-weight coding models, things like Grok, GLM, Kimi, and DeepSeek. It does not include Claude models. If your whole reason for this setup is running actual Claude models inside Claude Code, Go isn't the plan you want.
+**Opencode Go** is a flat $10-a-month subscription from Opencode (Go Plus is $40). Its caps are set as shares of your monthly allowance: at most 20% in any 5-hour window and 50% in a week ([Go docs](https://opencode.ai/docs/console/go/)). It covers mostly open-weight coding models such as Kimi, GLM, Qwen, MiniMax and DeepSeek, plus a few hosted ones like Grok and GPT. The only Claude model on it is Claude Haiku 5.5, so if your whole reason for this setup is running Sonnet or Opus inside Claude Code, Go isn't the plan you want.
 
-**Opencode Zen pay-as-you-go** is the one that actually matters for this comparison. You load a $20 balance (plus a processing fee, more on that below), and it auto-reloads $20 once you drop under $5. Zen's catalog includes real Claude models at pass-through pricing, alongside a handful of genuinely free open-weight models. This is what the rest of this post is about.
+**Opencode Zen pay-as-you-go** is the one that actually matters for this comparison. You prepay a balance (we used $20 top-ups, plus a processing fee, more on that below), and auto-recharge can buy more credits when it runs low. Zen's catalog, which OpenCode's docs now call OpenCode Console, includes real Claude models at pass-through pricing, alongside a handful of free models that only work inside the OpenCode CLI. This is what the rest of this post is about.
 
 ### The real pricing
 
-Per Anthropic's published API rates and Opencode's own pricing page, here's what Zen actually charges per million tokens:
+Per [Anthropic's published API rates](https://platform.claude.com/docs/en/about-claude/pricing) and Opencode's own [pricing page](https://opencode.ai/docs/console/models/), here's what Zen actually charges per million tokens:
 
 | Model | Input | Output |
 |---|---|---|
@@ -40,9 +41,9 @@ Per Anthropic's published API rates and Opencode's own pricing page, here's what
 
 These numbers match Anthropic's direct API pricing exactly. Zen's "zero markup" claim checks out, at least for Claude models, when checked against Anthropic's own rate card.
 
-Zen also lists several models at $0 for both input and output: Big Pickle, DeepSeek V4 Flash Free, MiMo-V2.5 Free, Hy3 Free, Laguna S 2.1 Free, and a couple of Nemotron variants. None of them are Claude. If you use those, you're getting Claude Code's interface for free, but the model actually writing your code isn't Claude, the same tradeoff covered in our setup guide.
+Zen also lists several models at $0 "for a limited time": as of December 3, 2026, Big Pickle, DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, two Nemotron 3.5 variants and a few stealth models. None of them are Claude, and they no longer work from Claude Code at all: OpenCode's [harness docs](https://opencode.ai/docs/console/harnesses/) say free models are only available inside OpenCode, and other clients get an HTTP 403. To use them, you'd run the OpenCode CLI instead of Claude Code.
 
-On funding the balance: a $20 top-up carries a processing fee (Opencode quotes it as roughly $1.23 on the account page, with the underlying card-fee formula being 4.4% plus $0.30). Small, but worth knowing it's there before you're surprised by a $21.23 charge.
+On funding the balance: a $20 top-up carries a processing fee (4.6% plus $0.31 per purchase, which works out to about $1.23). Small, but worth knowing it's there before you're surprised by a $21.23 charge.
 
 ### Building the actual calculator
 
@@ -75,13 +76,13 @@ These are calculated scenarios, not published statistics, so treat them as a sta
 
 Max's whole pitch is that the price doesn't move no matter how much you use it, so the crossover point is what decides which one is actually cheaper for you.
 
-At the $3.33-per-million-tokens blended rate above, you'd need to burn through about 30 million tokens a month to match Max 5x's flat $100, and about 60 million tokens a month to match Max 20x's flat $200. In session terms, that's somewhere around one to two and a half heavy sessions a day for the $100 tier, and two and a half to five heavy sessions a day for the $200 tier.
+At the $3.33-per-million-tokens blended rate above, you'd need to burn through about 30 million tokens a month to match Max's flat $100, and about 60 million tokens a month to match Ultra's flat $200. In session terms, that's somewhere around one to two and a half heavy sessions a day for the $100 tier, and two and a half to five heavy sessions a day for the $200 tier.
 
-Below that, paying per token through Zen is cheaper. Above it, Max's flat rate wins, and you also skip tracking a prepaid balance.
+Below that, paying per token through Zen is cheaper. Above it, the flat rate wins, and you also skip tracking a prepaid balance.
 
 ### The honest verdict
 
-If you code in short bursts, students, side projects, weekend work, Zen's pay-as-you-go plan will almost always cost less than either Max tier, and the free models cost nothing if you're willing to skip Claude entirely for lighter tasks.
+If you code in short bursts, students, side projects, weekend work, Zen's pay-as-you-go plan will almost always cost less than Max or Ultra, and the free models cost nothing if you're willing to skip Claude, and Claude Code, for lighter tasks and run them in the OpenCode CLI.
 
 If you're running Claude Code most of the day, every day, for client work or a full-time job, run your own numbers against the table above before assuming pay-per-token is the cheaper option. Past a certain point, it isn't.
 
@@ -94,10 +95,10 @@ For light to moderate use, yes, often by a wide margin. For heavy daily use, the
 For Claude Opus 5 and Sonnet 5, yes, the rates matched exactly at the time of writing. Zen's pay-as-you-go is a pass-through of the provider's own pricing plus a small card-processing fee on top-ups.
 
 **Are Opencode Zen's free models the same as using Claude?**
-No. The free models on Zen are open-weight models from other providers. You get Claude Code's workflow, not Claude's models, for $0.
+No. The free models on Zen are non-Claude models, several of them open-weight, and they now only run inside the OpenCode CLI. Claude Code gets an HTTP 403 if you point it at one, so $0 means OpenCode's workflow, not Claude Code's.
 
 **What's the difference between Opencode Go and Opencode Zen?**
-Go is a flat $10-a-month subscription with hard usage caps, covering 19 open-weight models, no Claude access. Zen is pay-as-you-go and includes real Claude models at Anthropic's own rates. They solve different problems.
+Go is a flat $10-a-month subscription with usage caps, covering mostly open-weight models plus Claude Haiku 5.5, but not Sonnet or Opus. Zen is pay-as-you-go and includes the full Claude lineup at Anthropic's own rates. They solve different problems.
 
 **Will these prices change?**
-Almost certainly, at some point. Model pricing across this whole space has shifted more than once in the past year. Treat the dollar figures here as a snapshot from August 2026 and check Opencode's own pricing page before making a long-term budget decision.
+Almost certainly, at some point. Model pricing across this whole space has shifted more than once in the past year. Treat the dollar figures here as a snapshot from August 2026 (plan prices and free models re-checked on December 3, 2026) and check Opencode's own pricing page before making a long-term budget decision.

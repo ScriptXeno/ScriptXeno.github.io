@@ -11,6 +11,7 @@ image:
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 hub: email-outreach
+last_modified_at: 2026-12-03 12:00:00 +0530
 ---
 ## Why open-source bulk email tools make sense
 
@@ -18,9 +19,9 @@ The best free bulk email senders are usually open-source software you install yo
 
 ## Which one should you pick?
 
-The short answer, as of November 2026:
+The short answer, as of December 2026:
 
-* **Newsletters and mailing lists, sent fast from a small server:** [listmonk](https://github.com/knadh/listmonk). It's one Go binary plus PostgreSQL, has the largest following of any tool here (about 24,500 GitHub stars), and sends through whatever SMTP relay you give it.
+* **Newsletters and mailing lists, sent fast from a small server:** [listmonk](https://github.com/knadh/listmonk). It's one Go binary plus PostgreSQL, has the largest following of any tool here (about 24,550 GitHub stars), and sends through whatever SMTP relay you give it.
 * **You only have PHP hosting:** [phpList](https://github.com/phpList/phplist3) if you want free and open source, or Sendy (a $69 one-time license, sends through Amazon SES) if you'd rather pay once for something simpler.
 * **Marketing automation, not just newsletters** (segments, drip campaigns, lead scoring): [Mautic](https://github.com/mautic/mautic).
 * **You want the mail server and the campaign tool in one stack:** BillionMail. Our [BillionMail self-hosting guide](/posts/self-host-billionmail-bulk-email-guide/) walks through the install, DNS records and domain warm-up.
@@ -39,14 +40,14 @@ Running the sender yourself comes with real advantages:
 
 ## Open-source bulk email software (PHP and self-hosted)
 
-This table covers the main self-hosted options, including the PHP ones people usually compare them against. Sendy and MailWizz are paid and not open source, but they are self-hosted PHP apps and come up in almost every comparison, so they're included for reference. GitHub stars and licenses come from the GitHub API on November 30, 2026; prices come from each vendor's site on the same date.
+This table covers the main self-hosted options, including the PHP ones people usually compare them against. Sendy and MailWizz are paid and not open source, but they are self-hosted PHP apps and come up in almost every comparison, so they're included for reference. GitHub stars, licenses, releases and commit dates come from the GitHub API on December 3, 2026; prices come from each vendor's site on November 30, 2026.
 
-| Tool | Language / stack | License | GitHub stars (Nov 2026) | Self-host effort | Best for |
+| Tool | Language / stack | License | GitHub stars (Dec 3, 2026) | Self-host effort | Best for |
 |---|---|---|---|---|---|
-| [listmonk](https://github.com/knadh/listmonk) | Go single binary, PostgreSQL | AGPL-3.0 | 24,516 | Low. One binary or Docker image plus Postgres; bring your own SMTP relay | Fast newsletters and transactional mail at high volume |
-| [BillionMail](https://github.com/Billionmail/BillionMail) | Go backend with Postfix, Dovecot, rspamd, Roundcube (Docker Compose) | AGPL-3.0 | 16,507 | High. You run a full mail server: port 25, PTR, SPF, DKIM, DMARC, warm-up | Mail server and campaigns in a single stack |
-| [Mautic](https://github.com/mautic/mautic) | PHP (Symfony), MySQL/MariaDB | GPL-3.0 | 11,143 | Medium to high. Cron jobs, a heavier database, more moving parts | Marketing automation: segments, drip campaigns, lead scoring |
-| [Keila](https://github.com/pentacent/keila) | Elixir, PostgreSQL (Docker) | AGPL-3.0 | 2,271 | Low to medium. Official Docker image; sends via SMTP, Amazon SES, SendGrid, Mailgun or Postmark | A simple, Mailchimp-style newsletter tool |
+| [listmonk](https://github.com/knadh/listmonk) | Go single binary, PostgreSQL | AGPL-3.0 | 24,553 | Low. One binary or Docker image plus Postgres; bring your own SMTP relay | Fast newsletters and transactional mail at high volume |
+| [BillionMail](https://github.com/Billionmail/BillionMail) | Go backend with Postfix, Dovecot, rspamd, Roundcube (Docker Compose) | AGPL-3.0 | 16,521 | High. You run a full mail server: port 25, PTR, SPF, DKIM, DMARC, warm-up | Mail server and campaigns in a single stack |
+| [Mautic](https://github.com/mautic/mautic) | PHP (Symfony), MySQL/MariaDB | GPL-3.0 | 11,162 | Medium to high. Cron jobs, a heavier database, more moving parts | Marketing automation: segments, drip campaigns, lead scoring |
+| [Keila](https://github.com/pentacent/keila) | Elixir, PostgreSQL (Docker) | AGPL-3.0 | 2,275 | Low to medium. Official Docker image; sends via SMTP, Amazon SES, SendGrid, Mailgun or Postmark | A simple, Mailchimp-style newsletter tool |
 | [phpList](https://github.com/phpList/phplist3) | PHP, MySQL | AGPL-3.0 | 883 | Low to medium. A classic LAMP install with a cron job for the queue and bounces | Recurring newsletters on ordinary PHP hosting |
 | [Bulk-Email-Sender](https://github.com/arafat-web/Bulk-Email-Sender) | PHP 8.1+, Laravel 10, MySQL or PostgreSQL | MIT | 78 | Medium. A standard Laravel deploy plus a queue worker | Adding bulk sending to an existing Laravel app |
 | [Sendy](https://sendy.co/) | PHP, MySQL/MariaDB, sends through Amazon SES | Commercial, $69 one-time | Not on GitHub | Low. Upload to PHP hosting and connect an SES account | Cheap high-volume sending if you're fine with SES |
@@ -54,10 +55,11 @@ This table covers the main self-hosted options, including the PHP ones people us
 
 A few notes on reading this:
 
-* **Stars measure attention, not quality.** phpList has fewer stars than Keila but has been in production use for far longer. BillionMail has many stars, but its last commit to the main branch was on June 11, 2026, and its last tagged release (v4.9) was in December 2025. The repository has also moved from the aaPanel organization to its own `Billionmail` organization on GitHub.
-* **listmonk v7.0 is in beta.** v7.0.0-beta.3 shipped on November 28, 2026; v6.2.0 (June 2026) is the latest stable release.
+* **Stars measure attention, not quality.** phpList has fewer stars than Keila but has been in production use for far longer. BillionMail has many stars, but the last commit to its default branch (`dev`) was on June 11, 2026, and its last tagged release ([v4.9](https://github.com/Billionmail/BillionMail/releases/tag/v4.9)) came out on December 11, 2025. The repository has also moved from the aaPanel organization to its own `Billionmail` organization on GitHub.
+* **listmonk v7.0 is in beta.** [v7.0.0-beta.3](https://github.com/knadh/listmonk/releases/tag/v7.0.0-beta.3) shipped on November 28, 2026; v6.2.0 (June 26, 2026) is still the latest stable release.
+* **Latest releases on December 3, 2026:** Mautic [7.2.3](https://github.com/mautic/mautic/releases/tag/7.2.3) (November 25, 2026), Keila [0.40.2](https://github.com/pentacent/keila/releases/tag/0.40.2) (November 4, 2026), phpList [v3.7.0](https://github.com/phpList/phplist3/releases/tag/v3.7.0) (November 30, 2026) and Bulk-Email-Sender [v2.2.0](https://github.com/arafat-web/Bulk-Email-Sender/releases/tag/v2.2.0) (August 24, 2026). These four and listmonk all had commits in the two weeks before that date. BillionMail and web-bulk-email-sender (last commit April 12, 2025) did not.
 * **AGPL vs GPL vs MIT** matters only if you offer a modified version to other people as a service. AGPL then requires you to publish your changes; MIT does not.
-* **Mailtrain** (Node.js, GPL-3.0, about 5,700 stars) still appears in older lists, but its last tagged release was in June 2021, so we left it out of the table.
+* **Mailtrain** (Node.js, GPL-3.0, about 5,750 stars) still appears in older lists. Its last stable release is still the one from June 2021, so we left it out of the table. It isn't dead, though: a v3 release candidate, [v3.0.0-rc.2](https://github.com/Mailtrain-org/mailtrain/releases/tag/v3.0.0-rc.2), came out on November 25, 2026, so it's worth another look once v3 ships as a stable release.
 * **Sendy's price** was shown as $69 with a limited-time discount to $55 when checked. MailWizz doesn't show a fixed price in its page source, so check [its pricing page](https://www.mailwizz.com/pricing/) before buying.
 
 None of these tools delivers mail well on its own. They all depend on correct DNS (SPF, DKIM, DMARC) and either your own mail server or a relay. If you want to run the server too, see [docker-mailserver](/posts/docker-mailserver-self-hosted-mail-server/) or the [BillionMail setup guide](/posts/self-host-billionmail-bulk-email-guide/).
@@ -68,7 +70,7 @@ Below are five open-source projects we looked at in more detail, first checked i
 
 ### phpList
 
-phpList is one of the oldest tools in this space, now on version 3. As of November 2026 it has 883 GitHub stars and 288 forks, its latest release is v3.6.17 (August 2026), and it's licensed under AGPLv3. phpList has long advertised translation into around 20 languages, though its current Weblate localization project shows broader coverage today (roughly 54). phpList's own materials cite a figure of more than 25 billion campaign emails sent across 95 countries, but that number is dated to 2018 in the same materials, not a current count, so treat it as a sign of long-term scale rather than an up-to-date usage statistic.
+phpList is one of the oldest tools in this space, now on version 3. As of December 3, 2026 it has 883 GitHub stars and 288 forks, its latest release is [v3.7.0](https://github.com/phpList/phplist3/releases/tag/v3.7.0) (published November 30, 2026), and it's licensed under AGPLv3. phpList has long advertised translation into around 20 languages, though its current Weblate localization project shows broader coverage today (roughly 54). phpList's own materials cite a figure of more than 25 billion campaign emails sent across 95 countries, but that number is dated to 2018 in the same materials, not a current count, so treat it as a sign of long-term scale rather than an up-to-date usage statistic.
 
 The feature set covers a web UI plus a command-line interface, load balancing and throttling across campaigns, scheduled sends, CSV/Excel import and export, custom HTML templates, attachments, and bounce processing. If you'd rather not self-host, phpList also sells a hosted version at phplist.com.
 
@@ -76,7 +78,7 @@ Best for: organizations that want a proven, actively maintained tool for recurri
 
 ### BillionMail
 
-BillionMail is newer and has drawn far more GitHub attention: about 16,500 stars and 1,800 forks as of November 2026, though the main branch has had no commits since June 2026. It's a full mail server (Postfix and Dovecot underneath) bundled with a campaign-management layer, webmail through RoundCube, and spam filtering via rspamd, all under AGPLv3, with a Docker Compose install the project says takes about eight minutes.
+BillionMail is newer and has drawn far more GitHub attention: about 16,500 stars and 1,840 forks as of December 3, 2026, though its default branch has had no commits since June 11, 2026. It's a full mail server (Postfix and Dovecot underneath) bundled with a campaign-management layer, webmail through RoundCube, and spam filtering via rspamd, all under AGPLv3, with a Docker Compose install the project says takes about eight minutes.
 
 One thing worth correcting here: the name implies unlimited sending, but there's no such thing as unlimited email delivery in practice. Actual throughput is set by your server, your SMTP relay's rate limits, and your sender reputation, not by the software. What BillionMail actually gives you is a mail server plus a marketing layer with no artificial send cap built in, which is a narrower claim than "send a billion emails."
 
@@ -96,7 +98,7 @@ Best for: a one-off campaign or a small list where standing up phpList or Billio
 
 ### listmonk
 
-listmonk is a self-hosted newsletter and transactional-email system written in Go with a Vue front end, distributed as a single binary for Linux, macOS, Windows, and BSD. It's AGPLv3-licensed, and the project has documented running lists with millions of subscribers and sending over 7 million emails while staying lightweight on resources, using message queues and configurable rate limiting to manage large sends safely. As of v6.2.0 (its latest stable release in November 2026, with v7.0 in beta), it also supports SMS and WhatsApp sending alongside plain email, plus SQL-based list segmentation and a full HTTP API.
+listmonk is a self-hosted newsletter and transactional-email system written in Go with a Vue front end, distributed as a single binary for Linux, macOS, Windows, and BSD. It's AGPLv3-licensed, and the project has documented running lists with millions of subscribers and sending over 7 million emails while staying lightweight on resources, using message queues and configurable rate limiting to manage large sends safely. As of v6.2.0 (still its latest stable release on December 3, 2026, with v7.0 in beta), it also supports SMS and WhatsApp sending alongside plain email, plus SQL-based list segmentation and a full HTTP API.
 
 Best for: anyone who needs both newsletters and transactional email, like signup confirmations or alerts, from one system, and doesn't mind that it's a single Go binary rather than a PHP app.
 

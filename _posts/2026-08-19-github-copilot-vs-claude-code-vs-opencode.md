@@ -3,6 +3,7 @@ title: "GitHub Copilot vs Claude Code vs OpenCode for Small Teams: Which Is Wort
 description: "GitHub Copilot, Claude Code, and OpenCode compared on real 2026 pricing for small teams: what each seat actually costs, where the credit and vendor lock-in catches hide, and which tool is actually worth paying for on a budget."
 author: oceanofanything
 date: 2026-08-19
+last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [AI Agents, AI, Developer Platforms]
 tags: [GitHub Copilot, OpenCode AI, AI coding assistant, developer productivity, ai coding tools, OpenCode vs GitHub Copilot, pricing]
 image:
@@ -31,9 +32,9 @@ For most small teams, GitHub Copilot Business, at $19 per seat a month, is the s
 
 ### What each one actually costs a small team
 
-GitHub Copilot's pricing changed structurally on June 1, 2026. Every plan moved from counting "premium requests" to a shared pool of GitHub AI Credits, spent per token rather than per request. Inline completions and next-edit suggestions stay free and unlimited on every paid plan. It's chat, agent mode, code review, and the CLI that draw from the credit pool.
+GitHub Copilot's pricing changed structurally on June 1, 2026. Every plan moved from counting "premium requests" to a shared pool of GitHub AI Credits, spent per token rather than per request. Inline completions and next-edit suggestions stay free and unlimited on every paid plan. It's chat, agent mode, code review, and the CLI that draw from the credit pool. Current plans, per [GitHub's plan docs](https://docs.github.com/en/copilot/get-started/plans):
 
-- Copilot Free: $0, capped completions, no credit pool
+- Copilot Free: $0, 2,000 completions a month plus a limited AI Credits allowance for chat and agent mode (no code review or cloud coding agent)
 - Copilot Pro: $10/month, 1,500 AI Credits
 - Copilot Pro+: $39/month, 7,000 AI Credits
 - Copilot Max: $100/month, 20,000 AI Credits (an individual plan, not to be confused with Claude's Max tier)
@@ -42,7 +43,7 @@ GitHub Copilot's pricing changed structurally on June 1, 2026. Every plan moved 
 
 That last line matters more for this article than any other single fact. Copilot Enterprise isn't really built for small teams. The licensing prerequisite alone pushes the real cost closer to $60 a seat, a different budget conversation than the one most small teams are having. Business, at $19 a seat, is the tier that actually applies here.
 
-Claude Code has no standalone price of its own. It rides on top of a Claude subscription: Pro at $20 a month, or Max at $100 (5x usage) or $200 (20x usage) a month, shared across Claude Code and Anthropic's other Claude apps. There is no meaningful free tier for regular Claude Code use, and unlike Copilot's credit system, exact usage caps on Pro and Max aren't published as hard numbers.
+Claude Code has no standalone price of its own. It rides on top of a Claude subscription: Pro at $20 a month, Max at $100 a month (5x Pro usage), or Ultra at $200 a month (10x Pro's weekly usage, with no 5-hour limit), shared across Claude Code and Anthropic's other Claude apps ([Claude pricing](https://claude.com/pricing)). There is no meaningful free tier for regular Claude Code use, and unlike Copilot's credit system, exact usage caps on these plans aren't published as hard numbers.
 
 OpenCode itself costs nothing to install or run, since it's open source. What a team actually pays is whatever the connected model provider charges, which can range from genuinely $0 (local models through Ollama, or free models through a gateway like Opencode Zen) up to full API rates for frontier models. We worked out the actual math for that scenario in our [Claude Code and Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/): light, occasional use lands around $3 to $20 a month per developer, while constant, heavy daily use can climb past $150.
 
@@ -52,7 +53,7 @@ Put real numbers against a five-person team and the differences stop being abstr
 
 All-Copilot Business: 5 seats x $19 comes to $95 a month, credits included, no separate API bill to track.
 
-All-Claude Pro: 5 seats x $20 comes to $100 a month, roughly the same headline cost. But usage caps aren't published in hard numbers, so a team doing heavy daily agentic work may need to upgrade some or all seats to Max, at which point the bill jumps to $500 or $1,000 a month.
+All-Claude Pro: 5 seats x $20 comes to $100 a month, roughly the same headline cost. But usage caps aren't published in hard numbers, so a team doing heavy daily agentic work may need to upgrade some or all seats to Max or Ultra, at which point the bill jumps to $500 (all Max) or $1,000 (all Ultra) a month.
 
 OpenCode on a shared API budget: $0 in license fees, plus whatever the team spends on model tokens. A team that leans on cheaper or local models for routine work, and only reaches for a frontier model on hard problems, can plausibly land under $50 a month total. A team that runs frontier models constantly can also end up spending more than either of the other two options. The number moves with usage in a way a flat seat price doesn't.
 

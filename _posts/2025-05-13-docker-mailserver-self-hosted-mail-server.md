@@ -11,27 +11,28 @@ image:
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 hub: email-outreach
+last_modified_at: 2026-12-03 12:00:00 +0530
 ---
 
 ## **docker-mailserver: Self-Hosted, Full-Featured Mail Solution with Docker**
 
-Are you tired of relying on third-party email providers? Want full control of your mail environment without giving up convenience or security? You’re not alone.
+Are you tired of relying on third-party email providers? Want full control of your mail environment without giving up convenience or security? You're not alone.
 
-Welcome to the world of **docker-mailserver** – a powerful, production-ready mail server that works entirely in Docker, no rocket science required.
+Welcome to the world of **docker-mailserver**: a powerful, production-ready mail server that works entirely in Docker, no rocket science required.
 
 ---
 
 ## Why You Need a Self-Hosted Mail Server
 
-Let’s face it – handing over your emails to companies like Google or Microsoft means sacrificing privacy. Whether you're running a startup, freelancing, or just value your digital freedom, hosting your own email server gives you complete control over your data.
+Let's face it: handing over your emails to companies like Google or Microsoft means sacrificing privacy. Whether you're running a startup, freelancing, or just value your digital freedom, hosting your own email server gives you complete control over your data.
 
-And yes, self-hosted email doesn’t have to be a nightmare.
+And yes, self-hosted email doesn't have to be a nightmare.
 
 ---
 
 ## Meet docker-mailserver
 
-[**docker-mailserver**](https://github.com/docker-mailserver/docker-mailserver) is a fully-fledged, feature-rich, and secure mail server setup – all containerized and easy to deploy. With nearly **20,000 GitHub stars** (19,786 as of November 2026, MIT-licensed) and contributions from hundreds of developers, it’s one of the most trusted open-source mail server stacks.
+[**docker-mailserver**](https://github.com/docker-mailserver/docker-mailserver) is a fully-fledged, feature-rich, and secure mail server setup, all containerized and easy to deploy. With nearly **20,000 GitHub stars** (19,797 as of December 3, 2026, MIT-licensed) and contributions from hundreds of developers, it's one of the most trusted open-source mail server stacks. The current release is [v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0), published on November 5, 2026.
 
 It combines the best open-source tools into a seamless Docker-based experience.
 
@@ -41,8 +42,8 @@ It combines the best open-source tools into a seamless Docker-based experience.
 
 ## Key Highlights of the Project
 
-- One-click deployment via Docker or Docker Compose  
-- Supports SMTP, IMAP, POP3 out of the box  
+- Deployment from a single Docker Compose file  
+- SMTP and IMAP out of the box; POP3 is available but off by default  
 - Spam filtering, antivirus, DKIM, SPF, and DMARC  
 - Scripted user management  
 - Lightweight and production-grade  
@@ -63,17 +64,15 @@ Setting up a mail server can be intimidating. Not with this one.
 
 ### Supported Operating Systems and Environments
 
-- Ubuntu (18.04, 20.04, 22.04)  
-- Debian (10, 11, 12)  
-- Red Hat-based distros (CentOS, Rocky, AlmaLinux)  
+- Any Linux host that runs a current Docker Engine, such as Ubuntu, Debian or a Red Hat-based distro (Rocky, AlmaLinux). DMS lives inside a container, so Docker matters more than the distro.  
 - Runs great on VPS providers like DigitalOcean, Linode, Hetzner, and AWS EC2  
 
 ### System Requirements
 
-- At least 1 vCPU  
-- 2 GB RAM minimum  
+- Recommended: 1 vCore and 2 GB RAM, with swap enabled for the container ([DMS FAQ](https://docker-mailserver.github.io/docker-mailserver/latest/faq/))  
+- Minimum: 1 vCore and 512 MB RAM, as long as you leave memory-hungry ClamAV switched off (it is by default)  
 - 10+ GB disk space (email storage dependent)  
-- Static public IP address is a plus  
+- A static IP address, the mail ports open, and the ability to set a PTR (reverse DNS) record. The [usage guide](https://docker-mailserver.github.io/docker-mailserver/latest/usage/) lists these as host requirements, not extras.  
 
 ---
 
@@ -83,32 +82,35 @@ Setting up a mail server can be intimidating. Not with this one.
 
 Behind the scenes, docker-mailserver uses:
 
-- **Postfix** (SMTP)  
-- **Dovecot** (IMAP/POP3)  
-- **Rspamd** (Spam Filtering)  
-- **Amavis / ClamAV** (Antivirus)  
-- **OpenDKIM / OpenDMARC** (Email Authentication)  
-- **Fail2Ban** (Intrusion Prevention)  
+- **Postfix** (SMTP)
+- **Dovecot** (IMAP, plus POP3 if you enable it)
+- **Amavis** (content filtering, on by default), with **SpamAssassin** as an opt-in spam filter
+- **Rspamd** (spam filtering, opt-in)
+- **ClamAV** (antivirus, opt-in)
+- **OpenDKIM / OpenDMARC** (email authentication, on by default)
+- **Fail2Ban** (intrusion prevention, opt-in)
 
-Every component is fine-tuned to work right out of the box, but highly customizable if you want to dive deeper.
+Those defaults come from the [environment variable reference](https://docker-mailserver.github.io/docker-mailserver/latest/config/environment/) for v17.0.0. Anything marked opt-in gets switched on in `mailserver.env`, for example `ENABLE_RSPAMD=1` or `ENABLE_CLAMAV=1`.
 
-### Out-of-the-Box Security
+### Security Features
 
-- TLS encryption with Let’s Encrypt  
-- Optional SSL cert mounting  
-- Firewall and brute-force protection  
-- SpamAssassin-style filtering  
-- Authenticated SMTP with SASL  
+- TLS with Let's Encrypt certificates (`SSL_TYPE=letsencrypt`; you obtain them with Certbot and mount them in)
+- Optional mounting of your own SSL certs
+- Brute-force protection with Fail2Ban (opt-in)
+- SpamAssassin or Rspamd spam filtering (opt-in)
+- Authenticated SMTP with SASL
 
 ### Fully Scripted Installation
 
-Managing users, setting up aliases, configuring DKIM? All of that is handled with easy scripts like:
+Managing users, setting up aliases, configuring DKIM? All of that is handled by the `setup` command inside the running container (`mailserver` is the container name from the compose file below):
 
 ```bash
-./setup.sh email add john@yourdomain.com
-./setup.sh alias add hello@yourdomain.com john@yourdomain.com
-./setup.sh config dkim
+docker exec -ti mailserver setup email add john@yourdomain.com
+docker exec -ti mailserver setup alias add hello@yourdomain.com john@yourdomain.com
+docker exec -ti mailserver setup config dkim
 ```
+
+The repo's `setup.sh` script still exists, but the [usage guide](https://docker-mailserver.github.io/docker-mailserver/latest/usage/) treats it as a fallback for when no DMS container is running. Create your first account within two minutes of the first start, otherwise DMS shuts down and restarts.
 
 Simple, right? Generating the DKIM key is only half the job: you still have to publish it, along with SPF and DMARC records, in your domain's DNS. The DNS section of our [BillionMail setup guide](/posts/self-host-billionmail-bulk-email-guide/) explains what each of those records does and how to roll out DMARC safely; the same records apply here.
 
@@ -137,11 +139,11 @@ Everything runs in containers, meaning:
 
 ### Hassle-Free Admin Experience
 
-From adding users to setting up complex filters, everything is done with scripts. There’s no need to manually edit Postfix or Dovecot configs – unless you want to.
+From adding users to setting up complex filters, everything is done with scripts. There's no need to manually edit Postfix or Dovecot configs, unless you want to.
 
 ### Privacy and Control Over Your Mail
 
-Self-hosting gives you peace of mind that your emails aren’t being scanned or monetized. docker-mailserver lets you **own your infrastructure**.
+Self-hosting gives you peace of mind that your emails aren't being scanned or monetized. docker-mailserver lets you **own your infrastructure**.
 
 ---
 
@@ -153,89 +155,95 @@ Here's how it all fits together:
 
 - `Postfix`: Handles sending and receiving mails
 - `Dovecot`: Manages mailbox storage and retrieval
-- `Rspamd`: Scans for spam
-- `ClamAV`: Catches malware
+- `Amavis` or `Rspamd`: Filters spam (Amavis by default, Rspamd if you switch to it)
+- `ClamAV`: Catches malware (if enabled)
 - `OpenDKIM`: Ensures your mail is verifiable
-- `Fail2Ban`: Keeps brute-force bots away
+- `Fail2Ban`: Keeps brute-force bots away (if enabled)
 
 ### Docker Compose Integration
 
-Sample `docker-compose.yml` for quick start:
+A trimmed copy of the project's official [`compose.yaml` for v17.0.0](https://github.com/docker-mailserver/docker-mailserver/blob/v17.0.0/compose.yaml):
 
 ```yaml
-version: '3.8'
-
 services:
-  mail:
-    image: docker.io/mailserver/docker-mailserver:latest
-    hostname: mail
-    domainname: yourdomain.com
+  mailserver:
+    image: ghcr.io/docker-mailserver/docker-mailserver:latest
     container_name: mailserver
+    # Your DNS MX record should point to this hostname
+    hostname: mail.yourdomain.com
     env_file: mailserver.env
-    volumes:
-      - ./data:/var/mail
-      - ./config:/tmp/docker-mailserver/
     ports:
-      - "25:25"
-      - "587:587"
-      - "993:993"
+      - "25:25"    # SMTP, server to server (no client logins here)
+      - "143:143"  # IMAP4 (STARTTLS)
+      - "465:465"  # ESMTP (implicit TLS)
+      - "587:587"  # ESMTP (STARTTLS)
+      - "993:993"  # IMAP4 (implicit TLS)
+    volumes:
+      - ./docker-data/dms/mail-data/:/var/mail/
+      - ./docker-data/dms/mail-state/:/var/mail-state/
+      - ./docker-data/dms/mail-logs/:/var/log/mail/
+      - ./docker-data/dms/config/:/tmp/docker-mailserver/
+      - /etc/localtime:/etc/localtime:ro
     restart: always
+    stop_grace_period: 1m
 ```
+
+If you turn on Fail2Ban, also add `cap_add: [NET_ADMIN]` to the service, as the comment in the official file says. The image is published on both GitHub Container Registry and Docker Hub (`docker.io/mailserver/docker-mailserver`).
 
 ## Mail Flow Diagram (Explained)
 
-1. Mail arrives via `SMTP` (port 25 or 587)
-2. Filtered by Rspamd and ClamAV
+1. Mail arrives via `SMTP`: port 25 from other servers, 465 or 587 from your own logged-in clients
+2. Checked by Amavis (the default) or Rspamd, plus ClamAV if you've turned it on
 3. Stored by Dovecot in `/var/mail`
-4. Retrieved securely by clients via IMAP or POP3
+4. Retrieved securely by clients via IMAP, or POP3 if you've enabled it
 
 ---
 
 ## How to Add Users and Manage Mailboxes
 
-Managing users is simplified with `setup.sh`, which is included in the repository. Here are some of the most common commands:
+Managing users is simplified with the `setup` command that ships inside the container. Here are some of the most common commands:
 
 ### ✅ Add a New Mail User
 
 ```bash
-./setup.sh email add john@example.com
+docker exec -ti mailserver setup email add john@example.com
 ```
 
 ### ✅ Change a User Password
 
 ```bash
-./setup.sh email update john@example.com
+docker exec -ti mailserver setup email update john@example.com
 ```
 
 ### ✅ Create an Alias
 
 ```bash
-./setup.sh alias add info@example.com john@example.com
+docker exec -ti mailserver setup alias add info@example.com john@example.com
 ```
 
 ### ✅ Remove a User
 
 ```bash
-./setup.sh email del john@example.com
+docker exec -ti mailserver setup email del john@example.com
 ```
 
 These scripts eliminate complex configurations and make day-to-day operations extremely admin-friendly.
 
 ---
 
-## Advanced Features You’ll Love
+## Advanced Features You'll Love
 
-### 🔒 **Two-Factor Authentication (2FA)**
+### 🔒 **Authentication Options (SASL and OAuth2)**
 
-docker-mailserver supports SASL authentication mechanisms and can be integrated with 2FA systems for added security.
+docker-mailserver has no two-factor login of its own. It supports SASL authentication, and it can hand logins to an OAuth2 provider (`ENABLE_OAUTH2=1`, see the [environment reference](https://docker-mailserver.github.io/docker-mailserver/latest/config/environment/)), so any 2FA you need is enforced by that provider.
 
 ### 📚 **LDAP and Active Directory Support**
 
-You can configure the server to use LDAP or AD for centralized user management – perfect for larger teams or organizations.
+You can configure the server to use LDAP or AD for centralized user management, perfect for larger teams or organizations.
 
-### 🗂️ **Automatic TLS via Let's Encrypt**
+### 🗂️ **TLS via Let's Encrypt**
 
-Zero-configuration SSL with Let’s Encrypt. Just mount your certs or let the system handle it.
+DMS doesn't request certificates by itself. You get them with Certbot, mount the `letsencrypt` folder into the container and set `SSL_TYPE=letsencrypt`, or you mount certificates from elsewhere. Renewals are your job too: the [SSL/TLS docs](https://docker-mailserver.github.io/docker-mailserver/latest/config/security/ssl/) suggest automating them.
 
 ### 📜 **Logs & Monitoring**
 
@@ -252,7 +260,7 @@ One of the best things about docker-mailserver is its **strong documentation and
 - 🐛 [Issue Tracker](https://github.com/docker-mailserver/docker-mailserver/issues)
 - 🌟 [GitHub Stars](https://github.com/docker-mailserver/docker-mailserver)
 
-The documentation is thorough, versioned, and constantly maintained – whether you’re a beginner or a sysadmin, everything is explained clearly.
+The documentation is thorough, versioned, and constantly maintained. Whether you're a beginner or a sysadmin, everything is explained clearly.
 
 ---
 
@@ -268,9 +276,9 @@ The documentation is thorough, versioned, and constantly maintained – whether 
 
 ## Final Thoughts: Is docker-mailserver Worth It?
 
-If you’ve ever wanted full control over your mail system without pulling your hair out, docker-mailserver is your answer.
+If you've ever wanted full control over your mail system without pulling your hair out, docker-mailserver is your answer.
 
-It’s modern, secure, and incredibly flexible. Whether you’re a dev who wants a reliable inbox or a sysadmin tired of managing clunky mail stacks, this project will save you time, money, and frustration.
+It's modern, secure, and incredibly flexible. Whether you're a dev who wants a reliable inbox or a sysadmin tired of managing clunky mail stacks, this project will save you time, money, and frustration.
 
 > 🧠 **Pro Tip:** Combine it with tools like Traefik, Watchtower, and GitOps workflows to supercharge your self-hosted infrastructure.
 {: .prompt-info }
@@ -290,11 +298,11 @@ More on self-hosted email and sending at scale is collected in our [open-source 
 
 ## Conclusion
 
-docker-mailserver empowers you to take back control of your inbox. With Docker simplicity, enterprise-level features, and robust community support, it’s more than just a mail server — it’s a self-hosted email revolution.
+docker-mailserver empowers you to take back control of your inbox. With Docker simplicity, enterprise-level features, and robust community support, it's more than just a mail server: it's a self-hosted email revolution.
 
-So, whether you're launching a SaaS or just want to say goodbye to Gmail snooping — spin up docker-mailserver today and start sending secure, self-hosted email in minutes.
+So, whether you're launching a SaaS or just want to say goodbye to Gmail snooping, spin up docker-mailserver today and start sending secure, self-hosted email in minutes.
 
 ---
 
-> 📨 Still using Gmail for your domain? It's time to level up. Try docker-mailserver and own your emails — completely.
+> 📨 Still using Gmail for your domain? It's time to level up. Try docker-mailserver and own your emails completely.
 {:.prompt-tip}

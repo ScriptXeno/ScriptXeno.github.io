@@ -1,21 +1,22 @@
 ---
 title: "Claude Code + Opencode Zen: Cheaper Than Claude Max, Not Unlimited"
-description: "Set up Claude Code with Opencode Zen or OpenCode Go instead of paying for Claude Max: which models work, what they cost, and the real limits as of November 2026."
+description: "Set up Claude Code with Opencode Zen or OpenCode Go instead of paying for Claude Max: which models work, what they cost, and the real limits as of December 2026."
 author: oceanofanything
 date: 2026-06-17
+last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [Vibe Coding, AI Agents, AI]
 tags: [Claude Code Unlimited, Claude Code Unlimited 2026, Claude Max Alternative, Opencode Zen, Opencode Zen Setup, Claude Code Configuration, Claude Code settings.json, Anthropic Compatible API, Claude Code Tutorial, Claude Code for Developers, Claude Code with MiniMax M2.5, Free AI Coding Tools, vibe coding, Open Source AI Coding Tools, OpenCode AI, Opencode CLI, Claude Code alternative, AI coding workflow]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-17-claude-code-unlimited-opencode-zen@main/2026-06-17-claude-code-unlimited-opencode-zen.webp
-  alt: Anthropic's Claude Max subscription costs around $200 per month, which puts advanced AI coding workflows out of reach for many developers.
+  alt: Anthropic's Claude Max and Ultra plans cost $100 and $200 per month, which puts advanced AI coding workflows out of reach for many developers.
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 redirect_from: [/posts/how-to-use-claude-code-unlimited-with-opencode-zen-free-alternative-to-claude-max/]
 hub: claude-code
 ---
 
-## How to Use Claude Code Unlimited with Opencode Zen (Free Alternative to Claude Max)
+## How to Use Claude Code Unlimited with Opencode Zen (Cheaper Alternative to Claude Max)
 
-Anthropic's Claude Max subscription costs around **$200 per month**, which puts advanced AI coding workflows out of reach for many developers.
+Anthropic's Claude Max plan costs **$100 per month** and its top Ultra plan **$200 per month** ([Claude pricing](https://claude.com/pricing)), which puts advanced AI coding workflows out of reach for many developers.
 
 However, there is another approach.
 
@@ -24,7 +25,7 @@ By combining **Claude Code** with **Opencode Zen**, you can access several power
 This setup gives you:
 
 - Multiple coding models instead of being locked to one provider
-- No credit card requirement for free models
+- Pay-as-you-go pricing instead of a monthly Claude plan (the free models only work inside the OpenCode CLI, not Claude Code)
 - Global availability
 - Simple API integration with Claude Code
 - Access to surprisingly capable coding models that compete with premium offerings
@@ -33,17 +34,17 @@ The setup is slightly technical, but once configured correctly, you can build an
 
 ---
 
-## Is It Really Unlimited? (Checked November 2026)
+## Is It Really Unlimited? (Checked December 2026)
 
-No. "Unlimited" here means you stop running into Claude Max's caps, not that usage has no limits. This is what OpenCode's own [Zen documentation](https://opencode.ai/docs/zen/) and [Go documentation](https://opencode.ai/docs/go/) say as of November 30, 2026. Zen is now documented as part of the OpenCode Console, and some details have changed since this guide was written in June.
+No. "Unlimited" here means you stop running into Claude Max's caps, not that usage has no limits. This is what OpenCode's own [Console models documentation](https://opencode.ai/docs/console/models/) and [Go documentation](https://opencode.ai/docs/console/go/) say as of December 3, 2026. The docs now call Zen "OpenCode Console" (the old Zen pages redirect there), and several details have changed since this guide was written in June.
 
 ### Limits and costs
 
-- **Free models are temporary.** Each free model is listed as available "for a limited time", and the list changes. Big Pickle is still free; the other example IDs in this guide may be gone. Check the models endpoint before you configure anything.
-- **Free models may not work from Claude Code any more.** The docs now say: "Free-tier chat models require OpenCode; use paid models or Go from other clients." If Claude Code gets refused on a free model, use that model inside the OpenCode CLI instead, or switch to a paid option.
+- **Free models are temporary.** Each free model is listed as available "for a limited time", and the list changes. On December 3, 2026 it included Big Pickle, DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free and Nemotron 3.5 Super VL Free, plus a few stealth models. MiniMax M2.5, used in this guide's original example, was retired on August 5, 2026. Check the models endpoint before you configure anything.
+- **Free models don't work from Claude Code.** The [harness docs](https://opencode.ai/docs/console/harnesses/) say free-tier chat models are only available inside OpenCode, and other harnesses, Claude Code included, get an HTTP 403 for them even with a Console API key. Use the free models in the OpenCode CLI, or point Claude Code at a paid model or a Go subscription.
 - **Pay-as-you-go is per request, plus a fee.** You buy credits up front, and each purchase carries a processing fee of 4.6% plus $0.31.
-- **The flat-rate plan has caps.** OpenCode Go costs $10/month (Go Plus is $40). You can use at most 20% of your monthly allowance in any 5-hour window and 50% in a week. Go lists Claude Code as a validated client.
-- **Claude models are not free here.** Real Claude models on Zen are paid per request, and none of the free models are Claude. Our [Claude Code + Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/) works out what light, medium and heavy use actually costs. For comparison, Claude Max starts at $100/month as of November 2026 ([claude.com/pricing](https://claude.com/pricing)), and Claude's own plans have weekly caps too, as covered in [Claude Code Weekly Limit Boost Ended](/posts/claude-code-weekly-limit-boost-ends/).
+- **The flat-rate plan has caps.** OpenCode Go costs $10/month (Go Plus is $40, Go Teams $20 per member). You can use at most 20% of your monthly allowance in any 5-hour window and 50% in a week. Go lists Claude Code as a validated client.
+- **Claude models are not free here.** Real Claude models on Zen are paid per request, and none of the free models are Claude. Our [Claude Code + Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/) works out what light, medium and heavy use actually costs. For comparison, Claude Max starts at $100/month as of December 2026 ([claude.com/pricing](https://claude.com/pricing)), and Claude's own plans have weekly caps too, as covered in [Claude Code Weekly Limit Boost Ended](/posts/claude-code-weekly-limit-boost-ends/).
 
 ### Privacy
 
@@ -57,7 +58,7 @@ If you mainly want a free agent rather than Claude Code specifically, our list o
 
 ## What Is Opencode Zen?
 
-**Opencode Zen** is a model gateway inside Opencode that provides access to multiple AI models through a single API.
+**Opencode Zen** (now documented as OpenCode Console) is a model gateway inside Opencode that provides access to multiple AI models through a single API.
 
 Instead of managing APIs from several providers, you receive one endpoint and can switch between available models.
 
@@ -117,9 +118,11 @@ This is why many platforms can offer powerful models without requiring a subscri
 
 | Option                   | Approximate Cost       |
 | ------------------------ | ---------------------- |
-| Claude Max               | $200/month             |
+| Claude Max / Ultra       | $100 / $200 per month  |
 | Individual API Providers | Variable usage pricing |
-| Opencode Zen Free Models | $0 upfront             |
+| Opencode Zen Free Models | $0 (OpenCode CLI only) |
+| Opencode Zen paid models | Per request, from prepaid credits |
+| OpenCode Go              | $10/month              |
 
 For students, indie hackers, and developers experimenting with AI-assisted coding, the savings can be substantial.
 
@@ -183,12 +186,12 @@ If the CLI opens successfully, you are ready.
 
 ## Step 1: Create an Opencode Zen Account
 
-1. Open Opencode
-2. Navigate to Zen
-3. Sign in
-4. Open API Keys
-5. Create a new key
-6. Copy the generated API key
+1. Sign in to the [OpenCode Console](https://opencode.ai/docs/console/harnesses/) and add credits (or subscribe to Go)
+2. Open **Account** from the account menu
+3. Under **Personal API keys**, click **Add API key**
+4. Choose the workspace and name the key
+5. Click **Create**
+6. Copy the key (it is shown only once; it starts with `oc_sk_`)
 
 Store this key securely.
 
@@ -211,10 +214,10 @@ Run:
 Choose:
 
 ```text
-Provider → Opencode Zen
+Provider → OpenCode
 ```
 
-Paste your API key.
+Sign in with your OpenCode account.
 
 You should now see the available models.
 
@@ -241,13 +244,13 @@ Example response:
 {
   "data": [
     {
-      "id": "minimax-m2.5-free"
-    },
-    {
       "id": "big-pickle"
     },
     {
-      "id": "nemo-trendy-super"
+      "id": "mimo-v2.6-flash-free"
+    },
+    {
+      "id": "deepseek-v4.1-flash-free"
     }
   ]
 }
@@ -260,7 +263,7 @@ Simply:
 3. Copy the `id`
 4. Paste it into `settings.json`
 
-This small step solves most configuration errors.
+This small step solves most configuration errors. For Claude Code, pick a paid model ID (for example `kimi-k3` or `claude-sonnet-5-5`); IDs ending in `-free` and Big Pickle only work inside OpenCode.
 
 ---
 
@@ -280,19 +283,19 @@ C:\Users\YOUR_USERNAME\.claude\settings.json
 ~/.claude/settings.json
 ```
 
-Example:
+Example, using the base URL from OpenCode's [Claude Code setup page](https://opencode.ai/docs/console/harnesses/claude-code/):
 
 ```json
 {
   "env": {
-    "ANTHROPIC_BASE_URL": "https://opencode.ai/zen",
-    "ANTHROPIC_MODEL": "minimax-m2.5-free",
-    "ANTHROPIC_API_KEY": "YOUR_ZEN_API_KEY"
+    "ANTHROPIC_BASE_URL": "https://opencode.ai/inference/anthropic",
+    "ANTHROPIC_MODEL": "kimi-k3",
+    "ANTHROPIC_AUTH_TOKEN": "YOUR_ZEN_API_KEY"
   }
 }
 ```
 
-Save the file.
+Save the file. Use `ANTHROPIC_AUTH_TOKEN`, not `ANTHROPIC_API_KEY`, and if you are signed in to a Claude account, run `/logout` first so Claude Code doesn't send that login to OpenCode. On a Go subscription, use `https://opencode.ai/inference/go/anthropic` as the base URL instead.
 
 ---
 
@@ -305,7 +308,7 @@ Claude Code
 ANTHROPIC_BASE_URL
      │
      ▼
-https://opencode.ai/zen
+https://opencode.ai/inference/anthropic
      │
      ▼
 ANTHROPIC_MODEL
@@ -397,6 +400,18 @@ curl https://opencode.ai/zen/v1/models \
 ```
 
 Copy the exact `id`.
+
+---
+
+### Error: HTTP 403 on a Free Model
+
+Cause:
+
+Free models only work inside the OpenCode CLI.
+
+Fix:
+
+Switch `ANTHROPIC_MODEL` to a paid model, or use a Go subscription.
 
 ---
 
@@ -493,7 +508,7 @@ For sensitive projects, use dedicated paid APIs.
 
 ## Final Thoughts
 
-Claude Code remains one of the best AI coding environments available today, but the $200 monthly Claude Max subscription is difficult for many developers to justify.
+Claude Code remains one of the best AI coding environments available today, but $100 to $200 a month for Claude Max or Ultra is difficult for many developers to justify.
 
 Using Opencode Zen as an Anthropic-compatible endpoint gives you a surprisingly powerful alternative.
 
@@ -503,7 +518,7 @@ You get:
 - No upfront subscription cost
 - Simple integration
 - Access directly inside Claude Code
-- Flexibility to switch models whenever free offerings change
+- Flexibility to switch models whenever prices or the model list change
 
 The most important part of the setup is discovering the **exact model identifier** using:
 
@@ -518,13 +533,13 @@ Once you know the correct model name, configuring Claude Code takes only a few m
 
 #### Is it really possible to use Claude Code for free with Opencode Zen?
 
-Yes. You can use Claude Code with Opencode Zen's free models without paying for a Claude Max subscription. However, free models may have usage limits, cooldown periods, or availability restrictions depending on traffic.
+Not any more. As of December 2026, Opencode Zen's free models (now under the OpenCode Console name) return HTTP 403 to Claude Code and only work inside the OpenCode CLI ([harness docs](https://opencode.ai/docs/console/harnesses/)). You can still skip a Claude subscription by paying per request for Zen's paid models or using OpenCode Go at $10 a month.
 
 ---
 
 #### Do I need a credit card to use Opencode Zen?
 
-No. Most free models on Opencode Zen do not require a credit card. You only need to create an account and generate an API key.
+For the free models inside the OpenCode CLI, no. For Claude Code, yes: it needs pay-as-you-go credits or a Go subscription, because the free models don't work outside OpenCode.
 
 ---
 
@@ -536,7 +551,7 @@ No. Opencode Zen is a third-party platform that provides an Anthropic-compatible
 
 #### Why does Claude Code ask for an Anthropic API key?
 
-Claude Code is designed to work with Anthropic's APIs. By changing the `ANTHROPIC_BASE_URL` and `ANTHROPIC_API_KEY`, you can redirect requests to Opencode Zen instead.
+Claude Code is designed to work with Anthropic's APIs. By changing `ANTHROPIC_BASE_URL` and setting `ANTHROPIC_AUTH_TOKEN` to your OpenCode key, you can redirect requests to Opencode Zen instead.
 
 ---
 
@@ -576,9 +591,9 @@ Inside this folder, you'll find the `settings.json` file that needs to be modifi
 ```json
 {
   "env": {
-    "ANTHROPIC_BASE_URL": "https://opencode.ai/zen",
+    "ANTHROPIC_BASE_URL": "https://opencode.ai/inference/anthropic",
     "ANTHROPIC_MODEL": "YOUR_MODEL_NAME",
-    "ANTHROPIC_API_KEY": "YOUR_ZEN_API_KEY"
+    "ANTHROPIC_AUTH_TOKEN": "YOUR_ZEN_API_KEY"
   }
 }
 ```
@@ -587,13 +602,15 @@ Inside this folder, you'll find the `settings.json` file that needs to be modifi
 
 #### Which free models are usually available on Opencode Zen?
 
-The available models change over time. Some commonly seen examples include:
+The available models change over time. On December 3, 2026, the free list included:
 
-- `minimax-m2.5-free`
 - `big-pickle`
-- `nemo-trendy-super`
+- `deepseek-v4.1-flash-free`
+- `mimo-v2.6-flash-free`
+- `nemotron-3.5-lightning-free`
+- `nemotron-3.5-super-vl-free`
 
-Always check the `/v1/models` endpoint because free models may rotate periodically.
+All are "free for a limited time" and only work inside the OpenCode CLI, not Claude Code ([Console models docs](https://opencode.ai/docs/console/models/)). Always check the `/v1/models` endpoint because free models may rotate periodically.
 
 ---
 
@@ -662,4 +679,4 @@ Yes. Claude Code and Opencode Zen work across all major operating systems as lon
 
 #### What is the biggest advantage of using Claude Code with Opencode Zen?
 
-You get the productivity benefits of Claude Code while accessing multiple powerful AI coding models without committing to a $200/month subscription. This makes advanced AI-assisted development significantly more accessible for students, indie developers, and startups.
+You get the productivity benefits of Claude Code while accessing multiple powerful AI coding models without committing to a $100 or $200/month Claude plan. This makes advanced AI-assisted development significantly more accessible for students, indie developers, and startups.

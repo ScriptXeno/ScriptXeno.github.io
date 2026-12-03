@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT Go Free in India: How to Claim 12 Months, Features and FAQ"
-description: OpenAI is offering ChatGPT Go free for 12 months to eligible users in India (started Nov 4, 2025). Step-by-step redemption, features (GPT-5, image generation, custom GPTs), eligibility, caveats and tips to get the most from the offer.
+description: "OpenAI's free 12-month ChatGPT Go offer for India (launched Nov 4, 2025) ended on January 21, 2026. How the offer worked, what it included, and what happens when your free year runs out."
 author: oceanofanything
 date: 2025-11-15
 categories: [chatgpt, india, AI]
@@ -9,13 +9,17 @@ image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-15-chatgpt-go-free-in-india@main/2025-11-15-chatgpt-go-free-in-india.webp
   alt: 12 months of ChatGPT Go for free
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+last_modified_at: 2026-12-03 12:00:00 +0530
 ---
 
-## Introduction — what happened and why it matters
+> **Update, December 3, 2026: this offer has ended.** OpenAI's [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) say the India promotion had ended as of January 21, 2026, so you can no longer redeem it. If you claimed it in time, your free year ends on the date shown in your subscription. After that, Go continues as a paid monthly plan at the standard ₹399 per month if renewal is on; to stop it, cancel through the provider where you subscribed at least a day before the next billing date. OpenAI may show an optional continuation offer, a discounted price for three paid billing periods, but it doesn't restart the free year ([OpenAI help: trial renewals and continuation offers](https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers)). The rest of this post is kept as a record of how the offer worked in November 2025.
+{: .prompt-warning }
 
-In early November 2025, OpenAI made a big move for the Indian market: the company announced a limited-time promotion granting eligible users in India **12 months of ChatGPT Go for free**. This marks one of the largest country-specific promotions from OpenAI to date and is aimed at accelerating adoption in one of the company’s fastest-growing markets. The offer unlocks ChatGPT Go features — including access to GPT-5, enhanced image generation and higher usage limits — without the usual monthly fee for a full year. ([OpenAI Help Center][1])
+## Introduction: what happened and why it matters
 
-Below you’ll find a practical, SEO-optimized guide that explains eligibility, step-by-step redemption, what’s included, important caveats, how this compares with alternatives, and smart ways to use ChatGPT Go for personal productivity, creators and businesses.
+In early November 2025, OpenAI made a big move for the Indian market: the company announced a limited-time promotion granting eligible users in India **12 months of ChatGPT Go for free**. This marks one of the largest country-specific promotions from OpenAI to date and is aimed at accelerating adoption in one of the company's fastest-growing markets. The offer unlocks ChatGPT Go features, including access to GPT-5, enhanced image generation and higher usage limits, without the usual monthly fee for a full year. ([OpenAI Help Center][1])
+
+Below you'll find a practical, SEO-optimized guide that explains eligibility, step-by-step redemption, what's included, important caveats, how this compares with alternatives, and smart ways to use ChatGPT Go for personal productivity, creators and businesses.
 
 ---
 
@@ -23,14 +27,14 @@ Below you’ll find a practical, SEO-optimized guide that explains eligibility, 
 
 * **What:** ChatGPT Go free for 12 months (promotional offer). ([OpenAI Help Center][1])
 * **When it started:** Promotion began on **November 4, 2025**. ([The Indian Express][2])
-* **Who’s eligible:** Users in India with an OpenAI account in good standing; new and existing accounts may redeem once per account. A valid payment method (credit/debit card or UPI) is required, though the user is not billed during the free period. ([OpenAI Help Center][1])
+* **Who's eligible:** Users in India with an OpenAI account in good standing; new and existing accounts may redeem once per account. A valid payment method (credit/debit card or UPI) is required, though the user is not billed during the free period. ([OpenAI Help Center][1])
 * **How to redeem:** Redeemable via ChatGPT web and Android now; Apple App Store redemption available shortly after launch. No promo code required. ([OpenAI Help Center][1])
 
 ---
 
 ## What is ChatGPT Go? (short primer)
 
-ChatGPT Go is OpenAI’s lower-priced subscription tier launched to serve price-sensitive markets while offering more capabilities than the free tier. It sits between the free plan and higher tiers such as Plus/Pro, giving users faster responses, larger message/image limits and access to newer models (in this launch, GPT-5 features were included for Go subscribers in India). The India rollout originally started as a paid ₹399/month product before this 12-month promotional offer. ([OpenAI Help Center][3])
+ChatGPT Go is OpenAI's lower-priced subscription tier launched to serve price-sensitive markets while offering more capabilities than the free tier. It sits between the free plan and higher tiers such as Plus/Pro, giving users faster responses, larger message/image limits and access to newer models (in this launch, GPT-5 features were included for Go subscribers in India). The India rollout originally started as a paid ₹399/month product before this 12-month promotional offer. ([OpenAI Help Center][3])
 
 ---
 
@@ -39,7 +43,7 @@ ChatGPT Go is OpenAI’s lower-priced subscription tier launched to serve price-
 The promotional ChatGPT Go unlocks several notable upgrades compared with the free plan:
 
 * **Access to GPT-5** (the more capable reasoning and creative model available via Go). ([The Times of India][4])
-* **Higher message and image generation limits** — useful for students, creators and entrepreneurs who use the model heavily. ([Reuters][5])
+* **Higher message and image generation limits**: useful for students, creators and entrepreneurs who use the model heavily. ([Reuters][5])
 * **Faster reply times and priority capacity** during busy periods. ([OpenAI Help Center][3])
 * **Image generation capabilities and extended multimedia features** (where available). ([mint][6])
 
@@ -51,44 +55,44 @@ These features make Go especially useful for people who rely on ChatGPT for dail
 
 1. **Log in or create an OpenAI/ChatGPT account** from India. (Use your usual email or sign in via Google/Apple). ([OpenAI Help Center][1])
 2. **Open ChatGPT web or the Google Play app** (Android). The release notes and support page note web & Android redemption is live; Apple App Store redemption follows shortly. ([OpenAI Help Center][1])
-3. **Find the “Redeem ChatGPT Go” banner**/promotion in your account settings or the subscription section. No promo code is required. ([OpenAI Help Center][1])
-4. **Add a valid payment method** (credit/debit card or UPI). OpenAI requires a payment method to verify the account — you won’t be charged during the free year if you successfully redeem the promotion. ([OpenAI Help Center][1])
+3. **Find the "Redeem ChatGPT Go" banner**/promotion in your account settings or the subscription section. No promo code is required. ([OpenAI Help Center][1])
+4. **Add a valid payment method** (credit/debit card or UPI). OpenAI requires a payment method to verify the account: you won't be charged during the free year if you successfully redeem the promotion. ([OpenAI Help Center][1])
 5. **Confirm redemption** and start using ChatGPT Go features immediately. Keep an eye on the app email for confirmation and details about when the promotional year ends.
 
-**Tip:** Save the redemption confirmation screenshot and note the date you activated the promotion. OpenAI’s communications suggest one redemption per account.
+**Tip:** Save the redemption confirmation screenshot and note the date you activated the promotion. OpenAI's communications suggest one redemption per account.
 
 ---
 
 ## Eligibility, limits and important caveats
 
 * **One redemption per account:** The promotion is limited to one free year per eligible account. ([OpenAI Help Center][1])
-* **Payment method required:** You must provide a card or UPI — OpenAI uses this for verification and to enable a seamless billing transition after the free period. No charge should occur during the free year if the promotion is correctly applied, but watch billing notifications. ([OpenAI Help Center][1])
-* **Limited-time offer:** OpenAI describes this as a “limited-time promotion.” No official end date was published in initial notes, so redeem promptly if you’re eligible. ([The Indian Express][7])
+* **Payment method required:** You must provide a card or UPI. OpenAI uses this for verification and to enable a seamless billing transition after the free period. No charge should occur during the free year if the promotion is correctly applied, but watch billing notifications. ([OpenAI Help Center][1])
+* **Limited-time offer:** OpenAI describes this as a "limited-time promotion." No official end date was published in initial notes, so redeem promptly if you're eligible. ([The Indian Express][7])
 * **Existing subscribers:** Many news outlets report that existing paid subscribers can still redeem the promotional free year without cancelling; procedures can vary by platform (web, Android, Apple). Check the release notes and your billing settings for precise instructions. ([mint][8])
 
 ---
 
-## How this fits into India’s AI landscape (context)
+## How this fits into India's AI landscape (context)
 
-India has become a crucial market for AI companies. OpenAI’s free-for-12-months move comes amid other major offerings — for example, Google and Reliance have been running promotions around Gemini Pro access for Jio users — which is accelerating AI access across consumer and business audiences. The result: more users will get hands-on experience with large language and multimodal models, which may raise demand for localised apps, education tools and enterprise integrations. ([Reuters][9])
+India has become a crucial market for AI companies. OpenAI's free-for-12-months move comes amid other major offerings (for example, Google and Reliance have been running promotions around Gemini Pro access for Jio users), which is accelerating AI access across consumer and business audiences. The result: more users will get hands-on experience with large language and multimodal models, which may raise demand for localised apps, education tools and enterprise integrations. ([Reuters][9])
 
 ---
 
-## Practical use cases — how to get the most value
+## Practical use cases: how to get the most value
 
-* **Students & educators:** heavy research, note-taking and draft generation with GPT-5’s improved reasoning.
+* **Students & educators:** heavy research, note-taking and draft generation with GPT-5's improved reasoning.
 * **Content creators & marketers:** faster ideation, blog drafts, SEO keyword lists, and image generation for social.
 * **Freelancers & small businesses:** proposal writing, code debugging, automated customer responses, and marketing copies.
 * **Developers & startups:** prototyping conversational agents and testing integrations with advanced model capabilities before paying for production.
 
-If you plan to scale usage into product offerings or paid customer services, document your usage and test limits early so you’re not surprised when the trial ends.
+If you plan to scale usage into product offerings or paid customer services, document your usage and test limits early so you're not surprised when the trial ends.
 
 ---
 
 ## Frequently asked questions (SEO-friendly FAQs)
 
 **Q: Is ChatGPT Go permanently free in India?**
-A: No—this is a limited-time promotional offer for 12 months. After the year ends, standard pricing will apply unless OpenAI announces otherwise. ([OpenAI Help Center][1])
+A: No, this is a limited-time promotional offer for 12 months. After the year ends, standard pricing will apply unless OpenAI announces otherwise. ([OpenAI Help Center][1])
 
 **Q: Do I have to pay anything now?**
 A: You must add a payment method (card or UPI) to redeem the offer, but you should not be charged during the promotional year if redemption succeeds. Track billing notices just in case. ([OpenAI Help Center][1])
@@ -100,15 +104,15 @@ A: OpenAI indicated web and Android redemption was available first; Apple App St
 
 ## Comparison with competitors (short)
 
-* **Google Gemini Pro promotions** (e.g., Jio’s 18-month offer for Jio users) and OpenAI’s ChatGPT Go free year both broaden access to advanced AI in India — choice depends on model preferences, integrations, and available promo windows. ([Reuters][9])
+* **Google Gemini Pro promotions** (e.g., Jio's 18-month offer for Jio users) and OpenAI's ChatGPT Go free year both broaden access to advanced AI in India: choice depends on model preferences, integrations, and available promo windows. ([Reuters][9])
 
 ---
 
 ## Final tips and what to watch for
 
-1. **Redeem early** — offers are time-limited. ([The Indian Express][7])
+1. **Redeem early**: offers are time-limited. ([The Indian Express][7])
 2. **Keep a payment method on file** but monitor billing. ([OpenAI Help Center][1])
-3. **Try integrations now** — prototype automations or content workflows while you have access to advanced capabilities.
+3. **Try integrations now**: prototype automations or content workflows while you have access to advanced capabilities.
 4. **Export or document high-value prompts** so you can replicate results later if you switch plans.
 
 ---
@@ -117,7 +121,7 @@ A: OpenAI indicated web and Android redemption was available first; Apple App St
 
 OpenAI release notes and help pages on the ChatGPT Go promotion; Reuters coverage on ChatGPT Go India launch; reporting and step-by-step guides from The Times of India, Indian Express, NDTV, Mint and India Today. Key sources used above: OpenAI help/release pages, Reuters, Indian Express, Times of India, NDTV and Mint. ([OpenAI Help Center][1])
 
-[1]: https://help.openai.com/en/articles/6825453-chatgpt-release-notes "ChatGPT — Release Notes"
+[1]: https://help.openai.com/en/articles/6825453-chatgpt-release-notes "ChatGPT: Release Notes"
 [2]: https://indianexpress.com/article/technology/artificial-intelligence/openai-offers-1-year-free-chatgpt-go-access-in-india-starting-november-4-10331315/ "OpenAI offers 1-year free ChatGPT Go access in India ..."
 [3]: https://help.openai.com/en/articles/11989085-what-is-chatgpt-go "What is ChatGPT Go?"
 [4]: https://timesofindia.indiatimes.com/technology/tech-news/chatgpt-go-subscription-now-free-for-12-months-in-india-complete-guide-on-features-and-how-to-get-the-deal/articleshow/125076755.cms "ChatGPT Go subscription now free for 12 months in India"
