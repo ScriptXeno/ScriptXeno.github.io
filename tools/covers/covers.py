@@ -254,6 +254,115 @@ h1{position:absolute;left:48px;right:48px;top:128px;font:700 50px/1.05 var(--dis
 </div>'''
     return page(fonts, css, body)
 
+# ---------------------------------------------------------------- 6. Claude Code skills: studio proof sheet
+def skills():
+    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24'
+             '&family=Geist:wght@400;500&family=JetBrains+Mono:wght@400;500&display=block">')
+    css = """
+:root{--paper:oklch(97.2% .006 215);--paper-hi:oklch(99% .004 215);--ink:oklch(16% .032 250);--ink-2:oklch(34% .022 245);
+ --muted:oklch(49% .018 240);--rule:oklch(84% .01 225);--orange:oklch(68% .172 50);
+ --dot:color-mix(in oklab,var(--ink) 18%,transparent);--mark:color-mix(in oklab,var(--ink) 72%,transparent);
+ --display:"Hedvig Letters Serif",serif;--body:"Geist",sans-serif;--code:"JetBrains Mono",monospace}
+body{color:var(--ink);font-family:var(--body);background:radial-gradient(var(--dot) 1px,transparent 1.2px) 0 0/24px 24px,var(--paper)}
+.grain{position:absolute;inset:0;filter:url(#grain);opacity:.05;mix-blend-mode:multiply;background:var(--ink)}
+.head{position:absolute;left:58px;top:92px;width:560px}
+h1{font:400 112px/1 var(--display);letter-spacing:-.022em;position:relative}
+.g{position:absolute;left:-14px;right:-30px;height:0;border-top:1px solid var(--orange)}
+.g span{position:absolute;right:0;top:-19px;font:500 13px/1 var(--body);letter-spacing:0;color:var(--orange)}
+.sub{font:400 23px/1.4 var(--body);color:var(--ink-2);margin-top:30px;width:500px}
+.foot{position:absolute;left:58px;bottom:46px;display:flex;align-items:center;gap:14px;font:500 16px var(--body);color:var(--muted)}
+.sheet{position:absolute;background:var(--paper-hi);border-radius:3px;
+ box-shadow:1px 2px 0 color-mix(in oklab,var(--ink) 7%,transparent),10px 18px 36px -14px color-mix(in oklab,var(--ink) 32%,transparent)}
+.sheet::before{content:"";position:absolute;inset:-18px;pointer-events:none;background:
+ linear-gradient(var(--mark),var(--mark)) 0 18px/12px 1px no-repeat,linear-gradient(var(--mark),var(--mark)) 18px 0/1px 12px no-repeat,
+ linear-gradient(var(--mark),var(--mark)) 100% 18px/12px 1px no-repeat,linear-gradient(var(--mark),var(--mark)) calc(100% - 18px) 0/1px 12px no-repeat,
+ linear-gradient(var(--mark),var(--mark)) 0 calc(100% - 18px)/12px 1px no-repeat,linear-gradient(var(--mark),var(--mark)) 18px 100%/1px 12px no-repeat,
+ linear-gradient(var(--mark),var(--mark)) 100% calc(100% - 18px)/12px 1px no-repeat,linear-gradient(var(--mark),var(--mark)) calc(100% - 18px) 100%/1px 12px no-repeat}
+.lbl{font:500 13px var(--body);color:var(--muted);padding:14px 20px 10px;border-bottom:1px solid var(--rule)}
+pre{font:400 15px/1.65 var(--code);color:var(--ink);padding:14px 20px;white-space:pre}
+pre .k{color:var(--ink)}pre .v{color:var(--ink-2)}pre .d{color:var(--muted)}
+"""
+    fm = ('<span class="d">---</span>\nname: humanizer\ndescription: |\n  Rewrite text that sounds AI-generated\n'
+          '  while keeping the writer\'s facts,\n  meaning, and voice.\nlicense: MIT\nmetadata:\n  version: "2.11.0"\n<span class="d">---</span>')
+    tree = ('~/.claude/skills/\n├── find-skills/\n│   └── SKILL.md\n└── design-skill/\n'
+            '    ├── SKILL.md\n    ├── references/\n    └── scripts/')
+    body = f'''{GRAIN}
+<div class="head"><h1>Claude Code<br>skills
+ <i class="g" style="top:17px"><span>cap height</span></i>
+ <i class="g" style="top:99px"><span>baseline</span></i></h1>
+ <div class="sub">What a skill is, how to install and write one, and 15 of the best on GitHub.</div></div>
+<div class="foot">{svg("claude", 28, "var(--ink)")}A field guide, December 2026</div>
+<div class="sheet" style="left:676px;top:58px;width:466px"><div class="lbl">SKILL.md</div><pre>{fm}</pre></div>
+<div class="sheet" style="left:760px;top:414px;width:382px"><div class="lbl">A skill is a folder</div><pre style="font-size:13.5px;line-height:1.45;padding:8px 20px 12px">{tree}</pre></div>
+<div class="grain"></div>'''
+    return page(fonts, css, body)
+
+# ---------------------------------------------------------------- 7. MCP servers: wayfind departures board (night)
+def mcp():
+    fonts = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=block">'
+    css = """
+:root{--paper:oklch(15% .012 262);--ink:oklch(96% .005 250);--muted:oklch(70% .014 255);--rule:oklch(31% .014 262);
+ --cobalt:oklch(62% .2 264);--amber:oklch(81% .16 82);--red:oklch(68% .19 25);--mono:"Chivo Mono",monospace}
+body{color:var(--ink);font-family:var(--mono);font-variant-numeric:tabular-nums}
+h1{position:absolute;left:52px;top:52px;width:450px;font:800 60px/1 var(--mono);letter-spacing:-.03em}
+.sub{position:absolute;left:52px;top:300px;width:430px;font:400 19px/1.5 var(--mono);color:var(--muted)}
+.plate{position:absolute;left:52px;bottom:52px;border:2px solid var(--ink);display:flex}
+.plate div{padding:14px 18px}
+.plate .n{font:800 62px/1 var(--mono);color:var(--amber);border-right:2px solid var(--ink)}
+.plate .t{font:500 17px/1.35 var(--mono);display:flex;align-items:center}
+.board{position:absolute;left:540px;top:52px;right:52px;border:2px solid var(--ink)}
+.bh{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:2px solid var(--ink);font:500 15px var(--mono);color:var(--muted)}
+.bh b{color:var(--ink);font-weight:800}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 118px 196px;align-items:center;height:50px;padding:0 16px;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.nm{font:800 19px var(--mono)}.tp{font:400 15px var(--mono);color:var(--muted)}
+.st{font:500 15px var(--mono);text-align:right}
+.ok{color:var(--cobalt)}.au{color:var(--amber)}.no{color:var(--red)}
+.sig{position:absolute;right:52px;bottom:52px;display:flex;align-items:center;gap:12px;font:500 15px var(--mono);color:var(--muted)}
+"""
+    rows = [('github', 'http', 'ok', '✔ Connected'), ('playwright', 'stdio', 'ok', '✔ Connected'),
+            ('context7', 'http', 'ok', '✔ Connected'), ('postgres', 'stdio', 'ok', '✔ Connected'),
+            ('sentry', 'http', 'au', '! Needs auth'), ('cad-bridge', 'http', 'no', '✘ Failed')]
+    rs = ''.join(f'<div class="row"><span class="nm">{n}</span><span class="tp">{t}</span><span class="st {c}">{s}</span></div>' for n, t, c, s in rows)
+    body = f'''<h1>MCP servers<br>for Claude<br>Code</h1>
+<div class="sub">The ones worth adding, how to add them, and what breaks.</div>
+<div class="plate"><div class="n">14</div><div class="t">servers<br>compared</div></div>
+<div class="board"><div class="bh"><b>$ claude mcp list</b><span>Dec 2026</span></div>{rs}</div>
+<div class="sig">{svg("claude", 26, "var(--ink)")}{svg("github", 26, "var(--ink)")}.mcp.json</div>'''
+    return page(fonts, css, body)
+
+# ---------------------------------------------------------------- 8. open-source email marketing: pasteup board (kraft)
+def emailmkt():
+    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic'
+             '&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=JetBrains+Mono:wght@400;500&display=block">')
+    css = """
+:root{--paper:oklch(73% .068 70);--copy:oklch(97% .008 90);--ink:oklch(17% .01 60);--muted:oklch(28% .026 62);
+ --rule-2:oklch(84% .012 85);--fluo:oklch(93% .2 112);
+ --sheet:0 14px 30px oklch(18% .01 60 / .26),0 2px 4px oklch(18% .01 60 / .14);
+ --display:"League Gothic",Impact,sans-serif;--body:"Newsreader",Georgia,serif;--code:"JetBrains Mono",monospace}
+body{color:var(--ink);font-family:var(--body)}
+.fibre{position:absolute;inset:0;mix-blend-mode:multiply;opacity:.28;filter:url(#fibre);background:var(--paper)}
+h1{position:absolute;left:56px;top:46px;font:400 126px/.9 var(--display);letter-spacing:.01em;text-transform:uppercase;width:520px}
+.sub{position:absolute;left:56px;top:452px;width:500px;font:400 22px/1.4 var(--body)}
+.sh{position:absolute;background:var(--copy);box-shadow:var(--sheet);padding:16px 20px}
+.cap{font:500 15px var(--body);color:var(--muted);border-bottom:1px solid var(--rule-2);padding-bottom:8px;margin-bottom:10px}
+pre{font:400 14.5px/1.6 var(--code);white-space:pre;color:var(--ink)}
+.fl{background:var(--fluo)}
+.fl b{display:block;font:400 92px/.9 var(--display);text-transform:uppercase}
+.fl span{display:block;font:500 18px/1.3 var(--body);margin-top:8px}
+"""
+    fibre = ('<svg width="0" height="0" style="position:absolute"><filter id="fibre"><feTurbulence type="fractalNoise" baseFrequency=".03 .35" '
+             'numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .42  0 0 0 0 .3  0 0 0 .9 0"/></filter></svg>')
+    csv = 'email,name,attributes\nuser1@mail.com,"User One",\n  "{""city"": ""Bengaluru""}"'
+    hdr = 'List-Unsubscribe:\n  &lt;https://example.com/unsub/opaque&gt;\nList-Unsubscribe-Post:\n  List-Unsubscribe=One-Click'
+    body = f'''{fibre}<div class="fibre"></div>
+<h1>Open-source email marketing</h1>
+<div class="sub">13 self-hosted newsletter and mailing-list platforms, compared on GitHub data and sending costs.</div>
+<div class="sh" style="left:632px;top:44px;width:500px;transform:rotate(-1.2deg)"><div class="cap">Subscriber import, listmonk CSV</div><pre>{csv}</pre></div>
+<div class="sh" style="left:612px;top:236px;width:330px;transform:rotate(1.4deg)"><div class="cap">One-click unsubscribe, RFC 8058</div><pre style="font-size:13.5px">{hdr}</pre></div>
+<div class="sh fl" style="left:900px;top:404px;width:250px;transform:rotate(-2deg)"><b>$10</b><span>to send 100,000 emails on Amazon SES</span></div>'''
+    return page(fonts, css, body)
+
 def render(name, html_text):
     out = os.path.join(HERE, 'out2'); os.makedirs(out, exist_ok=True)
     hp = os.path.join(out, name + '.html'); png = os.path.join(out, name + '@2x.png')
@@ -266,6 +375,6 @@ def render(name, html_text):
     im.resize((800, 420), Image.LANCZOS).save(os.path.join(out, name + '-800w.webp'), 'WEBP', quality=86)
     print('rendered', name)
 
-JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm, 'trending-github-repos': trending}
+JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm, 'trending-github-repos': trending, 'claude-code-skills': skills, 'claude-code-mcp-servers': mcp, 'open-source-email-marketing': emailmkt}
 if __name__ == '__main__':
     for n in (sys.argv[1:] or JOBS): render(n, JOBS[n]())
