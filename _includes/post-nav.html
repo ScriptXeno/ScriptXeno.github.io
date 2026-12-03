@@ -8,12 +8,12 @@
     <a
       href="{{ site.baseurl }}{{ page.previous.url }}"
       class="btn btn-outline-primary"
-      aria-label="{{ previous }}: {{ page.previous.title | escape }}"
+      aria-label="{{ previous }}: {{ page.previous.title | escape }}" data-label="{{ previous }}"
     >
       <p>{{ page.previous.title }}</p>
     </a>
   {% else %}
-    <div class="btn btn-outline-primary disabled" aria-label="{{ previous }}">
+    <div class="btn btn-outline-primary disabled" aria-label="{{ previous }}" data-label="{{ previous }}">
       <p>-</p>
     </div>
   {% endif %}
@@ -22,12 +22,12 @@
     <a
       href="{{ site.baseurl }}{{page.next.url}}"
       class="btn btn-outline-primary"
-      aria-label="{{ next }}: {{ page.next.title | escape }}"
+      aria-label="{{ next }}: {{ page.next.title | escape }}" data-label="{{ next }}"
     >
       <p>{{ page.next.title }}</p>
     </a>
   {% else %}
-    <div class="btn btn-outline-primary disabled" aria-label="{{ next }}">
+    <div class="btn btn-outline-primary disabled" aria-label="{{ next }}" data-label="{{ next }}">
       <p>-</p>
     </div>
   {% endif %}

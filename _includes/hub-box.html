@@ -1,17 +1,24 @@
 {%- comment -%}
   "Part of <hub>" box on posts with `hub:` front matter: links up to the hub page and
-  across to the 3 newest sibling posts, so no post in a hub is an orphan.
+  across to the 3 newest sibling posts, so no post in a hub is an orphan. Styled as a
+  theme card in _sass/pages/_post.scss (.hub-box).
 {%- endcomment -%}
 {% capture hub_url %}/{{ page.hub }}/{% endcapture %}
 {% assign hub_page = site.tabs | where: 'url', hub_url | first %}
 {% if hub_page %}
   {% assign siblings = site.posts | where: 'hub', page.hub | where_exp: 'p', 'p.url != page.url' %}
-  <aside class="hub-box mt-5 p-3 border rounded">
-    <p class="mb-2">Part of <a href="{{ hub_page.url | relative_url }}"><strong>{{ hub_page.title }}</strong></a>. More in this series:</p>
-    <ul class="mb-0">
+  <aside class="hub-box" aria-labelledby="hub-box-title">
+    <h3 id="hub-box-title" class="hub-box-title">
+      More in <a href="{{ hub_page.url | relative_url }}">{{ hub_page.title }}</a>
+    </h3>
+    <ul class="hub-box-list">
       {% for p in siblings limit: 3 %}
-        <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+        <li>
+          <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+          <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%b %-d, %Y' }}</time>
+        </li>
       {% endfor %}
     </ul>
+    <a class="hub-box-all" href="{{ hub_page.url | relative_url }}">All {{ siblings.size | plus: 1 }} posts in this topic</a>
   </aside>
 {% endif %}

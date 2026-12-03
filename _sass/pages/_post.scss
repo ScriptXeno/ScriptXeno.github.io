@@ -194,7 +194,7 @@ header {
       color: var(--text-muted-color);
       font-size: 0.65rem;
       text-transform: uppercase;
-      content: attr(aria-label);
+      content: attr(data-label);
     }
 
     &:first-child {
@@ -514,5 +514,71 @@ h3,
 h4 {
   @include bp.xl {
     scroll-margin-top: 2rem;
+  }
+}
+
+/* "More in <hub>" box under each post: a theme card, matching Further Reading */
+.hub-box {
+  margin-top: 3rem;
+  padding: 1.25rem 1.5rem 1rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border-color, var(--main-border-color));
+  border-radius: v.$radius-lg;
+  box-shadow: var(--card-shadow);
+
+  .hub-box-title {
+    @include mx.label(1.1rem, 600);
+
+    margin: 0 0 0.75rem;
+
+    a {
+      color: var(--link-color);
+    }
+  }
+
+  .hub-box-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.6rem 0;
+      border-top: 1px solid var(--main-border-color);
+
+      a {
+        color: var(--heading-color);
+        font-weight: 600;
+        line-height: 1.4;
+
+        &:hover {
+          color: var(--link-color);
+        }
+      }
+
+      time {
+        flex-shrink: 0;
+        font-size: 0.85rem;
+        color: var(--text-muted-color);
+      }
+    }
+  }
+
+  .hub-box-all {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 575.98px) {
+    padding: 1rem;
+
+    .hub-box-list li {
+      flex-direction: column;
+      gap: 0.15rem;
+    }
   }
 }

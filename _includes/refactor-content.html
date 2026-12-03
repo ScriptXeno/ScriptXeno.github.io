@@ -14,6 +14,9 @@
     | replace: '<code><div class="table-wrapper">', '<code>'
     | replace: '</table></div></code>', '</table></code>'
   %}
+  {% comment %} Line-numbered code blocks are layout tables (gutter + code), not data tables:
+     role="presentation" stops screen readers and axe treating them as tables without headers. {% endcomment %}
+  {% assign _content = _content | replace: '<table class="rouge-table">', '<table class="rouge-table" role="presentation">' %}
 {% endif %}
 
 <!--

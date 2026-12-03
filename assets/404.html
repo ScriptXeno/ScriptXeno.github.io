@@ -2,8 +2,28 @@
 layout: page
 title: "404: Page not found"
 permalink: /404.html
+sitemap: false
 ---
 
 {% include lang.html %}
 
 <p class="lead">{{ site.data.locales[lang].not_found.statement }}</p>
+
+<!-- A way back instead of a dead end: the topic hubs and the newest posts. -->
+<h2 class="h5 mt-4">Start with a topic</h2>
+<ul>
+  {% assign hubs = site.tabs | where_exp: 't', 't.order <= 4' | sort: 'order' %}
+  {% for t in hubs %}
+    <li><a href="{{ t.url | relative_url }}">{{ t.title }}</a></li>
+  {% endfor %}
+</ul>
+
+<h2 class="h5 mt-4">Latest posts</h2>
+<ul>
+  {% assign latest = site.posts | where_exp: 'p', 'p.noindex != true' %}
+  {% for p in latest limit: 5 %}
+    <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+  {% endfor %}
+</ul>
+
+<p class="mt-4">Or use the search box at the top of the page.</p>
