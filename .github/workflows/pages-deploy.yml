@@ -12,11 +12,11 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-  # Daily rebuild at 09:10 IST (03:40 UTC). Jekyll skips future-dated posts, so a post dated today
-  # (Asia/Kolkata, per _config.yml) only appears once a build runs on or after its date. This is how
-  # staggered posts go live on schedule.
+  # Rebuild every 3 hours. Jekyll skips future-dated posts, so a scheduled post only appears once a
+  # build runs after its date and time (Asia/Kolkata, per _config.yml). GitHub's cron is often late, so
+  # a single daily run could miss a post by a day; every 3 hours keeps the delay short.
   schedule:
-    - cron: "40 3 * * *"
+    - cron: "23 */3 * * *"
 
 permissions:
   contents: read
@@ -84,14 +84,32 @@ jobs:
         with:
           sparse-checkout: _posts
 
-      # Tell Bing/Yandex (IndexNow) about posts that went live in this scheduled build: any post whose
-      # front matter date is today in IST. The key is public by design (it sits at the site root).
-      - name: IndexNow ping for posts published today
+      # Tell Bing/Yandex (IndexNow) about posts that went live recently: any post whose front matter date
+      # falls in the last 26 hours. GitHub's cron runs late and irregularly, so a window (not "dated today")
+      # makes sure a post is pinged whichever run publishes it. Re-pinging the same URL is harmless.
+      # The key is public by design (it sits at the site root).
+      - name: IndexNow ping for posts published in the last 26 hours
         if: github.event_name == 'schedule'
         run: |
-          today=$(TZ=Asia/Kolkata date +%F)
-          urls=$(grep -l "^date: $today" _posts/*.md 2>/dev/null | sed -E 's#^_posts/[0-9]{4}-[0-9]{2}-[0-9]{2}-(.*)\.md$#"https://scriptxeno.github.io/posts/\1/"#' | paste -sd, -)
-          if [ -z "$urls" ]; then echo "No post dated $today"; exit 0; fi
-          echo "Pinging: $urls"
-          body="{\"host\":\"scriptxeno.github.io\",\"key\":\"8224327bc30e4fd28859be57075c7439\",\"keyLocation\":\"https://scriptxeno.github.io/8224327bc30e4fd28859be57075c7439.txt\",\"urlList\":[$urls,\"https://scriptxeno.github.io/\"]}"
-          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" --data "$body" https://api.indexnow.org/indexnow
+          python3 - <<'PY'
+          import datetime, glob, json, os, re, urllib.request
+          now = datetime.datetime.now(datetime.timezone.utc)
+          urls = []
+          for f in sorted(glob.glob('_posts/*.md')):
+              m = re.search(r'^date:\s*(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2} [+-]\d{4})', open(f, encoding='utf-8').read(), re.M)
+              if not m:
+                  continue
+              d = datetime.datetime.strptime(m.group(1), '%Y-%m-%d %H:%M:%S %z')
+              if now - datetime.timedelta(hours=26) <= d <= now:
+                  slug = re.sub(r'^\d{4}-\d{2}-\d{2}-', '', os.path.basename(f)[:-3])
+                  urls.append(f'https://scriptxeno.github.io/posts/{slug}/')
+          if not urls:
+              print('No post went live in the last 26 hours'); raise SystemExit(0)
+          body = {'host': 'scriptxeno.github.io', 'key': '8224327bc30e4fd28859be57075c7439',
+                  'keyLocation': 'https://scriptxeno.github.io/8224327bc30e4fd28859be57075c7439.txt',
+                  'urlList': urls + ['https://scriptxeno.github.io/']}
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', json.dumps(body).encode(),
+                                       {'Content-Type': 'application/json; charset=utf-8'})
+          print('Pinging', urls)
+          print('IndexNow HTTP', urllib.request.urlopen(req, timeout=30).status)
+          PY
