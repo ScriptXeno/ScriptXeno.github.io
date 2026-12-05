@@ -475,6 +475,45 @@ h1{position:absolute;left:56px;top:50px;width:520px;font:400 88px/1 var(--displa
 <div class="marks"><img src="{pw}" alt="">{svg("googlechrome", 28, "var(--ink)")}{svg("claude", 28, "var(--ink)")}{svg("vercel", 26, "var(--ink)")}<span class="t">plus browser-use, Stagehand, Skyvern</span></div>"""
     return page(fonts, css, body)
 
+# ---------------------------------------------------------------- 12. number systems (guest post): werkstatt (boxed byte grid)
+def numsys():
+    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;700'
+             '&family=Karla:wght@400;500;700&family=JetBrains+Mono:wght@500&display=block">')
+    css = """
+:root{--paper:oklch(84% .024 82);--paper-2:oklch(79.5% .028 80);--paper-3:oklch(89.5% .018 84);--ink:oklch(18% .008 60);
+ --muted:oklch(39% .014 62);--blue:oklch(46% .2 264);--red:oklch(58% .205 33);--yellow:oklch(85% .165 92);--on:oklch(96% .012 82);
+ --display:"Jost",Futura,sans-serif;--body:"Karla",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
+body{color:var(--ink);font-family:var(--body)}
+h1{position:absolute;left:48px;top:52px;width:520px;font:700 70px/1 var(--display);text-transform:uppercase;letter-spacing:-.005em}
+.sub{position:absolute;left:50px;top:296px;width:470px;font:400 21px/1.45 var(--body)}
+.stats{position:absolute;left:48px;bottom:52px;display:flex;border:3px solid var(--ink)}
+.stats div{padding:12px 20px;border-right:3px solid var(--ink)}.stats div:last-child{border-right:0}
+.stats small{display:block;font:500 15px var(--body);color:var(--muted);margin-bottom:4px}
+.stats b{font:700 42px/1 var(--display)}.stats .r{color:var(--red)}
+.grid{position:absolute;left:600px;top:52px;width:552px;border:3px solid var(--ink)}
+.row{display:grid;grid-template-columns:repeat(8,1fr)}
+.w span{font:500 17px var(--mono);color:var(--muted);text-align:center;padding:12px 0;border-right:2px solid var(--ink);border-bottom:3px solid var(--ink)}
+.b span{font:700 84px/1 var(--display);text-align:center;padding:40px 0 34px;border-right:2px solid var(--ink);border-bottom:3px solid var(--ink)}
+.row span:nth-child(8){border-right:0}.row span:nth-child(4){border-right:3px solid var(--ink)}
+.b .one.hi{background:var(--yellow)}.b .one.lo{background:var(--blue);color:var(--on)}.b .z{color:var(--muted)}
+.n{display:grid;grid-template-columns:1fr 1fr}
+.n div{display:flex;justify-content:space-between;align-items:center;padding:26px 24px}
+.n div:first-child{border-right:3px solid var(--ink)}
+.n small{font:500 18px var(--mono)}.n b{font:700 76px/1 var(--display)}
+.cap{position:absolute;left:600px;bottom:56px;width:552px;font:400 18px/1.45 var(--body);color:var(--muted)}
+.cap b{color:var(--ink);font-weight:700}
+"""
+    bits = '00101101'
+    w = ''.join(f'<span>{x}</span>' for x in (128, 64, 32, 16, 8, 4, 2, 1))
+    b = ''.join(f'<span class="{"one " + ("hi" if i < 4 else "lo") if c == "1" else "z"}">{c}</span>' for i, c in enumerate(bits))
+    body = f"""<h1>One number, three notations</h1>
+<div class="sub">Binary, hex and decimal for programmers: convert by hand, read colours and hex dumps, and stop two's complement bugs.</div>
+<div class="stats"><div><small>Binary</small><b>101101</b></div><div><small>Hex</small><b class="r">0x2D</b></div><div><small>Decimal</small><b>45</b></div></div>
+<div class="grid"><div class="row w">{w}</div><div class="row b">{b}</div>
+<div class="n"><div><small>0010</small><b>2</b></div><div><small>1101</small><b>D</b></div></div></div>
+<div class="cap">Add the weights of the 1 bits: 32 + 8 + 4 + 1 = <b>45</b>. Group the bits in fours and each group is one hex digit.</div>"""
+    return page(fonts, css, body)
+
 def render(name, html_text):
     out = os.path.join(HERE, 'out2'); os.makedirs(out, exist_ok=True)
     hp = os.path.join(out, name + '.html'); png = os.path.join(out, name + '@2x.png')
@@ -487,6 +526,6 @@ def render(name, html_text):
     im.resize((800, 420), Image.LANCZOS).save(os.path.join(out, name + '-800w.webp'), 'WEBP', quality=86)
     print('rendered', name)
 
-JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm, 'trending-github-repos': trending, 'claude-code-skills': skills, 'claude-code-mcp-servers': mcp, 'open-source-email-marketing': emailmkt, 'self-hosted-ai-assistant': selfai, 'open-source-zapier-alternatives': zapalt, 'browser-automation-ai-agents': browseragents}
+JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm, 'trending-github-repos': trending, 'claude-code-skills': skills, 'claude-code-mcp-servers': mcp, 'open-source-email-marketing': emailmkt, 'self-hosted-ai-assistant': selfai, 'open-source-zapier-alternatives': zapalt, 'browser-automation-ai-agents': browseragents, 'number-systems-for-programmers': numsys}
 if __name__ == '__main__':
     for n in (sys.argv[1:] or JOBS): render(n, JOBS[n]())
