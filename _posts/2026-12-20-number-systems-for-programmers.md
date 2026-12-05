@@ -2,6 +2,7 @@
 title: "Number Systems for Programmers: Binary, Hex and Decimal Explained"
 description: "Binary, hex and decimal are one idea in three notations. Convert between them by hand, read CSS colours and hex dumps, and avoid two's complement bugs."
 author: aligohar
+guest: true
 date: 2026-12-20 09:00:00 +0530
 categories: [Developer Platforms, Technology]
 tags: [developer education, developer productivity, number systems, binary, hexadecimal, debugging]

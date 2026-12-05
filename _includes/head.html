@@ -154,7 +154,7 @@
     {%- if page.layout == 'home' -%}
       {{ site.title }}{% if paginator.page > 1 %} | Page {{ paginator.page }}{% else %}: {{ site.home_title }}{% endif %}
     {%- else -%}
-      {{ page.title | append: ' | ' }}{{ site.title }}
+      {{ page.seo_title | default: page.title | append: ' | ' }}{{ site.title }}
     {%- endif -%}
   </title>
 

@@ -3,7 +3,8 @@ title: Write For Us
 layout: page
 permalink: /write-for-us/
 author: oceanofanything
-description: "This is the Write For Us page of ScriptXeno. Learn how to contribute to ScriptXeno and share your ideas with the community."
+seo_title: "Write for Us: AI, Dev Tools & Self-Hosting Guest Posts"
+description: "Write for ScriptXeno: guest posts on AI coding tools, developer tools, self-hosting and automation. Topics, guidelines, how to submit, and partnership contact."
 image:
   path: /assets/logo/logo.png
   alt: ScriptXeno logo
@@ -11,142 +12,76 @@ icon: fas fa-pen-nib
 order: 7
 ---
 
-## Share Your Knowledge with ScriptXeno
+ScriptXeno publishes hands-on guides on AI coding tools, self-hosted software, automation and developer tools. If you've built, tested or run something our readers use, we'd like to publish your guest post. Readers come mostly from Google, Bing and DuckDuckGo, looking for guides they can follow.
 
-Welcome to ScriptXeno's contributor program! We're always looking for passionate writers, developers, and tech enthusiasts who want to share their knowledge and insights with our growing community.
+## Topics we want
 
-### Why Write for ScriptXeno?
+Each topic matches one of our hubs, and accepted posts are linked from the hub page.
 
-- **Expand Your Reach**: Get your content in front of thousands of readers interested in technology, development, and innovation
-- **Build Your Portfolio**: Establish yourself as a thought leader in your field
-- **Join Our Community**: Connect with like-minded professionals and enthusiasts
-- **Author Credit**: Your name and bio will be featured on all your published articles
-- **Quality Platform**: Your content will be hosted on a professional, SEO-optimized platform
+- **[AI coding agents and Claude Code](/claude-code/)**: Claude Code, Cursor, Codex, OpenCode, MCP servers, skills and hooks, agent reliability and security, local LLMs for coding.
+- **[Self-hosted automation](/self-hosted-automation/)**: n8n, Activepieces, Node-RED, Docker setups, AI assistants you run yourself, workflow recipes with exported JSON.
+- **[Email outreach and deliverability](/email-outreach/)**: self-hosted mail servers, SPF, DKIM and DMARC, bulk email tools, lead pipelines.
+- **[GitHub projects](/github-projects/)**: deep dives into open-source tools, comparisons, and repos worth a developer's time.
+- **Developer fundamentals**: debugging, performance, web development, DevOps and cloud, written for working developers.
 
-### Who Can Contribute?
+## Recent guest posts
 
-We welcome contributions from:
+{% assign guest_posts = site.posts | where: 'guest', true %}
+{% if guest_posts.size > 0 %}
+<ul>
+  {% for p in guest_posts limit: 10 %}
+    <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+  {% endfor %}
+</ul>
+{% else %}
+The first posts from our contributor program are on the publishing schedule now. Yours could be next.
+{% endif %}
 
-- Software developers and engineers
-- Tech enthusiasts and hobbyists
-- Industry professionals
-- Students and researchers
-- Anyone with valuable insights to share
+## What a good submission looks like
 
-All experience levels are welcome! Whether you're a seasoned expert or just starting your journey, we'd love to hear from you.
+- **Original**: not published anywhere else, and not spun from an existing article.
+- **Hands-on**: commands, configs, code, screenshots or numbers from something you actually did. Say what you tested and when.
+- **At least 800 words**, 1,500+ for tutorials and comparisons.
+- **Sourced**: link to the docs, repos or data behind your claims.
+- **Clear structure**: short intro that answers the question, headings, and code blocks with a language tag.
 
-### Topics We Cover
+We don't accept plagiarised or spun content, articles that are mainly a sales pitch, gambling, adult or pharma topics, or AI-generated text that nobody has checked.
 
-We're interested in a wide range of technology-related topics, including but not limited to:
+## How to submit
 
-- **Software Development**: Programming languages, frameworks, tools, and best practices
-- **Web Development**: Frontend, backend, full-stack development
-- **DevOps & Cloud**: CI/CD, containerization, cloud platforms
-- **AI & Machine Learning**: Latest developments, tutorials, and applications
-- **Cybersecurity**: Security best practices, vulnerabilities, and protection methods
-- **Mobile Development**: iOS, Android, cross-platform solutions
-- **Open Source**: Projects, contributions, and community insights
-- **Tech News**: Latest developments, product launches, and industry trends
-- **Tutorials & How-Tos**: Step-by-step guides and learning resources
-- **Career Development**: Tips for tech professionals and job seekers
+1. **Pitch first** (optional but faster): email [oceanofanything@gmail.com](mailto:oceanofanything@gmail.com) with the subject `[ScriptXeno Contribution] Your topic` and two or three lines on what you'll cover.
+2. **Send the article** as Markdown or a Google Doc by email, or open a pull request on [github.com/ScriptXeno/ScriptXeno.github.io](https://github.com/ScriptXeno/ScriptXeno.github.io) with your post in `_posts/` named `YYYY-MM-DD-title-of-post.md`.
+3. **Include** a 2-3 sentence bio, and your website or social links if you want them in your author note.
 
-### Content Guidelines
-
-To ensure quality and consistency, please follow these guidelines:
-
-#### Content Requirements
-
-- **Original Content**: All submissions must be original and not published elsewhere
-- **Length**: Articles should be at least 800 words (1,500+ words preferred for in-depth topics)
-- **Well-Researched**: Back up claims with credible sources and data
-- **Proper Grammar**: Use correct grammar, spelling, and punctuation
-- **Clear Structure**: Use headings, subheadings, and paragraphs for readability
-- **Code Examples**: Include properly formatted code snippets when relevant
-- **Images**: Add relevant images, diagrams, or screenshots (ensure you have rights to use them)
-
-#### Writing Style
-
-- Write in a clear, conversational tone
-- Avoid excessive jargon; explain technical terms when necessary
-- Use examples to illustrate concepts
-- Make content actionable and practical
-- Include step-by-step instructions for tutorials
-
-#### What We Don't Accept
-
-- Plagiarized content
-- Overly promotional or sales-focused articles
-- Content with excessive affiliate links
-- Poorly written or AI-generated content without human review
-- Content that violates any laws or ethical standards
-
-### How to Submit
-
-Ready to contribute? Here's how:
-
-1. **Prepare Your Article**: Write your article following our guidelines
-2. **Format in Markdown**: Use Markdown format for easy integration
-3. **Include Front Matter**: Add the required YAML front matter (see template below)
-4. **Submit via GitHub**: 
-   - Fork our repository at [github.com/ScriptXeno/ScriptXeno.github.io](https://github.com/ScriptXeno/ScriptXeno.github.io)
-   - Add your post to the `_posts` directory
-   - Follow the naming convention: `YYYY-MM-DD-title-of-post.md`
-   - Create a pull request with your submission
-
-#### Post Template
+Front matter template for pull requests:
 
 ```markdown
 ---
 title: Your Article Title
-date: YYYY-MM-DD HH:MM:SS +/-TTTT
+date: YYYY-MM-DD HH:MM:SS +0530
 categories: [Category1, Category2]
 tags: [tag1, tag2, tag3]
-author: your-author-id
-description: "Brief description of your article"
-image:
-  path: /path/to/featured/image.jpg
-  alt: Image description
+description: "One or two sentences that answer what the post is about"
 ---
 
 Your content here...
 ```
 
-### Review Process
+## Review and publishing
 
-1. **Submission**: Submit your article via pull request
-2. **Review**: Our editorial team will review your submission (typically within 5-7 business days)
-3. **Feedback**: We may provide feedback or request revisions
-4. **Publication**: Once approved, your article will be scheduled for publication
-5. **Promotion**: We'll share your article on our social media channels
+1. We reply to pitches within 2 working days.
+2. We edit for house style and may ask for revisions.
+3. You get a preview of the finished post before it goes live.
+4. We publish on our schedule and send you the live link.
 
-### Author Bio
+## Rights
 
-When submitting your first article, please provide:
+You keep the copyright. By submitting, you give ScriptXeno a non-exclusive licence to publish and promote the article. If you republish it elsewhere, add a canonical link back to the ScriptXeno version.
 
-- **Name**: Your full name or preferred byline
-- **Bio**: A short bio (2-3 sentences)
-- **Social Links**: Optional links to your website, Twitter, LinkedIn, GitHub, etc.
-- **Photo**: Optional author photo
+## Partnerships
 
-### Rights and Licensing
-
-- You retain copyright to your content
-- By submitting, you grant ScriptXeno a non-exclusive license to publish and promote your content
-- You can republish your content elsewhere after publication on ScriptXeno
-- Please credit ScriptXeno with a canonical link if republishing
-
-### Contact Us
-
-Have questions about contributing? We're here to help!
-
-- **Email**: oceanofanything@gmail.com
-  - **Subject Format**: `[ScriptXeno Contribution] Your Topic Here`
-  - Please include a brief description of your article idea or question
-- **GitHub Issues**: Open an issue in our repository for technical questions
-- **Discussion**: Join the conversation in our pull requests
-
-We look forward to reading your contributions and welcoming you to the ScriptXeno community!
+For commercial partnerships, email [oceanofanything@gmail.com](mailto:oceanofanything@gmail.com) with the subject `[ScriptXeno Partnership]`.
 
 ---
 
-*Last updated: March 2026*
+*Last updated: December 2026*
