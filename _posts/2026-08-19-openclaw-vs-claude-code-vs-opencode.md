@@ -28,7 +28,7 @@ The reason "OpenClaw vs Claude Code vs OpenCode" is a slightly odd question is t
 
 Claude Code and OpenCode both live in the same category: you open a terminal, point the agent at a codebase, and it edits files, runs commands, and reports back within that session. Nothing happens unless you start it. OpenClaw is built to run in the background indefinitely, watching messaging apps, managing calendars, and executing scheduled tasks whether or not anyone is watching. That is a genuinely different product shape, not a feature gap.
 
-We have written a full standalone guide to [OpenClaw](https://scriptxeno.github.io/posts/openclaw-ai-agent-automates-everything-for-free/) and to [OpenCode](https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/), and a setup guide for running [Claude Code against non-Anthropic models through Opencode Zen](https://scriptxeno.github.io/posts/claude-code-unlimited-opencode-zen/). This post exists to connect those three pieces and give a straight answer on which one fits which job.
+We have written a full standalone guide to [OpenClaw](/posts/openclaw-ai-agent-automates-everything-for-free/) and to [OpenCode](/posts/opencode-open-source-ai-agent/), and a setup guide for running [Claude Code against non-Anthropic models through Opencode Zen](/posts/claude-code-unlimited-opencode-zen/). This post exists to connect those three pieces and give a straight answer on which one fits which job.
 
 ### What Claude Code actually is
 
@@ -40,13 +40,13 @@ Claude Code is invoked by a developer, works inside a specific project directory
 
 OpenCode is a fully open-source, model-agnostic coding agent, built in Go by the team formerly known as SST (now operating as Anomaly). It passed 160,000 GitHub stars in 2026 and ships as a terminal TUI, a desktop app, and an IDE extension, with session data stored locally in SQLite rather than on a vendor's servers.
 
-The core difference from Claude Code is architectural, not cosmetic. OpenCode connects to more than 75 model providers, including Anthropic, OpenAI, Google, Bedrock, and local models through Ollama. The software itself is free; you only pay for whichever model you route requests to, and you can route to a free tier or a local model and pay nothing at all. We covered OpenCode's architecture, its AGENTS.md project rules, and its GitHub workflow integration in detail in our [dedicated OpenCode guide](https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/), so we will not repeat that setup material here.
+The core difference from Claude Code is architectural, not cosmetic. OpenCode connects to more than 75 model providers, including Anthropic, OpenAI, Google, Bedrock, and local models through Ollama. The software itself is free; you only pay for whichever model you route requests to, and you can route to a free tier or a local model and pay nothing at all. We covered OpenCode's architecture, its AGENTS.md project rules, and its GitHub workflow integration in detail in our [dedicated OpenCode guide](/posts/opencode-open-source-ai-agent/), so we will not repeat that setup material here.
 
 ### What OpenClaw actually is
 
 OpenClaw (formerly Clawdbot, then Moltbot) is an open-source autonomous agent, not a coding tool. It runs locally on your own hardware, connects through messaging platforms like WhatsApp, Telegram, Discord, and Signal as its user interface, and keeps persistent memory in plain-text files so it can act on your behalf across sessions rather than answering a single prompt and stopping. Its native use cases are inbox triage, calendar management, scheduled workflow automation, and browser-based tasks, not software development.
 
-Nothing about that description involves reading a git repository or making pull requests as its primary function, which is why lining it up against Claude Code and OpenCode as if they solve the same problem produces a false equivalence. We go into OpenClaw's full feature set, adoption numbers, and use cases in our [original OpenClaw overview](https://scriptxeno.github.io/posts/openclaw-ai-agent-automates-everything-for-free/).
+Nothing about that description involves reading a git repository or making pull requests as its primary function, which is why lining it up against Claude Code and OpenCode as if they solve the same problem produces a false equivalence. We go into OpenClaw's full feature set, adoption numbers, and use cases in our [original OpenClaw overview](/posts/openclaw-ai-agent-automates-everything-for-free/).
 
 ## The autonomy and security gap
 
@@ -56,7 +56,7 @@ Claude Code and OpenCode both operate inside a session a developer starts. Even 
 
 Security researchers have been specific about this. Sophos called OpenClaw's rise a warning shot for enterprise AI security. CrowdStrike flagged prompt injection as a first-order threat given the tool's broad permissions and "agentic blast radius." Kaspersky's audit found hundreds of issues in the skill ecosystem that lets community-built extensions run with elevated access, and independent scans found tens of thousands of misconfigured public instances leaking tokens. None of that is present in the same way for Claude Code or OpenCode, because neither one runs unattended with standing access to your email, calendar, and messaging apps.
 
-That does not make OpenClaw a bad tool. It makes it a tool that needs to be treated like a production identity, not a chat window: sandboxed execution, least-privilege scopes, vetted skills only, and logged egress. We wrote a full hardening playbook, including the specific attack chains, incident response steps, and a copy-paste policy checklist, in our [OpenClaw security deep dive](https://scriptxeno.github.io/posts/why-openclaw-is-dengerous/). If you are considering OpenClaw for anything beyond a personal sandbox, read that post before you connect it to anything real.
+That does not make OpenClaw a bad tool. It makes it a tool that needs to be treated like a production identity, not a chat window: sandboxed execution, least-privilege scopes, vetted skills only, and logged egress. We wrote a full hardening playbook, including the specific attack chains, incident response steps, and a copy-paste policy checklist, in our [OpenClaw security deep dive](/posts/why-openclaw-is-dengerous/). If you are considering OpenClaw for anything beyond a personal sandbox, read that post before you connect it to anything real.
 
 ## Claude Code vs OpenCode: the actual head-to-head
 
@@ -74,7 +74,7 @@ Once OpenClaw is set aside as a different category, the real decision most devel
 
 Neither column is strictly better. Claude Code wins on simplicity: install it, subscribe or add an API key, and you are working with a well-integrated agent that Anthropic tunes specifically for its own models. OpenCode wins on flexibility and cost control: no vendor lock-in, the ability to switch models when pricing or performance shifts, and a path to running entirely on local models for teams that cannot send code to a third party.
 
-There is also a middle path worth knowing about. Because Opencode Zen exposes an Anthropic-compatible endpoint, you can keep using Claude Code's actual CLI and workflow while routing its requests through other models instead of paying for Claude Max. We walked through that exact setup, including the specific configuration file changes and how to find correct model identifiers, in [our Opencode Zen setup guide](https://scriptxeno.github.io/posts/claude-code-unlimited-opencode-zen/). It is a reasonable way to get Claude Code's polish without being fully locked into Anthropic's pricing, though free models on a shared gateway come with their own availability and privacy trade-offs, which that post covers.
+There is also a middle path worth knowing about. Because Opencode Zen exposes an Anthropic-compatible endpoint, you can keep using Claude Code's actual CLI and workflow while routing its requests through other models instead of paying for Claude Max. We walked through that exact setup, including the specific configuration file changes and how to find correct model identifiers, in [our Opencode Zen setup guide](/posts/claude-code-unlimited-opencode-zen/). It is a reasonable way to get Claude Code's polish without being fully locked into Anthropic's pricing, though free models on a shared gateway come with their own availability and privacy trade-offs, which that post covers.
 
 ## Pricing, honestly
 

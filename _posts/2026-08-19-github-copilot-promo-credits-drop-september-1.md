@@ -40,7 +40,7 @@ Credits are pooled at the organization level rather than locked to each individu
 
 ### What this does to a real team's bill
 
-The scenario below assumes Copilot Business, since that's the tier that actually applies to most small and mid-sized teams (Enterprise carries its own GitHub Enterprise Cloud prerequisite that adds cost on top, a point we've covered in more detail in our [Copilot, Claude Code, and OpenCode pricing comparison](https://scriptxeno.github.io/posts/github-copilot-vs-claude-code-vs-opencode/)). The credit-per-seat estimates for light, medium, and heavy usage below are our own modeling, built from GitHub's published token rates and the real usage examples cited above, not an official GitHub number, so treat them as a starting point to check against your own team's actual dashboard.
+The scenario below assumes Copilot Business, since that's the tier that actually applies to most small and mid-sized teams (Enterprise carries its own GitHub Enterprise Cloud prerequisite that adds cost on top, a point we've covered in more detail in our [Copilot, Claude Code, and OpenCode pricing comparison](/posts/github-copilot-vs-claude-code-vs-opencode/)). The credit-per-seat estimates for light, medium, and heavy usage below are our own modeling, built from GitHub's published token rates and the real usage examples cited above, not an official GitHub number, so treat them as a starting point to check against your own team's actual dashboard.
 
 - Light usage: mostly completions plus occasional chat, roughly 300 credits a seat a month.
 - Medium usage: daily agent-mode use for typical refactors and debugging, roughly 1,400 credits a seat a month.
@@ -80,7 +80,7 @@ A few concrete things are worth doing, most of them inside GitHub's own billing 
 
 The dashboard, budgets, and model picker are the same tools before and after the drop, so a team can check in any given week how close current usage sits to the standard number.
 
-If the numbers above make Copilot look expensive for a specific team's usage pattern, it's worth comparing against what else is out there, including tools that cost nothing for lighter workloads, rounded up separately in our [guide to free AI coding tools for solo developers](https://scriptxeno.github.io/posts/best-free-ai-coding-tools-2026-solo-developers/). We used a similar approach, real published rates against realistic usage tiers, in our [Claude Code and Opencode Zen cost calculator](https://scriptxeno.github.io/posts/claude-code-opencode-zen-cost-calculator/), for a side-by-side against a different tool's actual math.
+If the numbers above make Copilot look expensive for a specific team's usage pattern, it's worth comparing against what else is out there, including tools that cost nothing for lighter workloads, rounded up separately in our [guide to free AI coding tools for solo developers](/posts/best-free-ai-coding-tools-2026-solo-developers/). We used a similar approach, real published rates against realistic usage tiers, in our [Claude Code and Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/), for a side-by-side against a different tool's actual math.
 
 ### Frequently asked questions
 

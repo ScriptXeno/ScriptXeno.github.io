@@ -38,11 +38,11 @@ All of that was free, sat behind an early-access signup, and was explicitly labe
 
 If you landed on this page looking for a free way to build full-stack apps with AI assistance, here's where to actually look in 2026.
 
-The most direct replacement is [this blog's roundup of free AI coding tools for solo developers](https://scriptxeno.github.io/posts/best-free-ai-coding-tools-2026-solo-developers/), which covers multiple currently-live, genuinely free options rather than betting everything on one tool. It's the closest thing to what this post originally tried to be.
+The most direct replacement is [this blog's roundup of free AI coding tools for solo developers](/posts/best-free-ai-coding-tools-2026-solo-developers/), which covers multiple currently-live, genuinely free options rather than betting everything on one tool. It's the closest thing to what this post originally tried to be.
 
-If what appealed to you about Von.dev was the "bring your own API key, control your own costs" angle, [OpenCode](https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/) is worth a look. It's an open-source, self-hostable coding agent that you run yourself instead of a hosted product that can quietly disappear, which is a real difference after watching this happen to Von.dev.
+If what appealed to you about Von.dev was the "bring your own API key, control your own costs" angle, [OpenCode](/posts/opencode-open-source-ai-agent/) is worth a look. It's an open-source, self-hostable coding agent that you run yourself instead of a hosted product that can quietly disappear, which is a real difference after watching this happen to Von.dev.
 
-And if the appeal was specifically getting Claude-quality coding help without paying for Claude Max, [this walkthrough of running Claude Code through Opencode Zen's free tier](https://scriptxeno.github.io/posts/claude-code-unlimited-opencode-zen/) covers a specific, currently-working free path.
+And if the appeal was specifically getting Claude-quality coding help without paying for Claude Max, [this walkthrough of running Claude Code through Opencode Zen's free tier](/posts/claude-code-unlimited-opencode-zen/) covers a specific, currently-working free path.
 
 None of these are an exact clone of Von.dev's browser-only interface. If zero local setup is what you actually want, start with the roundup post above since it covers several tools and setups instead of a single bet.
 
@@ -66,7 +66,7 @@ Not through the tool itself, since it's offline. Any local exports or copies of 
 
 ### What should I use now instead of Von.dev?
 
-See the alternatives above. The [free AI coding tools roundup](https://scriptxeno.github.io/posts/best-free-ai-coding-tools-2026-solo-developers/) is the best general starting point.
+See the alternatives above. The [free AI coding tools roundup](/posts/best-free-ai-coding-tools-2026-solo-developers/) is the best general starting point.
 
 ### Should I trust sites that still list Von.dev as an active tool?
 

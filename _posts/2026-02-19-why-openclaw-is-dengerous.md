@@ -12,7 +12,7 @@ image:
 ---
 ## 1) What is OpenClaw - short technical description
 
-OpenClaw is an open project that implements *agentic* AI assistants capable of performing multi-step actions: browsing the web like a human, operating tools, interacting with messaging apps (WhatsApp, Telegram, etc.), clearing inboxes, booking travel, and connecting to APIs. It’s intentionally built to automate tasks end-to-end, not just to answer questions. That capability-automation plus access-is what creates the amplified security risk. ([OpenClaw][4])
+[OpenClaw is an open project](/posts/openclaw-ai-agent-automates-everything-for-free/) that implements *agentic* AI assistants capable of performing multi-step actions: browsing the web like a human, operating tools, interacting with messaging apps (WhatsApp, Telegram, etc.), clearing inboxes, booking travel, and connecting to APIs. It’s intentionally built to automate tasks end-to-end, not just to answer questions. That capability-automation plus access-is what creates the amplified security risk. ([OpenClaw][4])
 
 ---
 
@@ -38,7 +38,7 @@ Prompt injection is when untrusted input (email, web page, or file) contains tex
 
 ### C. Malicious skills and third-party “app stores”
 
-OpenClaw supports skills (plug-ins or scripts contributed by the community). Security audits and reporting found hundreds of malicious or risky skills hosted in community repositories. A single malicious skill with broad permissions can pivot into sensitive systems. ([The Verge][6])
+OpenClaw supports skills (plug-ins or scripts contributed by the community). Security audits and reporting found hundreds of [malicious or risky skills hosted in community repositories](/posts/best-openclaw-agentskills-small-business-security-checked/). A single malicious skill with broad permissions can pivot into sensitive systems. ([The Verge][6])
 
 **Consequence:** Supply-chain compromise - install one skill, compromise many users.
 
@@ -116,7 +116,7 @@ Multiple reputable vendors and research groups have analyzed OpenClaw and agenti
 * Fortune / The Verge / Reuters: Journalistic coverage documenting the rise of OpenClaw, the attention from regulators, and the discovery of malicious community skills. ([Fortune][11])
 * McKinsey & academic surveys: Broader industry guidance on agentic AI risk and governance frameworks useful for enterprises. ([McKinsey & Company][3])
 
-These sources converge on the same message: the technology is powerful, but without careful architecture, the security and privacy risks are real and material.
+These sources converge on the same message: the technology is powerful, but without careful architecture, the security and privacy risks are real and material. Later releases tightened some defaults; see [what the 2026.8.1 hardening actually fixes](/posts/openclaw-2026-8-1-security-update/).
 
 ---
 

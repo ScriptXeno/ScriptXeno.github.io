@@ -82,10 +82,10 @@ India has become a crucial market for AI companies. OpenAI's free-for-12-months 
 
 * **Students & educators:** heavy research, note-taking and draft generation with GPT-5's improved reasoning.
 * **Content creators & marketers:** faster ideation, blog drafts, SEO keyword lists, and image generation for social.
-* **Freelancers & small businesses:** proposal writing, code debugging, automated customer responses, and marketing copies.
+* **Freelancers & small businesses:** proposal writing, code debugging, [automated customer responses](/posts/agentic-ai-small-business-workflows/), and marketing copies.
 * **Developers & startups:** prototyping conversational agents and testing integrations with advanced model capabilities before paying for production.
 
-If you plan to scale usage into product offerings or paid customer services, document your usage and test limits early so you're not surprised when the trial ends.
+If you plan to scale usage into product offerings or paid customer services, document your usage and test limits early so you're not surprised when the trial ends. If coding is your main use, our [roundup of free AI coding tools](/posts/best-free-ai-coding-tools-2026-solo-developers/) covers options that still cost nothing.
 
 ---
 
@@ -112,7 +112,7 @@ A: OpenAI indicated web and Android redemption was available first; Apple App St
 
 1. **Redeem early**: offers are time-limited. ([The Indian Express][7])
 2. **Keep a payment method on file** but monitor billing. ([OpenAI Help Center][1])
-3. **Try integrations now**: prototype automations or content workflows while you have access to advanced capabilities.
+3. **Try integrations now**: [prototype automations or content workflows](/posts/n8n-vs-zapier-vs-make-comparison/) while you have access to advanced capabilities.
 4. **Export or document high-value prompts** so you can replicate results later if you switch plans.
 
 ---

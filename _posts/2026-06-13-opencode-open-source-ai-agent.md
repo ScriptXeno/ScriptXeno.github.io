@@ -398,7 +398,7 @@ However:
 * Customization is limited
 * Local model support is absent
 
-OpenCode offers greater control and transparency.
+OpenCode offers greater control and transparency. For pricing and team fit, see our [Copilot vs Claude Code vs OpenCode breakdown](/posts/github-copilot-vs-claude-code-vs-opencode/).
 
 ---
 
@@ -422,7 +422,7 @@ Power users often prefer terminal-native tools because they align with existing 
 
 ### Cost Efficiency
 
-Teams can choose cheaper models when appropriate.
+Teams can [choose cheaper models when appropriate](/posts/claude-code-unlimited-opencode-zen/).
 
 ---
 
@@ -618,7 +618,7 @@ Yes. OpenCode is completely open source and free to use. However, users may stil
 
 #### Can OpenCode Run Local Models?
 
-Yes. OpenCode supports local AI models through providers such as Ollama. This allows developers to run AI coding workflows on their own hardware without sending source code to third-party cloud services, making it a popular choice for privacy-focused teams.
+Yes. OpenCode supports local AI models through providers such as Ollama. This allows developers to run [AI coding workflows on their own hardware](/posts/local-llm-for-coding-tested/) without sending source code to third-party cloud services, making it a popular choice for privacy-focused teams.
 
 #### How Does OpenCode Work?
 

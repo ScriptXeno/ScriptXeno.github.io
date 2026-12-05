@@ -59,7 +59,7 @@ These models are now enhanced with a feature that could drastically change how d
 
 ## Understanding API Costs in AI Development
 
-Using large language models (LLMs) via an API means paying for **tokens**—chunks of text the model processes. The more context you send with each request, the more tokens you use, and the higher the cost.
+Using large language models (LLMs) via an API means paying for **tokens**—chunks of text the model processes. The [more context you send with each request](/posts/ai-agent-runaway-cost-controls-checklist/), the more tokens you use, and the higher the cost.
 
 Developers often reuse similar prompts or input formats, and sending this repetitive context repeatedly becomes **unnecessarily expensive**.
 
@@ -144,13 +144,13 @@ Like all good things, implicit caching comes with caveats:
 
 ## Comparing with Other AI Providers
 
-Gemini is not alone here. **OpenAI** also enables prompt caching by default on supported models ([OpenAI docs](https://developers.openai.com/api/docs/guides/prompt-caching)), so automatic caching is now a common feature rather than a unique Gemini advantage. What differs is the discount and the minimum prompt size, so compare current pricing pages for your workload.
+Gemini is not alone here. **OpenAI** also enables prompt caching by default on supported models ([OpenAI docs](https://developers.openai.com/api/docs/guides/prompt-caching)), so automatic caching is now a common feature rather than a unique Gemini advantage. What differs is the discount and the minimum prompt size, so compare current pricing pages for your workload. Moonshot does the same for Kimi K3, where [cached input tokens cost about 90 percent less](/posts/kimi-k3-kimi-code-cli-vs-claude-code/).
 
 ---
 
 ## Why This Matters for Startups and Indie Developers
 
-For smaller teams and solo developers, API costs can be a **barrier to entry**. Implicit caching may:
+For [smaller teams and solo developers](/posts/best-free-ai-coding-tools-2026-solo-developers/), API costs can be a **barrier to entry**. Implicit caching may:
 
 - **Lower financial risks**
 - Enable **more experimentation**

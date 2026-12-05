@@ -286,7 +286,7 @@ Developers studying these leaked prompts are gaining huge insights into:
 - What prompt structures lead to desirable behaviors
 - How to enforce ethical filters with natural language only
 
-Even more interestingly, some are using this data to **replicate alignment techniques** in open-source models like Mistral or LLaMA.
+Even more interestingly, some are using this data to **replicate alignment techniques** in [open-source models like Mistral or LLaMA](/posts/local-llm-for-coding-tested/).
 
 Reverse engineering alignment just got a major boost.
 
@@ -300,7 +300,7 @@ By crafting inputs that play off its biases, uncertainties, or fallback response
 - Circumvent ethical boundaries
 - Trigger dangerous or prohibited content
 
-In the wrong hands, this leak becomes a **blueprint for LLM manipulation**.
+In the wrong hands, this leak becomes a **blueprint for LLM manipulation**. For agents that act on your behalf, that risk turns into [prompt injection with real privileges](/posts/why-openclaw-is-dengerous/).
 
 ---
 
@@ -449,7 +449,7 @@ Yes. Knowing how the AI is instructed allows attackers to create more effective 
 Prompts from Anthropic (Claude), OpenAI (ChatGPT), Perplexity, Brave, Discord, GitHub Copilot, and others were included in the repository.
 
 **6. How can I read the actual leaked prompts?**
-You can visit the GitHub repo [here](https://github.com/oceanofanything/leaked-system-prompts) and explore the markdown files for each AI system.
+You can visit the GitHub repo [here](https://github.com/oceanofanything/leaked-system-prompts) and explore the markdown files for each AI system. To feed the whole collection to a model at once, [Gitingest turns a repo into one text digest](/posts/all-about-gitingest/).
 
 **7. Is it legal to share or reference these prompts?**
 As long as the prompts were sourced from public documentation or reproducible outputs, referencing them is typically legal. But redistributing commercial source code is not allowed.

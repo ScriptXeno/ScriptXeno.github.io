@@ -60,7 +60,7 @@ Have you ever needed to collect a bunch of email addresses from websites but did
 
 I shipped MailGrab v2.0.0 on September 3, 2026, and it's a bigger update than a quick note here can do justice to: concurrent crawling, robots.txt compliance by default, email de-obfuscation, structured CSV/JSON output, and an MCP server that lets AI coding agents like Claude Code, Cursor, and GitHub Copilot crawl a site and pull emails directly instead of you shelling out to the CLI by hand.
 
-I wrote up the full technical rundown separately, including why the MCP server runs each call in its own isolated subprocess and what changed under the hood for crawling and correctness, in [a dedicated v2.0.0 post](https://scriptxeno.github.io/posts/mailgrab-v2-mcp-server-ai-coding-agents/).
+I wrote up the full technical rundown separately, including why the MCP server runs each call in its own isolated subprocess and what changed under the hood for crawling and correctness, in [a dedicated v2.0.0 post](/posts/mailgrab-v2-mcp-server-ai-coding-agents/).
 
 ---
 
@@ -233,7 +233,7 @@ Once you have a clean list, the next step is sending. Our [comparison of open-so
 
 MailGrab isn't the only open-source email scraper worth knowing about. theHarvester is a longer-established OSINT tool that pulls emails alongside subdomains and hostnames from public sources, with a much bigger security-community track record behind it. EmailHarvester takes a narrower, search-engine-only approach to one domain at a time. GHunt is a different tool altogether, built for OSINT on Google accounts rather than general web crawling.
 
-For a fuller comparison, including how each one stacks up and who it actually fits, see [our roundup of the best email scraper projects on GitHub](https://scriptxeno.github.io/posts/best-email-scraper-projects-github/).
+For a fuller comparison, including how each one stacks up and who it actually fits, see [our roundup of the best email scraper projects on GitHub](/posts/best-email-scraper-projects-github/).
 
 ---
 

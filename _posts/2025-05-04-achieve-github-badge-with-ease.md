@@ -396,7 +396,7 @@ You keep the open-source magic alive.
 
 GitHub badges like Pull Shark and Pair Extraordinaire aren’t just decorations—they’re proof of your growth as a dev. With this automation tool, you’ll streamline your path toward both badges **without burning out or gaming the system**.
 
-Use it wisely, stay active, and let your contributions shine.
+Use it wisely, stay active, and let your contributions shine. Need a real project to contribute to? Browse our [picks of trending GitHub repositories](/posts/trending-github-repos-fall-2026/) or the rest of our [GitHub project write-ups](/github-projects/).
 
 ---
 

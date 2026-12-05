@@ -222,7 +222,7 @@ Popular categories include:
 * [Microsoft Power Platform](https://www.microsoft.com/en-us/power-platform)
 * [Mendix](https://www.mendix.com/)
 
-These tools enable teams to move from idea to functional application using conversational prompts rather than traditional coding workflows.
+These tools enable teams to move from idea to functional application using conversational prompts rather than traditional coding workflows. If automation is the main goal, our [n8n vs Zapier vs Make comparison](/posts/n8n-vs-zapier-vs-make-comparison/) covers the trade-offs.
 
 ---
 
@@ -232,7 +232,7 @@ Despite its advantages, vibe coding is not perfect.
 
 ### Security Concerns
 
-AI-generated applications can contain vulnerabilities if deployed without review.
+AI-generated applications can [contain vulnerabilities if deployed without review](/posts/indie-hacker-vibe-coding-security-checklist/).
 
 ### Scalability Challenges
 
@@ -254,7 +254,7 @@ The most successful companies treat vibe coding as an accelerator—not a replac
 
 The next evolution of vibe coding is already emerging.
 
-AI agents are moving beyond generating code to:
+[AI coding agents are moving beyond generating code](/posts/best-ai-coding-assistants-2026-tested-and-ranked/) to:
 
 * Testing applications
 * Fixing bugs

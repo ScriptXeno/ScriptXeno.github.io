@@ -125,7 +125,7 @@ This gives agents **real visibility into what's happening in the browser**, not 
 * It removes countless context-switching steps:
   editor → browser → devtools → terminal → code → repeat.
 
-This hands-on browser automation is a **first for mainstream IDEs**, and it could become the new normal.
+This hands-on browser automation is a **first for mainstream IDEs**, and it could become the new normal. Browser agents do carry real risks, though, which we cover in [whether AI browser agents are safe yet](/posts/ai-browser-agents-safe-for-small-business/).
 
 ---
 
@@ -182,7 +182,7 @@ The free preview from launch has been replaced by plan-based quotas. Per Google'
 * **Google AI Ultra:** the highest quota, refreshed every five hours, with full access to the partner models.
 * **Business (Google Cloud):** seat plans from $30 per seat per month, or pay-as-you-go with no seat fee.
 
-The free tier is enough to try real agent tasks, but heavy daily use will hit the weekly quota.
+The free tier is enough to try real agent tasks, but heavy daily use will hit the weekly quota. For other no-cost options, see our list of [free AI coding tools for solo developers](/posts/best-free-ai-coding-tools-2026-solo-developers/).
 
 ---
 
@@ -242,4 +242,4 @@ Once set up, you can start building with:
 
 Google Antigravity is one of the most ambitious AI development tools to date. By fusing **VS Code familiarity** with **agentic intelligence**, **multi-model capabilities**, and **browser integration**, it cements itself as a potential turning point for developers, especially frontend engineers.
 
-As AI continues to evolve, tools like Antigravity may redefine coding from a manual process into a **collaborative, agent-driven creation workflow**.
+As AI continues to evolve, [tools like Antigravity may redefine coding](/posts/best-ai-coding-assistants-2026-tested-and-ranked/) from a manual process into a **collaborative, agent-driven creation workflow**.

@@ -25,7 +25,7 @@ Trending both for its *transformational potential* and its *significant risks*, 
 
 Unlike AI chatbots that run on a company’s server and respond in a window, OpenClaw is:
 
-✔️ **Local-first** — runs on *your hardware* (your computer, server, or even a homelab)
+✔️ **Local-first** — runs on *your hardware* ([your computer, server, or even a homelab](/posts/picoclaw-vs-openclaw-raspberry-pi-hardware/))
 ✔️ **Action-oriented** — it *executes tasks* like managing emails, calendars, command-line automation, sending messages, and more
 ✔️ **Open-source** — licensed under MIT, inviting developers to build, extend, and customize capabilities
 ✔️ **Messaging-integrated** — interacts through platforms like WhatsApp, Telegram, Discord, Signal, and others as its user interface ([OpenClaw][2])
@@ -80,7 +80,7 @@ OpenClaw stores conversation history and configurations locally in plain text fo
 
 ### ✔️ **Skill Extensions**
 
-Community-created “skills” expand capabilities — from email filtering to file system automation — much like extensions do for browsers. ([GitHub][5])
+[Community-created “skills” expand capabilities](/posts/best-openclaw-agentskills-small-business-security-checked/) — from email filtering to file system automation — much like extensions do for browsers. ([GitHub][5])
 
 ---
 
@@ -152,7 +152,7 @@ Despite its powerful capabilities, OpenClaw also shines a spotlight on the *risk
 
 ### 🚨 Expert Opinions
 
-Cybersecurity professionals strongly caution that *auto-acting AI agents like OpenClaw must be deployed with extreme care*, especially in enterprise and personal security contexts.
+Cybersecurity professionals strongly caution that *auto-acting AI agents like OpenClaw must be [deployed with extreme care](/posts/why-openclaw-is-dengerous/)*, especially in enterprise and personal security contexts.
 
 ---
 
@@ -182,7 +182,7 @@ Local execution reduces dependency on big cloud providers and prioritizes data s
 
 ### 🔹 **Integration into Everyday Tools**
 
-Big tech like Baidu is already looking to plug similar AI agents into mainstream apps — potential future for OpenClaw-style systems in consumer products. ([The Times of India][13])
+Big tech like Baidu is already looking to plug similar AI agents into mainstream apps — potential future for OpenClaw-style systems in consumer products. ([The Times of India][13]) Investors are following too: Benchmark's [$75M bet on the agent startup Manus](/posts/chinese-startup-ai-manus-under-us-review/) even drew a U.S. Treasury review.
 
 ### 🔹 **Security-Driven AI Standards**
 

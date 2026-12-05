@@ -50,7 +50,7 @@ Benchmark has long been a major force in tech investing, backing early-stage suc
 
 ### Manus AI
 
-Manus AI builds "wrapper" products around existing AI models, making them more accessible for businesses and consumers. These wrappers act as interfaces, letting users interact with models like GPT or Claude in more task-oriented ways rather than through a raw chat interface.
+Manus AI builds "wrapper" products around existing AI models, making them more accessible for businesses and consumers. These wrappers act as interfaces, letting users interact with models like GPT or Claude in more task-oriented ways rather than through a raw chat interface. Manus's own system prompt has even turned up in a [public collection of leaked LLM system prompts](/posts/leaked-llm-system-prompts/).
 
 Recently valued at half a billion dollars, Manus has become one of the more closely watched names in the AI agent space, and its ties to China and its corporate structure have drawn attention from U.S. regulators.
 
@@ -68,7 +68,7 @@ But that same investment is what has since drawn regulatory attention.
 
 ### Valuation and Market Reaction
 
-Manus's $500 million valuation puts it among the more richly valued startups in the AI agent space. Investors see AI agents as a likely next wave after foundation models, and Manus has positioned itself as an early mover there.
+Manus's $500 million valuation puts it among the more richly valued startups in the AI agent space. Investors see [AI agents as a likely next wave](/posts/agentic-ai-small-business-workflows/) after foundation models, and Manus has positioned itself as an early mover there.
 
 Valuations at that level also draw more scrutiny, particularly when a startup's ownership and operations touch a country the U.S. treats as a strategic competitor.
 

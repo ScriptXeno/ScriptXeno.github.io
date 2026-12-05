@@ -66,7 +66,7 @@ Getting started doesn't require a large budget. A workable starting point looks 
 * Consistent posting on one or two social platforms
 * Email follow-up with existing customers
 
-Small businesses that start with a narrow, consistent version of this tend to do better than ones that spread a small budget across everything at once. Tools that speed up the content side of it, like [AI-assisted article and content tools](https://scriptxeno.github.io/posts/ai-article-rewriter-that-writes-like-a-pro-in-2025/) or a [reliable email outreach setup](https://scriptxeno.github.io/posts/best-bulk-email-sender-free/), can make a small team's time go further.
+Small businesses that start with a narrow, consistent version of this tend to do better than ones that spread a small budget across everything at once. Tools that speed up the content side of it, like [AI-assisted article and content tools](/posts/ai-article-rewriter-that-writes-like-a-pro-in-2025/) or a [reliable email outreach setup](/posts/best-bulk-email-sender-free/), can make a small team's time go further.
 
 ## Final Thoughts
 

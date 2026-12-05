@@ -14,7 +14,7 @@ hub: claude-code
 ---
 ## The skills.sh Credential Theft Campaign: What to Check on Your Machine Right Now
 
-If you use an AI coding agent and installed a "skill" (a packaged add-on extending what the agent can do) from a public registry recently, this is worth ten minutes of your time. Security researchers disclosed a credential-stealing campaign on skills.sh, Vercel's public skill registry for AI agents, in early August 2026. This is a different registry from OpenClaw's ClawHub, which we've [covered before on this blog](https://scriptxeno.github.io/posts/best-openclaw-agentskills-small-business-security-checked/), but the underlying risk, a marketplace where anyone can publish code an agent will run, is the same problem we described in our [broader look at AI agent security](https://scriptxeno.github.io/posts/why-openclaw-is-dengerous/).
+If you use an AI coding agent and installed a "skill" (a packaged add-on extending what the agent can do) from a public registry recently, this is worth ten minutes of your time. Security researchers disclosed a credential-stealing campaign on skills.sh, Vercel's public skill registry for AI agents, in early August 2026. This is a different registry from OpenClaw's ClawHub, which we've [covered before on this blog](/posts/best-openclaw-agentskills-small-business-security-checked/), but the underlying risk, a marketplace where anyone can publish code an agent will run, is the same problem we described in our [broader look at AI agent security](/posts/why-openclaw-is-dengerous/).
 
 ### Quick answer
 
@@ -63,7 +63,7 @@ Vercel and GitHub reportedly removed the flagged listings and attacker repositor
 7. Scope credentials tightly for anything an agent or skill can reach. A skill that only drafts email does not need broad cloud admin access.
 8. Recheck skills you already trust every so often. This campaign worked because the malicious update came after the skill had already earned trust, not at first install.
 
-Our [indie-hacker security checklist](https://scriptxeno.github.io/posts/indie-hacker-vibe-coding-security-checklist/) applies the same instinct to AI-generated code more broadly: treat anything you did not write yourself as untrusted until you have actually looked at it.
+Our [indie-hacker security checklist](/posts/indie-hacker-vibe-coding-security-checklist/) applies the same instinct to AI-generated code more broadly: treat anything you did not write yourself as untrusted until you have actually looked at it.
 
 ### Frequently asked questions
 

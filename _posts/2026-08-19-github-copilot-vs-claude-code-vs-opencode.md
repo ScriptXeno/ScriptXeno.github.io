@@ -32,7 +32,7 @@ For most small teams, GitHub Copilot Business, at $19 per seat a month, is the s
 
 ### What each one actually costs a small team
 
-GitHub Copilot's pricing changed structurally on June 1, 2026. Every plan moved from counting "premium requests" to a shared pool of GitHub AI Credits, spent per token rather than per request. Inline completions and next-edit suggestions stay free and unlimited on every paid plan. It's chat, agent mode, code review, and the CLI that draw from the credit pool. Current plans, per [GitHub's plan docs](https://docs.github.com/en/copilot/get-started/plans):
+GitHub Copilot's pricing changed structurally on June 1, 2026. Every plan moved from counting "premium requests" to [a shared pool of GitHub AI Credits](/posts/github-copilot-promo-credits-drop-september-1/), spent per token rather than per request. Inline completions and next-edit suggestions stay free and unlimited on every paid plan. It's chat, agent mode, code review, and the CLI that draw from the credit pool. Current plans, per [GitHub's plan docs](https://docs.github.com/en/copilot/get-started/plans):
 
 - Copilot Free: $0, 2,000 completions a month plus a limited AI Credits allowance for chat and agent mode (no code review or cloud coding agent)
 - Copilot Pro: $10/month, 1,500 AI Credits
