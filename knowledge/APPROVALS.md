@@ -3,6 +3,7 @@
 ## Standing rules
 - 2026-11-30 (owner, chat): no post goes live without the owner's approval; send a preview to review first.
 - 2026-11-30 (owner, chat): site stays on scriptxeno.github.io, no custom domain.
+- 2026-12-05 (owner, chat): never post on Reddit; Reddit is for reading pain points only. Distribution is HN and dev.to, posted by the owner.
 
 ## Log
 - 2026-11-30 (owner, chat): approved week 1-2 SEO work, push, shrinkme replacement, softer Zen title, AI discovery files.
@@ -10,3 +11,5 @@
 - 2026-11-30 (owner, chat): approved publishing 'Trending GitHub Repos, Fall 2026' and doing the rest (images repo via the ScriptXeno token in tools/blog-mcp/.env, push, IndexNow, GSC indexing).
 - 2026-11-30 (owner, chat): approved batch 2 posts, engine fixes and the Chirpy 7.6.0 upgrade; stagger posts every two days; covers must look designed, not AI-made (redesigned before publish).
 - 2026-12-03 (owner, chat): confirmed the "spot checks" in best-ai-coding-assistants were really done; keep those claims. Approved: fact refresh of older posts, three new posts (Dec 8/10/12, preview first), deleting the ThinkPad test models.
+- 2026-12-05 (owner, chat): 'do all': GSC indexing request, removing the PC Ollama test models, batch 4 drafts and distribution drafts.
+- 2026-12-05 (owner, chat): approved batch 4 posts (self-hosted AI assistant Dec 14, open-source Zapier alternatives Dec 16, browser automation for AI agents Dec 18) with their covers.
