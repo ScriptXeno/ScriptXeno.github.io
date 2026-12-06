@@ -514,6 +514,44 @@ h1{position:absolute;left:48px;top:52px;width:520px;font:700 70px/1 var(--displa
 <div class="cap">Add the weights of the 1 bits: 32 + 8 + 4 + 1 = <b>45</b>. Group the bits in fours and each group is one hex digit.</div>"""
     return page(fonts, css, body)
 
+# ---------------------------------------------------------------- 13. MarkItDown (guest post): galley proof (editor's checklist, red pencil)
+def markitdown():
+    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600'
+             '&family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=block">')
+    css = """
+:root{--paper:oklch(95.5% .02 92);--paper-2:oklch(91% .026 90);--ink:oklch(21% .02 250);--muted:oklch(46% .02 250);
+ --rule:oklch(80% .025 88);--red:oklch(54% .2 28);--display:"Newsreader",Georgia,serif;--body:"IBM Plex Sans Condensed",sans-serif;--mono:"IBM Plex Mono",monospace}
+body{color:var(--ink);font-family:var(--body)}
+.grain{position:absolute;inset:0;filter:url(#grain);opacity:.07;mix-blend-mode:multiply;background:var(--ink)}
+.slug{position:absolute;left:56px;top:48px;display:flex;align-items:center;gap:12px;font:500 18px var(--body);color:var(--muted)}
+h1{position:absolute;left:54px;top:96px;width:560px;font:600 82px/.98 var(--display);font-variation-settings:"opsz" 72;letter-spacing:-.02em}
+h1 s{text-decoration:none;position:relative;color:var(--muted)}
+h1 s::after{content:"";position:absolute;left:-4px;right:-4px;top:54%;border-top:5px solid var(--red);transform:rotate(-3deg)}
+h1 i{font-style:normal;color:var(--red)}
+.sub{position:absolute;left:56px;top:372px;width:520px;font:400 22px/1.4 var(--body)}
+.cmd{position:absolute;left:56px;right:56px;bottom:48px;padding:16px 20px;background:var(--ink);color:var(--paper);font:500 19px var(--mono);white-space:nowrap}
+.cmd b{color:oklch(78% .13 28);font-weight:500}
+.sheet{position:absolute;left:660px;top:48px;width:488px;height:438px;background:var(--paper-2);border-left:6px solid var(--red);padding:20px 26px}
+.sheet h3{font:600 19px var(--body);padding-bottom:10px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between}
+.sheet h3 span{font-weight:400;color:var(--muted)}
+.cl{display:grid;grid-template-columns:1fr 1fr;column-gap:26px}
+.ck{display:grid;grid-template-columns:30px 1fr 26px;align-items:center;height:68px;border-bottom:1px solid var(--rule)}
+.ck .n{font:500 15px var(--mono);color:var(--muted)}
+.ck b{font:600 29px var(--display);font-variation-settings:"opsz" 48}
+.ck svg{width:26px;height:26px}
+"""
+    items = ['Headings', 'Lists', 'Tables', 'Numbers', 'Names', 'Dates', 'Links', 'Missing', 'Noise', 'Scope']
+    tick = '<svg viewBox="0 0 26 26"><path d="M3 14 L10 21 L23 4" fill="none" stroke="var(--red)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    col = lambda part: ''.join(f'<div class="ck"><span class="n">{i + 1:02d}</span><b>{t}</b>{tick}</div>' for i, t in part)
+    en = list(enumerate(items))
+    body = f"""{GRAIN}<div class="grain"></div>
+<div class="slug">{svg("python", 24, "var(--ink)")}Microsoft MarkItDown, a coding-agent workflow</div>
+<h1>Paste the <s>PDF</s><br><i>Markdown</i> into the agent.</h1>
+<div class="sub">Convert PDF, Word and Excel files, then review the output like a diff before an agent reads it.</div>
+<div class="sheet"><h3>Review before the agent reads it<span>10 checks</span></h3><div class="cl"><div>{col(en[:5])}</div><div>{col(en[5:])}</div></div></div>
+<div class="cmd">$ markitdown docs/source/product-spec.pdf <b>-o</b> docs/agent/product-spec.md</div>"""
+    return page(fonts, css, body)
+
 def render(name, html_text):
     out = os.path.join(HERE, 'out2'); os.makedirs(out, exist_ok=True)
     hp = os.path.join(out, name + '.html'); png = os.path.join(out, name + '@2x.png')
@@ -526,6 +564,6 @@ def render(name, html_text):
     im.resize((800, 420), Image.LANCZOS).save(os.path.join(out, name + '-800w.webp'), 'WEBP', quality=86)
     print('rendered', name)
 
-JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm, 'trending-github-repos': trending, 'claude-code-skills': skills, 'claude-code-mcp-servers': mcp, 'open-source-email-marketing': emailmkt, 'self-hosted-ai-assistant': selfai, 'open-source-zapier-alternatives': zapalt, 'browser-automation-ai-agents': browseragents, 'number-systems-for-programmers': numsys}
+JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm, 'trending-github-repos': trending, 'claude-code-skills': skills, 'claude-code-mcp-servers': mcp, 'open-source-email-marketing': emailmkt, 'self-hosted-ai-assistant': selfai, 'open-source-zapier-alternatives': zapalt, 'browser-automation-ai-agents': browseragents, 'number-systems-for-programmers': numsys, 'markitdown-agent-ready-markdown': markitdown}
 if __name__ == '__main__':
     for n in (sys.argv[1:] or JOBS): render(n, JOBS[n]())
