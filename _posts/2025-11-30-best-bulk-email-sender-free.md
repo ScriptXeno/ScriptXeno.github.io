@@ -62,7 +62,7 @@ A few notes on reading this:
 * **Mailtrain** (Node.js, GPL-3.0, about 5,750 stars) still appears in older lists. Its last stable release is still the one from June 2021, so we left it out of the table. It isn't dead, though: a v3 release candidate, [v3.0.0-rc.2](https://github.com/Mailtrain-org/mailtrain/releases/tag/v3.0.0-rc.2), came out on November 25, 2026, so it's worth another look once v3 ships as a stable release.
 * **Sendy's price** was shown as $69 with a limited-time discount to $55 when checked. MailWizz doesn't show a fixed price in its page source, so check [its pricing page](https://www.mailwizz.com/pricing/) before buying.
 
-None of these tools delivers mail well on its own. They all depend on correct DNS (SPF, DKIM, DMARC) and either your own mail server or a relay. If you want to run the server too, see [docker-mailserver](/posts/docker-mailserver-self-hosted-mail-server/) or the [BillionMail setup guide](/posts/self-host-billionmail-bulk-email-guide/).
+None of these tools delivers mail well on its own. They all depend on correct DNS (SPF, DKIM, DMARC) and either your own mail server or a relay. If you want to run the server too, see [docker-mailserver](/posts/docker-mailserver-self-hosted-mail-server/) or the [BillionMail setup guide](/posts/self-host-billionmail-bulk-email-guide/), and compare all the options in our roundup of the [best self-hosted email servers](/posts/best-self-hosted-email-server/).
 
 ## Top open-source bulk email senders
 

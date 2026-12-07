@@ -40,6 +40,10 @@ One thing that is independently verifiable, and lines up with Zenity's core clai
 
 Vercel and GitHub reportedly removed the flagged listings and attacker repositories after Zenity's disclosure, with most accounts describing removal within hours and one putting it at about 12 hours. There is no clear public record of a new, campaign-specific scanning change or patch note from Vercel since. The audit partnership it points to predates the incident by nearly six months and is the same scanning Trail of Bits had already shown gaps in. Zenity's own response was a free tool, AI Total, that runs a candidate skill in a sandbox seeded with bait credentials and watches what it does at runtime rather than just reading its code, a reasonable answer to a real gap. Zenity also sells AI agent security products, so there is a commercial angle to how prominently it promotes this, though that does not undercut the technical substance, which matches what Trail of Bits already showed independently.
 
+### What changed since
+
+The gap did not close. On November 26, 2026, researchers disclosed a second campaign, dubbed TrojanPony: fake "improved" forks of popular coding-agent skills, first uploaded July 20, 2026, that drop a Windows trojan abuse.ch tracks as MopsStealer. [StepSecurity's December 2 analysis](https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis) found all 500 known forks still live, with 12 still listed on skills.sh, and one listing still showing three passing audits dated August 7. As of December 7, 2026, Vercel's [skills.sh audit changelog](https://vercel.com/changelog/automated-security-audits-now-available-for-skills-sh) still dates from February 17, 2026, with no later update. Separately, OpenClaw's stable [2026.8.1 release](https://github.com/openclaw/openclaw/releases/tag/v2026.8.1) now installs `skills-sh:` references through ClawHub's mirrored, commit-pinned copies with its normal safety checks, rather than straight from the source registry.
+
 ### Checklist: figuring out if you were affected
 
 1. List every AI agent skill installed on every machine and CI environment you control, across skills.sh, ClawHub, and any other registry your agents pull from.
@@ -77,7 +81,7 @@ Probably not from this specific campaign, since the confirmed malicious family w
 No. Deleting the skill stops the active theft but does not undo any theft that already happened. If it ran on your machine during the malicious period, treat every credential it could reach as exposed and rotate it.
 
 **Has skills.sh fixed the scanning gap that let this happen?**
-There is no clear public record of a new patch issued specifically in response to this disclosure. The scanning skills.sh already had, built with Gen, Socket, and Snyk since February 2026, is the same scanning Trail of Bits had already shown bypassable two months earlier. Listings were removed quickly, which is incident response, not a fix to the underlying gap.
+There is no clear public record of a new patch issued specifically in response to this disclosure. The scanning skills.sh already had, built with Gen, Socket, and Snyk since February 2026, is the same scanning Trail of Bits had already shown bypassable two months earlier. Listings were removed quickly, which is incident response, not a fix to the underlying gap. As of December 7, 2026 that still looks true: skills from the later TrojanPony campaign were still listed on skills.sh in early December, one with passing audits.
 
 **Is this specific to skills.sh, or a general risk with AI agent skill registries?**
 General. The Trail of Bits research that predates this campaign found comparable scanner bypasses across skills.sh, ClawHub, and a Cisco skill-scanner, using different techniques for each. Any registry that lets agents execute third-party instructions carries this risk until proven otherwise.

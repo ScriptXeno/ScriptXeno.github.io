@@ -10,12 +10,15 @@
 # see _includes/head.html for the matching <meta name="robots" content="noindex"> on the
 # HTML side. jekyll-sitemap reads page.data['sitemap'] at render time, so setting it false
 # here keeps these same thin pages out of sitemap.xml too.
+#
+# All tag/category archives and the homepage pagination (/page2/ ...) are also left out of
+# sitemap.xml (2026-12-07): they were 46 of 112 URLs, all thin listings (GEO audit 69-76),
+# and the sitemap should list only the pages we want indexed. They stay crawlable via links.
 
 Jekyll::Hooks.register :site, :pre_render do |site|
   site.pages.each do |page|
-    next unless %w(tag category).include?(page.data['layout'])
-    next unless page.respond_to?(:posts) && page.posts.size < 5
-
-    page.data['sitemap'] = false
+    if %w(tag category).include?(page.data['layout']) || page.url =~ %r{\A/page\d+/}
+      page.data['sitemap'] = false
+    end
   end
 end

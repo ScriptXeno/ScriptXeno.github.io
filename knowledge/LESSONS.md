@@ -12,3 +12,5 @@
 - 2026-12-03: GA4 data filters can't exclude by country or channel (only internal/developer traffic). Instead: cut bots at the source (gtag loads on interaction) and judge growth on the Organic Search channel.
 - 2026-12-05: headless Chrome --print-to-pdf of a post shows a blank cover (Chirpy swaps lqip/data-src by JS) and empty icon boxes from file:// pages. Instead: rewrite data-src to src in a copy of the HTML and print it from the local jekyll server.
 - 2026-12-05: counting internal links by root-relative pattern missed 13 posts that linked with absolute https://scriptxeno.github.io/ URLs. All self-links are now root-relative; keep them that way so the link checker covers them.
+- 2026-12-07: tools/test.sh fails locally at htmlproofer (Windows has no libcurl.dll for typhoeus). Local check instead: build, then a Python scan of _site hrefs starting with "/" against files on disk; CI's htmlproofer still runs on deploy.
+- 2026-12-07: GSC kept "Couldn't fetch" on a valid sitemap.xml (200, application/xml, parses) for a week; it's a GSC queue state, not a file problem. Resubmitted plus a ?v=2 variant; don't keep changing the file.

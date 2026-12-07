@@ -30,3 +30,4 @@ Data-backed roundup (11,223 new repos, top 300 activity-checked, 14 picks). Time
 - Hooks post LCP (local Lighthouse, live URL): 4.6 s -> 3.9 s after responsive 800w covers.
 - Chirpy 7.2.4 -> 7.6.0 via three-way merge; 624 built pages, 0 broken internal links.
 - Posts: hooks guide + refreshed free AI coding tools live Nov 30; local LLM Dec 2, email server Dec 4, AI code review Dec 6 via scheduled build. Measure GSC indexing ~2026-12-14.
+- 2026-12-07 content health pass: GEO audit (geo-optimizer 4.31, 112 sitemap URLs) avg 80.4, every post >= 80, archives/pagination 69-76. sitemap.xml 112 -> 67 URLs (tag/category/pagination dropped). 18 stale Sept-20 posts fact-refreshed (4 agents, ~8 min each), 2 duplicate merges with redirect stubs (silicon-workforce -> agentic-ai-small-business-workflows, picoclaw-vs-mac-mini -> PicoClaw guide). GSC: 18 indexed / 9 not indexed before; sitemap resubmitted, ~9 indexing requests. Re-measure indexed count ~2026-12-21.

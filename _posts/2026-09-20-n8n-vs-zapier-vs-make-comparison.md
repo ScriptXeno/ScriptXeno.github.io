@@ -115,7 +115,7 @@ All three platforms made a real, dated push into agentic AI in 2026:
 
 **Make** ships Maia, a conversational copilot that builds and fixes scenarios from natural-language prompts, plus a dedicated Make AI Agents product for orchestrating decisions across its app catalog within the existing visual canvas ([make.com/en/ai-agents](https://www.make.com/en/ai-agents)). It's positioned as the transparent middle ground between n8n's code-level control and Zapier's more black-box agent behavior.
 
-The pattern holds across independent sources: Zapier is fastest and safest for non-technical users building simple automations; n8n is the strongest platform for genuinely agentic, multi-step, self-hosted work; Make sits deliberately in between on both axes. This is the same tradeoff we've mapped for [agentic AI running SMB workflows](/posts/silicon-workforce-agentic-ai-running-smb-workflows/) more broadly: the tool that's easiest to start with isn't always the one that scales with your ambitions.
+The pattern holds across independent sources: Zapier is fastest and safest for non-technical users building simple automations; n8n is the strongest platform for genuinely agentic, multi-step, self-hosted work; Make sits deliberately in between on both axes. This is the same tradeoff we've mapped for [agentic AI running SMB workflows](/posts/agentic-ai-small-business-workflows/) more broadly: the tool that's easiest to start with isn't always the one that scales with your ambitions.
 
 ## What actual users say
 

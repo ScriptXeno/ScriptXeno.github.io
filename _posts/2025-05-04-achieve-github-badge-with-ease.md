@@ -71,8 +71,8 @@ Think of GitHub badges as digital trophies. They're like those shiny medals game
 
 ### **The Significance of Pull Shark and Pair Extraordinaire**
 
-- **Pull Shark**: Awarded when you open and merge a high number of pull requests.
-- **Pair Extraordinaire**: Earned by co-authoring PRs with fellow developers—an indicator of teamwork.
+- **Pull Shark**: Awarded for pull requests you open that get merged, with tiers at 2, 16, 128 and 1,024 merged PRs ([GitHub Community achievements guide](https://github.com/orgs/community/discussions/176080), checked December 7, 2026).
+- **Pair Extraordinaire**: Earned by co-authored commits on pull requests that get merged, an indicator of teamwork. Its tiers sit at 1, 10, 24 and 48 (same guide).
 
 > These badges don’t just look cool—they show you're a team player and an active contributor.
 {:.prompt-tip }

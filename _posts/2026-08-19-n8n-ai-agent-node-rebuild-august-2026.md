@@ -67,6 +67,10 @@ Picture a small ecommerce operation running an order support agent inside a Slac
 
 The refund tool has human in the loop approval on, so the agent posts the proposed amount and reason into the thread for the rep to approve rather than firing the charge itself. Thread scoped memory means a reply two hours later still has the original ticket details without anyone wiring that up by hand, and the parallel tool call memory fix means checking inventory and pulling the order record in the same turn no longer scrambles what the agent remembers afterward. Nothing here needed a new node type, just the plumbing between an existing agent, existing tools, and existing memory holding up under real multi step, multi tool use.
 
+### What changed since August
+
+n8n 3.0 went stable with version 3.4.1 on November 26, 2026, and it is a breaking release for agent builders. Per n8n's [v3.0 breaking changes page](https://docs.n8n.io/changelog/v30-breaking-changes), it removes version 1 of the AI Agent node and its older modes (Tools Agent is the replacement), removes the legacy HTTP Request Tool node in favor of the regular HTTP Request node attached to the agent's Tool input, and drops the Motorhead and Zep memory nodes. The 2.x line still gets security and critical bug fixes for 12 months after the v3 stable release, per n8n's [3.0 announcement](https://community.n8n.io/t/announcing-n8n-version-3-0/324016), so check that list before upgrading a production agent.
+
 ### Frequently asked questions
 
 **Did n8n announce a single "AI Agent node rebuild" in August 2026?**
@@ -76,7 +80,7 @@ No single announcement matches that description in n8n's own release notes or Gi
 Not that I could verify. The existing lineup (Simple Memory, Postgres Chat Memory, Redis Chat Memory, Chat Memory Manager) is unchanged. What changed is correctness under multi tool call turns and automatic thread scoped memory for Slack triggered agents.
 
 **What is n8n's instance level MCP server and do I need it?**
-A first party MCP server built into n8n, in public preview since spring 2026, that lets clients like Claude Desktop, Cursor, or ChatGPT connect directly into your instance to build or edit workflows. You need it if a teammate or AI client should manage workflows without opening the n8n editor. If you only want an agent inside a workflow to call an external service's tools, use the simpler MCP Client Tool node instead.
+A first party MCP server built into n8n, which entered public preview in spring 2026 and carries no preview label in [n8n's current docs](https://docs.n8n.io/connect/connect-to-n8n-mcp-server) as of December 7, 2026, that lets clients like Claude Desktop, Cursor, or ChatGPT connect directly into your instance to build or edit workflows. You need it if a teammate or AI client should manage workflows without opening the n8n editor. If you only want an agent inside a workflow to call an external service's tools, use the simpler MCP Client Tool node instead.
 
 **Does turning on human in the loop approval slow down my automations?**
 Yes, for the specific tool you gate, by design. The workflow pauses until a person approves or denies, which is the tradeoff for a check in front of irreversible or costly actions. Apply it selectively, not to every tool in every agent.

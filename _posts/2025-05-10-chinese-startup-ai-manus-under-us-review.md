@@ -40,6 +40,7 @@ Benchmark, one of Silicon Valley's most prominent venture capital firms, led a $
     - [Founders Face a Harder Choice](#founders-face-a-harder-choice)
     - [VCs Must Rethink Their Global Thesis](#vcs-must-rethink-their-global-thesis)
   - [What Comes Next](#what-comes-next)
+  - [What changed since May 2025](#what-changed-since-may-2025)
   - [Final Thoughts](#final-thoughts)
 
 ## Understanding the Core Players
@@ -142,9 +143,13 @@ Investment theses built in the 2010s, when capital moved fairly freely across bo
 
 ## What Comes Next
 
-The U.S. Treasury's review is still ongoing. Benchmark, Manus, and the Treasury Department have all declined to comment publicly on its status.
+At the time of Semafor's May 2025 report, the U.S. Treasury's review was ongoing, and Benchmark, Manus, and the Treasury Department all declined to comment publicly on its status.
 
 Regardless of the outcome, this case is likely to be referenced going forward as an early, concrete example of how the 2023 restrictions actually get applied to a real venture deal, not just how they read on paper.
+
+## What changed since May 2025
+
+Manus moved its headquarters from China to Singapore around mid-2025, and in December 2025 Meta announced it was buying the company in a deal reported at about $2 billion. That deal did not survive: on April 27, 2026, China's National Development and Reform Commission blocked it and ordered both sides to unwind the acquisition ([TechCrunch](https://techcrunch.com/2026/04/27/china-vetoes-metas-2b-manus-deal-after-months-long-probe/)). Meta split off Manus's operations and data access in June ([Bloomberg](https://www.bloomberg.com/news/articles/2026-06-11/meta-severs-manus-data-access-after-china-orders-buyout-unwound)), and in August Manus said it would soon return to operating as an independent company ([Yahoo Finance](https://sg.finance.yahoo.com/news/manus-resume-independent-operations-unwind-071844539.html)). We found no public report of how the U.S. Treasury review of Benchmark's investment ended. In the end, the regulator that undid Manus's biggest deal was Beijing, not Washington.
 
 ## Final Thoughts
 

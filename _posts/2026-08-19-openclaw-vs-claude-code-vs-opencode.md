@@ -20,7 +20,7 @@ The honest answer is that this is not a clean three-way fight. Two of these tool
 
 ### Quick answer
 
-If you are choosing a coding agent to run inside a terminal on a real repository, the decision is between Claude Code and OpenCode: Claude Code for a polished, single-vendor experience backed by Anthropic, OpenCode for open-source flexibility across more than 75 model providers and no subscription lock-in. OpenClaw is not really competing for that job at all. It is an autonomous background agent built for email, messaging, and browser automation that runs continuously without a developer at the keyboard, and it carries a meaningfully different security profile as a result. Most readers landing on this comparison actually want a coding agent, so start with Claude Code versus OpenCode, and only look at OpenClaw if what you need is unattended automation across your whole digital life, not code.
+If you are choosing a coding agent to run inside a terminal on a real repository, the decision is between Claude Code and OpenCode: Claude Code for a polished, single-vendor experience backed by Anthropic, OpenCode for open-source flexibility across a large catalog of model providers and no subscription lock-in. OpenClaw is not really competing for that job at all. It is an autonomous background agent built for email, messaging, and browser automation that runs continuously without a developer at the keyboard, and it carries a meaningfully different security profile as a result. Most readers landing on this comparison actually want a coding agent, so start with Claude Code versus OpenCode, and only look at OpenClaw if what you need is unattended automation across your whole digital life, not code.
 
 ## Three tools, two different jobs
 
@@ -32,15 +32,15 @@ We have written a full standalone guide to [OpenClaw](/posts/openclaw-ai-agent-a
 
 ### What Claude Code actually is
 
-Claude Code is Anthropic's own command-line coding agent. It ships as a first-party CLI, is bundled into Claude's subscription tiers (Pro at roughly $20 a month, Max 5x at roughly $100, Max 20x at roughly $200, plus Team and Enterprise seats), and it also works with a pay-per-token Anthropic API key if you would rather not subscribe. It runs exclusively on Anthropic's own model lineup (Opus, Sonnet, and Haiku), which is exactly the trade-off you would expect from a vendor building a tool around its own models: strong integration, but no model choice.
+Claude Code is Anthropic's own command-line coding agent. It ships as a first-party CLI, is bundled into Claude's subscription tiers (as of December 7, 2026, [Claude's pricing page](https://claude.com/pricing) lists Pro at $20 a month billed monthly, Max at $100 for 5x Pro usage, and a $200 tier now named Ultra, plus Team and Enterprise seats), and it also works with a pay-per-token Anthropic API key if you would rather not subscribe. It runs exclusively on Anthropic's own model lineup (Opus, Sonnet, and Haiku), which is exactly the trade-off you would expect from a vendor building a tool around its own models: strong integration, but no model choice.
 
 Claude Code is invoked by a developer, works inside a specific project directory, and stops when the session ends. It reads and writes files, runs shell commands, and understands a codebase well enough to make multi-file changes without hand-holding.
 
 ### What OpenCode actually is
 
-OpenCode is a fully open-source, model-agnostic coding agent, built in Go by the team formerly known as SST (now operating as Anomaly). It passed 160,000 GitHub stars in 2026 and ships as a terminal TUI, a desktop app, and an IDE extension, with session data stored locally in SQLite rather than on a vendor's servers.
+OpenCode is a fully open-source, model-agnostic coding agent, built mainly in TypeScript by the team formerly known as SST (now operating as Anomaly). As of December 7, 2026, its [GitHub repository](https://github.com/anomalyco/opencode) shows about 231,000 stars, and it ships as a terminal TUI, a desktop app, and an IDE extension, with session data stored locally in SQLite rather than on a vendor's servers.
 
-The core difference from Claude Code is architectural, not cosmetic. OpenCode connects to more than 75 model providers, including Anthropic, OpenAI, Google, Bedrock, and local models through Ollama. The software itself is free; you only pay for whichever model you route requests to, and you can route to a free tier or a local model and pay nothing at all. We covered OpenCode's architecture, its AGENTS.md project rules, and its GitHub workflow integration in detail in our [dedicated OpenCode guide](/posts/opencode-open-source-ai-agent/), so we will not repeat that setup material here.
+The core difference from Claude Code is architectural, not cosmetic. OpenCode's [site](https://opencode.ai/) claims "200+ LLM providers through Models.dev" as of December 7, 2026, including Anthropic, OpenAI, Google, Bedrock, and local models through Ollama. The software itself is free; you only pay for whichever model you route requests to, and you can route to a free tier or a local model and pay nothing at all. We covered OpenCode's architecture, its AGENTS.md project rules, and its GitHub workflow integration in detail in our [dedicated OpenCode guide](/posts/opencode-open-source-ai-agent/), so we will not repeat that setup material here.
 
 ### What OpenClaw actually is
 
@@ -65,7 +65,7 @@ Once OpenClaw is set aside as a different category, the real decision most devel
 | | Claude Code | OpenCode |
 |---|---|---|
 | License | Proprietary, Anthropic | Open source (MIT) |
-| Model access | Anthropic models only (Opus, Sonnet, Haiku) | 75+ providers, including local models via Ollama |
+| Model access | Anthropic models only (Opus, Sonnet, Haiku) | 200+ providers via Models.dev, including local models via Ollama |
 | Cost structure | Bundled subscription ($20 to $200/month) or API pay-per-token | Free software; pay only for the model you choose, including free-tier or local options |
 | Hosting | Anthropic-hosted | Self-hosted, local-first, data stored on your machine |
 | Interface | Terminal CLI | Terminal TUI, desktop app, IDE extension |
@@ -74,11 +74,11 @@ Once OpenClaw is set aside as a different category, the real decision most devel
 
 Neither column is strictly better. Claude Code wins on simplicity: install it, subscribe or add an API key, and you are working with a well-integrated agent that Anthropic tunes specifically for its own models. OpenCode wins on flexibility and cost control: no vendor lock-in, the ability to switch models when pricing or performance shifts, and a path to running entirely on local models for teams that cannot send code to a third party.
 
-There is also a middle path worth knowing about. Because Opencode Zen exposes an Anthropic-compatible endpoint, you can keep using Claude Code's actual CLI and workflow while routing its requests through other models instead of paying for Claude Max. We walked through that exact setup, including the specific configuration file changes and how to find correct model identifiers, in [our Opencode Zen setup guide](/posts/claude-code-unlimited-opencode-zen/). It is a reasonable way to get Claude Code's polish without being fully locked into Anthropic's pricing, though free models on a shared gateway come with their own availability and privacy trade-offs, which that post covers.
+There is also a middle path worth knowing about. Because Opencode Zen exposes an Anthropic-compatible endpoint, you can keep using Claude Code's actual CLI and workflow while routing its requests through other models instead of paying for Claude Max. We walked through that exact setup, including the specific configuration file changes and how to find correct model identifiers, in [our Opencode Zen setup guide](/posts/claude-code-unlimited-opencode-zen/). It is a reasonable way to get Claude Code's polish without being fully locked into Anthropic's pricing, though free models on a shared gateway come with their own availability and privacy trade-offs, which that post covers. One catch as of December 7, 2026: the [Zen docs](https://opencode.ai/docs/zen) say "Free-tier chat models require OpenCode," so from Claude Code this route needs Zen's paid models.
 
 ## Pricing, honestly
 
-Claude Code's cost is straightforward because it rides on Claude's own subscription tiers: Pro around $20 a month, Max 5x around $100, Max 20x around $200, plus Team seats and pay-per-token API access for anyone who would rather not subscribe at all.
+Claude Code's cost is straightforward because it rides on Claude's own subscription tiers: Pro at $20 a month billed monthly, Max at $100, and Ultra at $200 ([as of December 7, 2026](https://claude.com/pricing)), plus Team seats and pay-per-token API access for anyone who would rather not subscribe at all.
 
 OpenCode's core software costs nothing. Your actual spend depends entirely on which models you point it at. Use a paid frontier model and you pay that provider's token rates. Use a free tier, a discounted provider, or a local model through Ollama, and your marginal cost drops to zero, in exchange for whatever quality gap exists between that model and a frontier one.
 

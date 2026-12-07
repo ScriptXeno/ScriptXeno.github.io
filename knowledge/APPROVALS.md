@@ -16,3 +16,4 @@
 - 2026-12-05 (owner, chat): accepted Ali Gohar's guest post 'Number Systems for Programmers' for Dec 20 and approved the reply sent from oceanofanything Gmail: converter link dofollow, bio link nofollow; Ali adds dofollow links to N&D Co and ScriptXeno on toolifyhub.tools within 48 h of going live, else his link goes nofollow. Article itself still needs the owner's preview approval.
 - 2026-12-05 (owner, chat): approved the number systems guest post (Dec 20) and asked to send Ali a preview (sent as a PDF of the local build).
 - 2026-12-06 (owner, chat): approved Dikzma's free guest post 'Turn PDFs and Spreadsheets into Agent-Ready Markdown with MarkItDown' for Dec 22 (byline plain text, blog link nofollow in the author note) after a PDF preview.
+- 2026-12-07 (owner, chat): approved all growth fixes: sitemap resubmit, indexing requests, duplicate merges (PicoClaw, small-business), stale-content refresh "fix them along the way".

@@ -19,7 +19,7 @@ The short version: partly. There is a real, specific fix in one area, a narrower
 
 ### Quick answer
 
-The real release is 2026.8.1-beta.2, shipped August 15, 2026, and as of this writing it is still a pre-release beta, not the stable channel. It adds secret egress host binding, a genuine fix for a real class of credential-leak risk, and tightens browser extension pairing security, plus a provenance check for arbitrary executable plugin installs. It does not touch ClawHub's malicious-skill problem. The changelog explicitly keeps trusted ClawHub, bundled, and official-catalog installs frictionless, meaning the marketplace vetting gap this blog has written about twice is exactly as open as it was before this release.
+The real release is 2026.8.1-beta.2, shipped August 15, 2026, and when this was written it was still a pre-release beta, not the stable channel (the stable [2026.8.1 release](https://github.com/openclaw/openclaw/releases/tag/v2026.8.1) followed on August 31, 2026). It adds secret egress host binding, a genuine fix for a real class of credential-leak risk, and tightens browser extension pairing security, plus a provenance check for arbitrary executable plugin installs. It does not touch ClawHub's malicious-skill problem. The changelog explicitly keeps trusted ClawHub, bundled, and official-catalog installs frictionless, meaning the marketplace vetting gap this blog has written about twice is exactly as open as it was before this release.
 
 ### What actually shipped
 
@@ -49,15 +49,19 @@ Our broader [security deep dive](/posts/why-openclaw-is-dengerous/) also flagged
 
 ### Should you update for this
 
-If you are running OpenClaw with external secrets or a paired browser extension, yes, worth testing once it clears beta, since host binding closes a real credential-exfiltration path with essentially no downside. If your concern is the skill marketplace, this release changes nothing about your risk, and the vetting habits from our checklist still apply exactly as before. Treat 2026.8.1 as a genuine but partial security update: real progress on secrets and browser pairing, silence on the marketplace problem that has caused the most actual damage.
+If you are running OpenClaw with external secrets or a paired browser extension, yes (it has since shipped as a stable release, and as of December 7, 2026 the [latest release](https://github.com/openclaw/openclaw/releases) is 2026.12.4), since host binding closes a real credential-exfiltration path with essentially no downside. If your concern is the skill marketplace, this release changes nothing about your risk, and the vetting habits from our checklist still apply exactly as before. Treat 2026.8.1 as a genuine but partial security update: real progress on secrets and browser pairing, silence on the marketplace problem that has caused the most actual damage.
+
+### What changed since
+
+The stable [2026.8.1 release](https://github.com/openclaw/openclaw/releases/tag/v2026.8.1) landed on August 31, 2026 and went a little further on the marketplace than the beta did. Per its notes, OpenClaw now shows "available security-audit information before a plugin install," and `skills-sh:` references install "through ClawHub's mirrored, commit-pinned skill artifacts and normal safety checks." Trusted ClawHub, bundled, and official-catalog sources still skip the new `--force` provenance warning, and the notes do not mention cryptographic signing of skills. So the core point above holds: surfacing an audit result is useful, but it is not vetting, and the checklist still applies.
 
 ### Frequently asked questions
 
 **Is OpenClaw 2026.8.1 a stable release?**
-No. As of this writing the current release is 2026.8.1-beta.2, a pre-release, shipped August 15, 2026. There is no stable 2026.8.1 build yet.
+It is now. When this post was written, the current build was 2026.8.1-beta.2, a pre-release shipped August 15, 2026. The stable [2026.8.1 release](https://github.com/openclaw/openclaw/releases/tag/v2026.8.1) followed on August 31, 2026.
 
 **Does 2026.8.1 fix the ClawHub malicious skill problem?**
-No. The release explicitly keeps ClawHub, bundled, and official-catalog installs frictionless. The new provenance check only applies to arbitrary executable plugin sources outside those trusted flows.
+No. The release explicitly keeps ClawHub, bundled, and official-catalog installs frictionless. The new provenance check only applies to arbitrary executable plugin sources outside those trusted flows. The stable build added a display of available security-audit information before a plugin install, but no skill signing.
 
 **What is secret egress host binding, in plain terms?**
 It ties each stored secret to the exact HTTPS host it is allowed to be sent to. If something tries to send that secret somewhere else, the request fails instead of leaking the credential in plaintext.

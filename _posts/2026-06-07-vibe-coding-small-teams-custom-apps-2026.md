@@ -207,7 +207,7 @@ Popular categories include:
 * [Bolt](https://bolt.new/)
 * [Replit Agent](https://replit.com/products/agent)
 * [Base44](https://base44.com/)
-* [Hostinger Horizons](https://www.hostinger.com/horizons)
+* [Hostinger AI Builder](https://www.hostinger.com/ai-builder) (formerly Horizons)
 
 ### Business Automation Platforms
 

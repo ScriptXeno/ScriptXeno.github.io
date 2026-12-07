@@ -161,7 +161,7 @@ Supported providers include:
 
 ![Models](https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-13-opencode-open-source-ai-agent@main/models.webp)
 
-OpenCode supports more than 75 model providers and local deployments. This prevents dependence on a single vendor and allows developers to optimize for cost, performance, or privacy.
+As of December 7, 2026, [OpenCode's site](https://opencode.ai/) claims "200+ LLM providers through Models.dev, including local models." This prevents dependence on a single vendor and allows developers to optimize for cost, performance, or privacy.
 
 ---
 
@@ -369,6 +369,8 @@ OpenCode
 
 ## OpenCode vs Cursor
 
+Note: after SpaceX's acquisition, the Cursor desktop app was [renamed Grok Build on November 30, 2026](https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window). The comparison below still applies to the product under its new name.
+
 Cursor excels at:
 
 * IDE experience
@@ -396,7 +398,7 @@ However:
 
 * It remains proprietary
 * Customization is limited
-* Local model support is absent
+* Local models need a bring-your-own-key setup in VS Code (local Ollama models work through the official Ollama extension, per the [VS Code model providers docs](https://code.visualstudio.com/docs/agent-customization/model-providers)), and Business or Enterprise admins can turn it off
 
 OpenCode offers greater control and transparency. For pricing and team fit, see our [Copilot vs Claude Code vs OpenCode breakdown](/posts/github-copilot-vs-claude-code-vs-opencode/).
 

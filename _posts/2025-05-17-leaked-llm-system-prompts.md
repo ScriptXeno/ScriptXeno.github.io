@@ -49,9 +49,9 @@ When you realize that every “Let me help you with that!” from your AI assist
 
 ## **How This Explosive Leak Happened**
 
-### **The OceanofAnything GitHub Repo That Started It All**
+### **The GitHub repo behind the collection**
 
-In early 2025, a mysterious repo titled `oceanofanything-leaked-system-prompts` appeared on GitHub. Maintained quietly but meticulously, this project compiles leaked system prompts from **over 80 AI models**—from Anthropic’s Claude to OpenAI’s GPT variants, Discord Clyde, Brave’s Leo, and even Roblox Studio’s assistant.
+The collection lives in [jujumilk3/leaked-system-prompts](https://github.com/jujumilk3/leaked-system-prompts), a GitHub repo created in May 2023 that had about 15,000 stars and roughly 180 prompt files as of December 7, 2026. The `oceanofanything-leaked-system-prompts` listing below comes from [our fork](https://github.com/oceanofanything/leaked-system-prompts), taken in May 2025, so it is an older snapshot of about 76 files. Maintained quietly but meticulously, the project compiles leaked system prompts from Anthropic’s Claude to OpenAI’s GPT variants, Discord Clyde, Brave’s Leo, and even Roblox Studio’s assistant.
 
 Each entry in the repository is dated, sourced, and often tied to **reproducible user conversations** or **developer documentation**. This isn't just a dump of speculation—it’s a digital archive of **verified behavior blueprints** used by AI models across the globe.
 
@@ -209,10 +209,6 @@ That’s **not awareness**, it’s **scripted humility**.
 
 ---
 
-Certainly! Here's **Part 2** of the article continuing right from where we left off:
-
----
-
 ## **OpenAI’s ChatGPT & Assistants: What We Learned**
 
 ### **Inside ChatGPT-4o and GPT-4 Prompts**
@@ -332,11 +328,11 @@ Where does open collaboration end, and unauthorized replication begin?
 
 ### **Why This Repository Might Not Be Around Forever**
 
-GitHub has a history of taking down repositories under the **DMCA** (Digital Millennium Copyright Act). The `oceanofanything-leaked-system-prompts` repo even warns:
+GitHub has a history of taking down repositories under the **DMCA** (Digital Millennium Copyright Act). The repo's README still warns, as of December 7, 2026:
 
 > “To prevent repository takedown due to DMCA warnings, please do not include sensitive commercial source code.”
 
-So far, the repo has avoided legal issues—probably because it only includes **publicly sourced prompts** from:
+As of December 7, 2026, the repo is still online, probably because it only includes **publicly sourced prompts** from:
 
 - Documentation sites
 - Reproducible conversations
@@ -353,10 +349,6 @@ If you’re a researcher, developer, or AI enthusiast, now is the time to:
 - Analyze the behavioral patterns
 
 Because this might be the only moment in AI history when such a clear window into **model intent and governance** is available for public review.
-
----
-
-Here is **Part 3**, the final part of the article, including the conclusion and 10 unique FAQs:
 
 ---
 
@@ -440,7 +432,7 @@ System prompts are hidden instructions that tell an AI model how to behave, what
 Because it reveals the behavioral DNA of major AI systems like Claude, ChatGPT, and others—offering transparency into how they’re aligned, filtered, and controlled.
 
 **3. Are these prompts still in use today?**
-Many of them appear to be active or recently updated. Some may have changed slightly, but the core logic often persists across versions.
+Mostly not, for the files in the May 2025 snapshot above. Every Claude model it lists, from Claude 2 through Claude 3.7 Sonnet, has since been retired ([Anthropic model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)), so treat those prompts as historical. The core logic often persists across versions, and the upstream repo keeps adding prompts for newer products.
 
 **4. Could this leak make AI systems more vulnerable to jailbreaks?**
 Yes. Knowing how the AI is instructed allows attackers to create more effective jailbreak prompts that bypass safety filters or produce unintended responses.
@@ -449,7 +441,7 @@ Yes. Knowing how the AI is instructed allows attackers to create more effective 
 Prompts from Anthropic (Claude), OpenAI (ChatGPT), Perplexity, Brave, Discord, GitHub Copilot, and others were included in the repository.
 
 **6. How can I read the actual leaked prompts?**
-You can visit the GitHub repo [here](https://github.com/oceanofanything/leaked-system-prompts) and explore the markdown files for each AI system. To feed the whole collection to a model at once, [Gitingest turns a repo into one text digest](/posts/all-about-gitingest/).
+You can visit the GitHub repo [here](https://github.com/jujumilk3/leaked-system-prompts) (about 15,000 stars as of December 7, 2026; [our fork](https://github.com/oceanofanything/leaked-system-prompts) keeps the May 2025 snapshot) and explore the markdown files for each AI system. To feed the whole collection to a model at once, [Gitingest turns a repo into one text digest](/posts/all-about-gitingest/).
 
 **7. Is it legal to share or reference these prompts?**
 As long as the prompts were sourced from public documentation or reproducible outputs, referencing them is typically legal. But redistributing commercial source code is not allowed.

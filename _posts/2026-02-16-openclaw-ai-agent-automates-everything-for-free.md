@@ -21,7 +21,7 @@ Trending both for its *transformational potential* and its *significant risks*, 
 
 ## 📌 What Is OpenClaw AI?
 
-**OpenClaw AI** (formerly known as *Clawdbot* and *Moltbot*) is an open-source autonomous AI agent — software designed to perform tasks on your behalf, not just answer questions. ([Wikipedia][1])
+**OpenClaw AI** (formerly known as *Clawdbot* and *Moltbot*) is an open-source autonomous AI agent — software designed to perform tasks on your behalf, not just answer questions. ([Wikipedia][1]) As of December 7, 2026, the [project's GitHub README](https://github.com/openclaw/openclaw) says it is stewarded by the OpenClaw Foundation, an independent 501(c)(3), and states that "OpenAI is a donor, not an owner."
 
 Unlike AI chatbots that run on a company’s server and respond in a window, OpenClaw is:
 
@@ -40,7 +40,7 @@ OpenClaw’s emergence is remarkable for several reasons:
 
 ### 1. **Speed of Adoption**
 
-Shortly after its launch, OpenClaw became one of the fastest-growing AI projects on GitHub, accumulating *hundreds of thousands of stars* and generating intense community buzz. ([DeepLearning.ai][3])
+Shortly after its launch, OpenClaw became one of the fastest-growing AI projects on GitHub, accumulating *hundreds of thousands of stars* and generating intense community buzz. ([DeepLearning.ai][3]) As of December 7, 2026, the [GitHub repository](https://github.com/openclaw/openclaw) shows about 396,000 stars.
 
 ### 2. **Autonomy Over Commands**
 
