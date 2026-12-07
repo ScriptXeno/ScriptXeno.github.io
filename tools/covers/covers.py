@@ -552,6 +552,50 @@ h1 i{font-style:normal;color:var(--red)}
 <div class="cmd">$ markitdown docs/source/product-spec.pdf <b>-o</b> docs/agent/product-spec.md</div>"""
     return page(fonts, css, body)
 
+# ---------------------------------------------------------------- 14. Local dev checks (guest post): greenbar printout, tractor-feed paper
+def devchecks():
+    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display'
+             '&family=Public+Sans:wght@400;600&family=Courier+Prime:wght@400;700&display=block">')
+    css = """
+:root{--paper:oklch(93% .012 95);--bar:oklch(89.5% .045 150);--ink:oklch(22% .015 250);--muted:oklch(45% .015 250);
+ --hole:oklch(80% .01 95);--red:oklch(53% .19 28);--green:oklch(46% .12 150);
+ --display:"DM Serif Display",Georgia,serif;--body:"Public Sans",system-ui,sans-serif;--mono:"Courier Prime",monospace}
+body{color:var(--ink);font-family:var(--body)}
+.grain{position:absolute;inset:0;filter:url(#grain);opacity:.06;mix-blend-mode:multiply;background:var(--ink)}
+.marks{position:absolute;left:56px;top:50px;display:flex;gap:16px;align-items:center;color:var(--muted);font:600 17px var(--body)}
+h1{position:absolute;left:54px;top:100px;width:500px;font:400 74px/1 var(--display);letter-spacing:-.01em}
+h1 i{font-style:normal;color:var(--green)}
+.sub{position:absolute;left:56px;top:366px;width:470px;font:400 21px/1.45 var(--body)}
+.ways{position:absolute;left:56px;bottom:50px;display:flex;gap:10px}
+.ways span{border:2px solid var(--ink);padding:8px 14px;font:600 17px var(--body)}
+.sheet{position:absolute;left:600px;top:-10px;width:560px;height:650px;background:repeating-linear-gradient(var(--paper) 0 42px,var(--bar) 42px 84px);
+ border-left:1px dashed var(--hole);border-right:1px dashed var(--hole);transform:rotate(1.2deg);padding:40px 54px 0}
+.sheet::before,.sheet::after{content:"";position:absolute;top:0;bottom:0;width:30px;
+ background:radial-gradient(circle at 15px 21px,oklch(78% .01 95) 6px,transparent 6.5px) 0 0/30px 42px}
+.sheet::before{left:4px}.sheet::after{right:4px}
+.job{font:700 17px var(--mono);color:var(--muted);height:42px;line-height:42px}
+.ln{font:400 19px/42px var(--mono);height:42px;white-space:nowrap;overflow:hidden}
+.ln b{font-weight:700}.ok{color:var(--green)}.no{color:var(--red)}.dim{color:var(--muted)}
+"""
+    L = lambda t: f'<div class="ln">{t}</div>'
+    body = f"""{GRAIN}<div class="grain"></div>
+<div class="marks">{svg("json", 22, "var(--muted)")}{svg("jsonwebtokens", 22, "var(--muted)")}{svg("gnubash", 22, "var(--muted)")}Three checks, three ways</div>
+<h1>Check the file, <i>keep</i> the data.</h1>
+<div class="sub">Validate JSON, test a regex and decode a JWT on the command line or in a browser tab that never uploads it.</div>
+<div class="ways"><span>Command line</span><span>Browser tool</span><span>Client-side tab</span></div>
+<div class="sheet"><div class="job">JOB 01  JSON</div>
+{L('$ python3 -m json.tool config.json')}
+{L('<span class="no"><b>Expecting property name</b></span>')}
+{L('<span class="dim">line 1 column 33 (char 32)</span>')}
+<div class="job">JOB 02  REGEX  ^\\d{{4}}-\\d{{2}}-\\d{{2}}$</div>
+{L('2026-12-07   <b class="ok">match</b>')}
+{L('2026-13-40   <b class="no">match</b> <span class="dim">(shape, not date)</span>')}
+<div class="job">JOB 03  JWT HEADER</div>
+{L('{"alg": "HS256", "typ": "JWT"}')}
+{L('<span class="dim">decoded, not verified</span>')}
+{L('<span class="dim">*** END OF REPORT ***</span>')}</div>"""
+    return page(fonts, css, body)
+
 def render(name, html_text):
     out = os.path.join(HERE, 'out2'); os.makedirs(out, exist_ok=True)
     hp = os.path.join(out, name + '.html'); png = os.path.join(out, name + '@2x.png')
@@ -564,6 +608,6 @@ def render(name, html_text):
     im.resize((800, 420), Image.LANCZOS).save(os.path.join(out, name + '-800w.webp'), 'WEBP', quality=86)
     print('rendered', name)
 
-JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm, 'trending-github-repos': trending, 'claude-code-skills': skills, 'claude-code-mcp-servers': mcp, 'open-source-email-marketing': emailmkt, 'self-hosted-ai-assistant': selfai, 'open-source-zapier-alternatives': zapalt, 'browser-automation-ai-agents': browseragents, 'number-systems-for-programmers': numsys, 'markitdown-agent-ready-markdown': markitdown}
+JOBS = {'claude-code-hooks': hooks, 'self-hosted-email-server': email, 'ai-code-review-tools': review, 'local-llm-for-coding': localllm, 'trending-github-repos': trending, 'claude-code-skills': skills, 'claude-code-mcp-servers': mcp, 'open-source-email-marketing': emailmkt, 'self-hosted-ai-assistant': selfai, 'open-source-zapier-alternatives': zapalt, 'browser-automation-ai-agents': browseragents, 'number-systems-for-programmers': numsys, 'markitdown-agent-ready-markdown': markitdown, 'local-dev-checks-json-regex-jwt': devchecks}
 if __name__ == '__main__':
     for n in (sys.argv[1:] or JOBS): render(n, JOBS[n]())

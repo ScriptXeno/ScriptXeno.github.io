@@ -39,3 +39,7 @@ aligohar:
 # Guest author (Dec 2026), free editorial contribution: plain-text byline, blog linked once, nofollow, in the author note.
 dikzma:
   name: Dikzma
+
+# Guest author (Dec 2026), free editorial contribution: plain-text byline, YATools linked once, nofollow, in the author note.
+yasir:
+  name: Yasir Abbas
