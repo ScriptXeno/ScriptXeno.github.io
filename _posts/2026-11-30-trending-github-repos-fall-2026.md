@@ -187,7 +187,7 @@ Its Hacker News launch scored 996 points, the most of any pick.
 - **Search misses some repos.** GitHub's search API leaves out some repos, and stars moved while the collection ran (about 30 minutes on 30 November).
 - **Descriptions come from the READMEs.** I haven't run every tool. Figures like magpie's pooling or Mister Download Manager's speed are the projects' own claims.
 
-The June list of [12 trending repos developers were watching](/posts/best-trending-github-repositories-2026/) is still up, and the [GitHub projects hub](/github-projects/) collects every repo deep dive on this site.
+Our main list of [the best trending GitHub repositories in 2026](/posts/best-trending-github-repositories-2026/) covers 15 repos as of December, and the [GitHub projects hub](/github-projects/) collects every repo deep dive on this site.
 
 ## FAQ
 
