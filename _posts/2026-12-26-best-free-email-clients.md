@@ -76,7 +76,7 @@ winget install --id Mozilla.Thunderbird -e
 brew install --cask thunderbird
 
 # Linux (Flathub)
-flatpak install flathub org.mozilla.Thunderbird
+flatpak install flathub org.mozilla.thunderbird
 ```
 
 The catch: Exchange calendar and contacts still don't sync, so a Microsoft 365 user who lives in shared calendars will find it half done. Thunderbird also sends telemetry. Its [privacy notice](https://www.thunderbird.net/en-US/privacy/) says "Thunderbird sends telemetry about your interactions with Thunderbird to us," such as whether you use calendars and filters and how many accounts you have, and links to opt-out steps. Account setup may send your email domain (not your full address) to Mozilla's configuration database to find server settings.
