@@ -39,6 +39,26 @@
       }
     }
 
+    // From md up the text column is usually taller than a 40:21 cover at this width, so
+    // object-fit: cover was cutting the sides off every feature image. Show the whole image
+    // at its own ratio, centred in its column; any spare height shows the card background.
+    @include bp.md {
+      .col-md-5 {
+        display: flex;
+        align-items: center;
+      }
+
+      .preview-img {
+        height: auto;
+        background: none;
+
+        img {
+          height: auto;
+          object-fit: contain;
+        }
+      }
+    }
+
     .card-body {
       height: 100%;
       padding: 1rem;
