@@ -39,23 +39,26 @@
       }
     }
 
-    // From md up the text column is usually taller than a 40:21 cover at this width, so
-    // object-fit: cover was cutting the sides off every feature image. Show the whole image
-    // at its own ratio, centred in its column; any spare height shows the card background.
+    // object-fit: cover in a fixed 40:21 box cut the edges off feature images (the sides of
+    // 40:21 covers once the text column is taller, top and bottom of 3:2 ones). Show every
+    // image whole at its own ratio. The 40:21 aspect-ratio stays as the reserved space
+    // before load; with overflow visible the box grows to fit taller images.
+    .preview-img {
+      height: auto;
+      overflow: visible;
+      background: none;
+
+      img {
+        height: auto;
+        object-fit: contain;
+      }
+    }
+
+    // From md up, centre the image in its column; spare height shows the card background.
     @include bp.md {
       .col-md-5 {
         display: flex;
         align-items: center;
-      }
-
-      .preview-img {
-        height: auto;
-        background: none;
-
-        img {
-          height: auto;
-          object-fit: contain;
-        }
       }
     }
 
