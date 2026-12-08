@@ -65,6 +65,25 @@ A few notes on reading this:
 
 None of these tools delivers mail well on its own. They all depend on correct DNS (SPF, DKIM, DMARC) and either your own mail server or a relay. If you want to run the server too, see [docker-mailserver](/posts/docker-mailserver-self-hosted-mail-server/) or the [BillionMail setup guide](/posts/self-host-billionmail-bulk-email-guide/), and compare all the options in our roundup of the [best self-hosted email servers](/posts/best-self-hosted-email-server/).
 
+## Bulk email sender software: free download links
+
+Every tool here is a free download from its own project, so there's no reason to get a "bulk email sender free download" from a file-sharing site. Those Windows installers are often cracked copies of paid tools or bundle adware, and they ask for your email passwords. Use the official sources below (checked December 8, 2026):
+
+| Tool | Official download | Windows | Linux / macOS | Docker image |
+|---|---|---|---|---|
+| listmonk | [GitHub releases](https://github.com/knadh/listmonk/releases) | Yes, v6.2.0 ships `windows_amd64` and `windows_arm64` builds | Yes, Linux, macOS and FreeBSD builds | `listmonk/listmonk` (8.7M pulls) |
+| phpList | [phplist.org download page](https://www.phplist.org/download-phplist/) | Runs on any PHP and MySQL host, including XAMPP on Windows | Yes | `phplist/phplist` |
+| Mautic | [mautic.org/download](https://mautic.org/download/) | Via a PHP host or Docker | Yes | `mautic/mautic` (17.9M pulls) |
+| Keila | [GitHub](https://github.com/pentacent/keila) | Via Docker | Via Docker | `pentacent/keila` |
+| BillionMail | [GitHub](https://github.com/Billionmail/BillionMail) | No, it needs a Linux server | Linux server only | Docker Compose stack |
+
+Pull counts are from Docker Hub on December 8, 2026.
+
+Two things to know before you download anything and press send from your own PC:
+
+* **Desktop senders still go through someone's SMTP server.** If that's a Gmail account, Google blocks sending once you pass 500 emails in a day or 500 recipients in one message, for 1 to 24 hours ([Gmail sending limits](https://support.google.com/mail/answer/22839)). For real volume, point the tool at a relay such as Amazon SES or your own mail server.
+* **A home IP address is a poor sending address.** Most residential IP ranges are on blocklists, so run the sender on a server (a small VPS is enough for listmonk) and send through a relay with proper SPF, DKIM and DMARC.
+
 ## Top open-source bulk email senders
 
 Below are five open-source projects we looked at in more detail, first checked in September 2026, roughly in order of how much sending volume they're built for: from established, high-volume systems down to small, single-purpose senders.

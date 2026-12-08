@@ -1,6 +1,6 @@
 ---
-title: "Gemini API Implicit Caching: Models, Minimum Tokens, Savings"
-description: "How Gemini implicit caching works: on by default for 2.5 and newer models, 2,048 or 4,096-token minimums, cached-token pricing, and how to get more hits."
+title: "Gemini Prompt Caching: Implicit vs Explicit, Cached Input Prices"
+description: "Gemini prompt caching explained: implicit caching is on by default (95% off on Gemini 4), explicit caches cost storage per hour. Prices, minimums, code."
 author: oceanofanything
 date: 2025-05-09
 tags: [gemini-api, implicit-caching, google-ai, token-savings, ai-cost-reduction]
@@ -13,217 +13,192 @@ permalink: /google-gemini-api-implicit-caching/
 twitter_embed: "true"
 ---
 
-## How Google’s Implicit Caching in Gemini API Cuts AI Costs
+Gemini prompt caching comes in two kinds. **Implicit caching** is on by default for every Gemini 2.5 and newer model: when a request starts with the same tokens as a recent one, the repeated part is billed as cached input, 95% cheaper on the Gemini 4 models and up to 90% cheaper on Gemini 3 and 2.5. **Explicit caching** lets you create a cache yourself, with a set lifetime, and pay an hourly storage fee for it. It works on Gemini 3 and 2.5 models only; Gemini 4 is implicit-only.
 
-> **Update (November 30, 2026):** This post covers the May 2025 launch. Here is what Google's docs say now. Implicit caching is enabled by default for all Gemini 2.5 and newer models ([caching docs](https://aistudio.google.com/docs/caching)). The minimum prompt size is 2,048 tokens for Gemini 2.5 Flash and 2.5 Pro, and 4,096 tokens for the Gemini 4 models, Gemini 3.8 Flash, Gemini 3.6 Flash and Gemini 3.1 Pro Preview. Google's [pricing page](https://aistudio.google.com/docs/pricing) lists cached tokens at one-tenth of the normal input price for Gemini 2.5 Pro and 2.5 Flash (for example $0.125 instead of $1.25 per million tokens on 2.5 Pro), and about one-twentieth on the Gemini 4 models, which support implicit caching only. The same page says Gemini 2.5 Pro and 2.5 Flash are deprecated and route to other models from December 1, 2026.
-{: .prompt-info }
+For most apps the answer is simple: put your static context first, let implicit caching do its job, and check the cached token count in the response. Reach for explicit caching only on Gemini 3 when you reuse a big document often enough to beat the storage fee (the math is below).
 
-As AI models grow in size and capability, so too do their operating costs—especially for developers tapping into them via APIs. In response, **Google has introduced a new feature called *implicit caching* in its Gemini API**, promising up to **75% cost savings** on repetitive context. This could be a major breakthrough for developers looking to harness powerful AI without draining their budgets.
+I read Google's [caching docs](https://aistudio.google.com/docs/caching), the [generateContent caching page](https://aistudio.google.com/docs/caching?generate-content=true) and the [pricing page](https://aistudio.google.com/docs/pricing) on December 8, 2026. Prices are as of that date and Google changes them often.
 
-## Table of Contents
+## TL;DR
 
-- [How Google’s Implicit Caching in Gemini API Cuts AI Costs](#how-googles-implicit-caching-in-gemini-api-cuts-ai-costs)
-  - [Table of Contents](#table-of-contents)
-  - [What is Gemini API?](#what-is-gemini-api)
-  - [Understanding API Costs in AI Development](#understanding-api-costs-in-ai-development)
-  - [Traditional Caching vs. Google's Approach](#traditional-caching-vs-googles-approach)
-    - [What is Caching in AI?](#what-is-caching-in-ai)
-    - [Explicit Caching: The Old Way](#explicit-caching-the-old-way)
-  - [Implicit Caching: Google’s Game-Changer](#implicit-caching-googles-game-changer)
-    - [What is Implicit Caching?](#what-is-implicit-caching)
-    - [How It Works](#how-it-works)
-  - [The Big Promise: 75% Cost Savings](#the-big-promise-75-cost-savings)
-  - [Developer Reactions \& Backlash](#developer-reactions--backlash)
-  - [How To Optimize for Implicit Caching](#how-to-optimize-for-implicit-caching)
-  - [Risks and Limitations](#risks-and-limitations)
-  - [Comparing with Other AI Providers](#comparing-with-other-ai-providers)
-  - [Why This Matters for Startups and Indie Developers](#why-this-matters-for-startups-and-indie-developers)
-  - [A Step Towards More Efficient AI](#a-step-towards-more-efficient-ai)
-  - [The Future of API Optimization](#the-future-of-api-optimization)
-  - [Tweet by Logan Kilpatrick](#tweet-by-logan-kilpatrick)
-  - [Conclusion](#conclusion)
-  - [FAQs](#faqs)
+- Implicit caching: automatic, no storage fee, no setup. Minimum prompt of **4,096 tokens** on Gemini 4 and Gemini 3 models, **2,048 tokens** on Gemini 2.5.
+- Cached input discount: **95%** on Gemini 4 (for example $0.15 instead of $3.00 per million tokens on gemini-4-neon), **90%** on Gemini 3.8 Flash and 3.6 Flash.
+- Implicit hits are best effort. Google says caches live "up to 24 hours" in memory, with "no guaranteed retention window or cost savings".
+- Explicit caching: beta, `v1beta` endpoints, Gemini 3 and 2.5 only, default TTL of 1 hour, billed for storage per million tokens per hour.
+- To see whether you hit the cache, read `usage_metadata.cached_content_token_count` (generateContent) or `usage.total_cached_tokens` (Interactions API).
 
----
+## Implicit vs explicit caching at a glance
 
-## What is Gemini API?
+| | Implicit caching | Explicit caching |
+|---|---|---|
+| Setup | None, on by default | You create a cache with `client.caches.create` |
+| Models | Gemini 2.5 and newer, including Gemini 4 | Gemini 3 and Gemini 2.5 only (not Gemini 4) |
+| Minimum prompt | 4,096 tokens (Gemini 4 and 3), 2,048 (Gemini 2.5) | "Varies by model" per the docs |
+| Lifetime | Best effort, up to 24 hours in RAM | TTL you set; 1 hour if you don't |
+| Storage fee | None | Per 1M tokens per hour (see prices) |
+| Guaranteed discount | No | Yes, while the cache exists |
+| API | generateContent and Interactions API | generateContent (`v1beta`) |
 
-Google’s **Gemini API** provides access to its most advanced generative AI models. The most recent additions—**Gemini 2.5 Pro** and **2.5 Flash**—are designed for complex tasks and fast response times, respectively.
+One rule catches people out: "Implicit caching doesn't apply when a request uses an explicit cache." Any extra tokens you send next to an explicit cache are billed at the normal input rate.
 
-- [**Gemini 2.5 Pro**](https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/): High capability, detailed reasoning
-- [**Gemini 2.5 Flash**](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/2-5-flash): Lighter, faster, cost-effective
+## Gemini cached input prices (December 2026)
 
-These models are now enhanced with a feature that could drastically change how developers think about API efficiency.
+Paid tier, standard processing, US dollars per million tokens, from the [pricing page](https://aistudio.google.com/docs/pricing):
 
----
+| Model | Input | Cached input | Discount | Explicit cache storage (per 1M tokens per hour) |
+|---|---|---|---|---|
+| gemini-4-neon | $3.00 | $0.15 | 95% | Implicit only |
+| gemini-4-carbon | $4.00 | $0.20 | 95% | Implicit only |
+| gemini-4-hydrogen | $1.50 | $0.075 | 95% | Implicit only |
+| gemini-3.8-flash | $0.75 | $0.075 | 90% | $0.50 |
+| gemini-3.6-flash | $0.75 | $0.075 | 90% | $0.50 |
+| gemini-3.1-pro-preview (prompts up to 200k) | $2.00 | $0.20 | 90% | $4.50 |
+| gemini-3.1-pro-preview (prompts over 200k) | $4.00 | $0.40 | 90% | $4.50 |
+| gemini-3.1-flash-lite (text, image, video) | $0.25 | $0.025 | 90% | $1.00 |
 
-## Understanding API Costs in AI Development
+Two dated changes to plan for:
 
-Using large language models (LLMs) via an API means paying for **tokens**—chunks of text the model processes. The [more context you send with each request](/posts/ai-agent-runaway-cost-controls-checklist/), the more tokens you use, and the higher the cost.
+- Gemini 3.8 Flash and 3.6 Flash go up on **January 1, 2027**: input to $1.50, cached input to $0.15 and storage to $1.00 per million tokens per hour.
+- gemini-4-argon is deprecated. From **December 15, 2026** requests to it route to Gemini 4 Carbon, which has the same $4.00 / $0.20 pricing.
 
-Developers often reuse similar prompts or input formats, and sending this repetitive context repeatedly becomes **unnecessarily expensive**.
+Gemini 2.5 Pro and 2.5 Flash are no longer on the pricing page. When I checked it on November 30, 2026, it said both were deprecated and route to other models from December 1, 2026, so new projects should start on Gemini 3 or 4.
 
----
+Batch and Flex processing halve the input price and the cached price on most models (for example $0.075 cached on gemini-4-neon in Batch), so a batch job that also hits the cache is the cheapest way to push a large shared context through Gemini.
 
-## Traditional Caching vs. Google's Approach
+## How implicit caching works
 
-### What is Caching in AI?
+Gemini looks at the start of your request. If the first few thousand tokens match a request it processed recently, those tokens come from the cache and are billed at the cached rate. Everything after the first difference is billed normally. That means the order of your prompt decides your bill.
 
-In the AI world, **caching** is a method of storing frequently-used data or outputs to **avoid recalculating them** every time. Many platforms use some form of caching to speed things up and reduce cost.
+Google's docs give these rules for more hits:
 
-### Explicit Caching: The Old Way
+1. **Static content first, changing content last.** On Gemini 4 the order that caches best is: config (including `thinking_level`), then tools, then the system instruction, then the conversation history and the new user input.
+2. **Don't change `thinking_level` mid-session.** The docs say it "invalidates 100% of your cache".
+3. **Keep tool lists stable.** Adding, removing or reordering tools invalidates the system instruction and the whole history after it.
+4. **No timestamps, UUIDs or session IDs in the system instruction.** One changing character near the top kills every hit after it.
+5. **Make JSON deterministic.** Sort keys and keep arrays of files in the same order on every call.
+6. **Send similar requests close together.** Retention is best effort, so a burst of requests shares a cache better than the same requests spread over a day.
 
-Google previously offered [**explicit prompt caching**](https://developers.googleblog.com/en/gemini-2-5-models-now-support-implicit-caching/), where developers could manually define the prompts that should be reused.
+Gemini 4 has one more rule that matters for chat apps: each request recomputes the last 2,050 tokens at the standard rate. A short follow-up message in a long chat still pays full price for that trailing window, so very short turns save less than you'd expect.
 
-But there were major issues:
+## Check whether a request hit the cache
 
-- **Manual configuration** required time and foresight
-- Developers often **misjudged what to cache**
-- Resulted in **unexpectedly high API bills**, especially with [Gemini 2.5 Pro](https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/)
-- Community backlash grew over poor caching performance
+With the `google-genai` Python SDK and generateContent:
 
----
+```python
+from google import genai
 
-## Implicit Caching: Google’s Game-Changer
+client = genai.Client()
 
-### What is Implicit Caching?
+# The long, unchanging context goes first; the question goes last.
+with open("handbook.txt") as f:
+    handbook = f.read()
 
-[**Implicit caching**](https://developers.googleblog.com/en/gemini-2-5-models-now-support-implicit-caching/) is automatic. You don’t need to do anything—Google’s system detects when a new API request is similar to a previous one and reuses the cached data to reduce compute and cost.
+for question in ["What is the refund window?", "Who approves travel?"]:
+    response = client.models.generate_content(
+        model="gemini-3.8-flash",
+        contents=[handbook, question],
+    )
+    usage = response.usage_metadata
+    print(usage.prompt_token_count, usage.cached_content_token_count)
+```
 
-### How It Works
+The first call should show no cached tokens. If the handbook is over 4,096 tokens, the second call should show most of the prompt as cached. In JavaScript and REST the fields are `usageMetadata.promptTokenCount` and `usageMetadata.cachedContentTokenCount`. In the newer Interactions API, read `usage.total_cached_tokens` and `usage.total_input_tokens`. Google suggests tracking cached tokens divided by input tokens as your hit rate.
 
-- If your request **shares a common prefix** with a previous request, it's **eligible for a cache hit**
-- Minimum token count ([current docs](https://aistudio.google.com/docs/caching)):
+## How explicit caching works
 
-  - **2,048 tokens** for Gemini 2.5 Flash and Gemini 2.5 Pro (at launch, 2.5 Flash needed only 1,024)
-  - **4,096 tokens** for the Gemini 4 models, Gemini 3.8 Flash, Gemini 3.6 Flash and Gemini 3.1 Pro Preview
-- If a cache hit occurs, **you get a discount automatically**
+Explicit caching is still marked beta, so you call it through `v1beta`. You upload or pass the content once, get a cache name back, and reference that name in later requests. This example follows the docs' own:
 
-> *"We will dynamically pass cost savings back to you,"* says Google.
+```python
+from google import genai
+from google.genai import types
 
----
+client = genai.Client(http_options={"api_version": "v1beta"})
+model_name = "gemini-3.8-flash"
 
-## The Big Promise: 75% Cost Savings
+with open("handbook.txt") as f:
+    handbook = f.read()
 
-At launch, Google said implicit cache hits got a **75% discount** on the cached tokens ([Google Developers Blog](https://developers.googleblog.com/en/gemini-2-5-models-now-support-implicit-caching/)). Current pricing is lower still: cached tokens on Gemini 2.5 cost one-tenth of the normal input price, and about one-twentieth on Gemini 4 ([pricing](https://aistudio.google.com/docs/pricing)). That's huge for developers, especially those running production apps or high-frequency queries.
+cache = client.caches.create(
+    model=model_name,
+    config=types.CreateCachedContentConfig(
+        display_name="company-handbook",
+        system_instruction="Answer questions using the company handbook.",
+        contents=[handbook],
+        ttl="3600s",
+    ),
+)
 
-But this time around, devs are watching closely.
+response = client.models.generate_content(
+    model=model_name,
+    contents="What is the refund window?",
+    config=types.GenerateContentConfig(cached_content=cache.name),
+)
+print(response.usage_metadata)
+```
 
----
+What else the docs say about explicit caches:
 
-## Developer Reactions & Backlash
+- **TTL:** one hour by default. Set `ttl` as seconds ("300s") or set `expire_time`. There are "no minimum or maximum bounds".
+- **Update or delete:** `client.caches.update(name=..., config=types.UpdateCachedContentConfig(ttl="300s"))` changes only the TTL or expiry. `client.caches.delete(cache.name)` removes it. `client.caches.list()` lists them.
+- **No read-back:** you can see a cache's metadata (model, display name, token count, expiry) but not its content.
+- **OpenAI library:** explicit caches also work through Gemini's OpenAI-compatible endpoint, passed in `extra_body`.
 
-When **explicit caching** launched, many developers reported **shockingly high bills**, prompting widespread complaints. The issue got so heated that the **Gemini team issued an apology** and promised to revise its caching systems.
+### When explicit caching pays off
 
-Implicit caching is seen as a **direct response to those frustrations**—an attempt to regain developer trust by making savings **automatic and frictionless**.
+Take 1 million cached tokens on Gemini 3.8 Flash at December 2026 prices. Storage costs $0.50 per hour. Each request that reads the cache instead of resending the tokens saves $0.75 minus $0.075, which is $0.675. So an explicit cache beats sending the tokens uncached once you use it about once an hour or more.
 
----
+The real comparison, though, is with implicit caching, which gives the same 90% discount with no storage fee whenever it hits. Explicit caching earns its fee only when implicit hits are unreliable for you: requests spread far apart, many different users sharing one big document, or a budget where you need the discount guaranteed rather than likely. On Gemini 4 the question doesn't come up, because only implicit caching exists.
 
-## How To Optimize for Implicit Caching
+## Limits and gotchas
 
-Want to make sure you're benefiting? Here are the **best practices**:
+- **No guarantee on implicit hits.** Google calls implicit caching "opportunistic". Keep-alive or priming requests "do not guarantee" retention either.
+- **You can't turn implicit caching off,** and you don't need to: there is no extra charge for it.
+- **Small prompts never cache.** Under 4,096 tokens on Gemini 3 and 4 (2,048 on 2.5), every token is billed at the full rate.
+- **Explicit caches cost money while idle.** Set a TTL that matches how long you really need the cache, or delete it when the job ends.
+- **Mixing doesn't stack.** A request that uses an explicit cache gets no implicit discount on the rest of its tokens.
 
-- Place **repetitive context** at the **start** of your prompt
-- Append **dynamic data** (like user input or unique variables) at the **end**
-- Ensure the prompt **meets the token threshold** (2,048 or 4,096, depending on the model)
+Caching is one of the cheapest ways to cut an LLM bill, but a long context still costs money every turn. Our [AI agent runaway cost controls checklist](/posts/ai-agent-runaway-cost-controls-checklist/) covers the other guards, such as spend caps and context limits.
 
-This structure increases your chances of a **cache hit**, which leads to **lower costs**.
+## How Gemini compares with other providers
 
----
+Automatic caching is now standard. OpenAI applies prompt caching by default on supported models ([OpenAI docs](https://developers.openai.com/api/docs/guides/prompt-caching)), and Moonshot bills [cached input on Kimi K3 at about 90% less](/posts/kimi-k3-kimi-code-cli-vs-claude-code/). What differs is the discount, the minimum prompt size and how long caches live, so compare them for your own prompt sizes rather than on headline percentages. Gemini 4's 95% cached discount is at the generous end.
 
-## Risks and Limitations
+## Launch history
 
-Like all good things, implicit caching comes with caveats:
-
-- **No third-party verification** of cost savings (yet)
-- **No guarantees** on what counts as a cache hit
-- May **not suit dynamic apps** with highly variable input
-- Google recommends developers **trust** the system, which some may be hesitant to do after past issues
-
----
-
-## Comparing with Other AI Providers
-
-Gemini is not alone here. **OpenAI** also enables prompt caching by default on supported models ([OpenAI docs](https://developers.openai.com/api/docs/guides/prompt-caching)), so automatic caching is now a common feature rather than a unique Gemini advantage. What differs is the discount and the minimum prompt size, so compare current pricing pages for your workload. Moonshot does the same for Kimi K3, where [cached input tokens cost about 90 percent less](/posts/kimi-k3-kimi-code-cli-vs-claude-code/).
-
----
-
-## Why This Matters for Startups and Indie Developers
-
-For [smaller teams and solo developers](/posts/best-free-ai-coding-tools-2026-solo-developers/), API costs can be a **barrier to entry**. Implicit caching may:
-
-- **Lower financial risks**
-- Enable **more experimentation**
-- Allow **more features at lower cost**
-
-It could also drive **adoption of Gemini models**, especially the lightweight **2.5 Flash**.
-
----
-
-## A Step Towards More Efficient AI
-
-There’s another win here: **environmental impact**. Reducing repeated computations lowers **energy usage**—making large-scale AI just a little more sustainable.
-
----
-
-## The Future of API Optimization
-
-Google’s implicit caching may start a trend. We could soon see:
-
-- **Standardized auto-caching** in all major AI APIs
-- **Smart prompt reusability** features in developer tools
-- **Token-efficient model architectures** emerging
-
-If it works well, this feature may become a **baseline expectation** across the industry.
-
----
-
-## Tweet by Logan Kilpatrick
-
-Logan Kilpatrick, a prominent figure in the AI community, shared his thoughts on the new feature:
+Google [launched implicit caching in May 2025](https://developers.googleblog.com/en/gemini-2-5-models-now-support-implicit-caching/) for Gemini 2.5 Pro and 2.5 Flash, with a 75% discount on cache hits and minimums of 1,024 tokens (2.5 Flash) and 2,048 tokens (2.5 Pro). Explicit caching existed before that, and developers had complained about surprise bills from it, so automatic caching was partly an answer to that feedback. Logan Kilpatrick announced the launch on X:
 
 {% raw %}
 <div id="tweet-container" data-tweet-id="1920834573610393637"></div>
 {% endraw %}
 
----
+Since then the discount has grown (90% on Gemini 3, 95% on Gemini 4) and the minimum has risen to 4,096 tokens on newer models.
 
-## Conclusion
+## FAQ
 
-Google’s **implicit caching** system, now on by default for Gemini 2.5 and newer models, is a bold step toward **automatic, cost-effective AI usage**. It reduces manual work, offers major savings, and—if it lives up to the promise—might just redefine how developers interact with LLMs.
+### What is Gemini prompt caching?
 
-But as always: the real test is in the hands of early adopters.
+It is Gemini's way of billing repeated prompt tokens at a lower rate. Implicit caching does it automatically when a request shares its opening tokens with a recent one. Explicit caching lets you store content yourself and reference it by name.
 
----
+### How much does cached input cost on Gemini?
 
-## FAQs
+As of December 8, 2026: $0.15 per million tokens on gemini-4-neon (input $3.00), $0.075 on gemini-4-hydrogen and gemini-3.8-flash, $0.20 on gemini-3.1-pro-preview for prompts up to 200k tokens. That is 95% off on Gemini 4 and 90% off on Gemini 3.
 
-**1. What is implicit caching in Gemini API?**
-It’s an automatic system that reuses repeated context in API requests to reduce compute and cost.
+### Is implicit caching enabled by default?
 
-**2. How much can I save using it?**
-At launch, Google quoted a 75% discount on cached tokens. Current pricing bills cached tokens at about one-tenth of the input price on Gemini 2.5 and about one-twentieth on Gemini 4.
+Yes. Google's docs say it "is enabled by default on all Gemini 2.5 and newer models", with no setting needed and no storage fee.
 
-**3. Is it enabled by default?**
-Yes, for all Gemini 2.5 and newer models.
+### Does Gemini 4 support explicit caching?
 
-**4. Does it work on all Gemini models?**
-It works on Gemini 2.5 and newer models, including the Gemini 3.x and Gemini 4 families. Google's docs list it for 2.5 and newer only.
+No. The docs say "Explicit caching is not supported for Gemini 4 models". Gemini 4 uses implicit caching only.
 
-**5. How do I know if my request hit the cache?**
-Check the response's usage metadata. In the generateContent API, `cached_content_token_count` shows how many tokens came from the cache. In the newer Interactions API, the field is `usage.total_cached_tokens`.
+### What is the minimum token count for Gemini caching?
 
-**6. Can I disable implicit caching?**
-As of now, no settings are provided to disable it.
+4,096 input tokens on Gemini 4 and Gemini 3 models and 2,048 on Gemini 2.5 for implicit caching. For explicit caching the docs only say the minimum "varies by model".
 
-**7. What’s the difference between implicit and explicit caching?**
-Implicit is automatic; explicit required manual configuration.
+### How long does a Gemini cache last?
 
-**8. Will Google expand caching support to other models?**
-It already has. Implicit caching now covers every Gemini model from 2.5 onward.
+Implicit caches are best effort, up to 24 hours in memory, with no guarantee. Explicit caches last for the TTL you set, one hour by default.
 
-**9. Is the cost saving really guaranteed?**
-Not guaranteed—depends on prompt structure and cache hits.
+### How do I know if my Gemini request used the cache?
 
-**10. How do tokens relate to caching?**
-Your prompt needs to meet the minimum token count (2,048 or 4,096, depending on the model) to qualify for caching.
+Read `cached_content_token_count` in the response's `usage_metadata` (Python, generateContent), `cachedContentTokenCount` in JavaScript and REST, or `usage.total_cached_tokens` in the Interactions API. Zero means no hit.
