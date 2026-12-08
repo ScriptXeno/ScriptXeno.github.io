@@ -1,6 +1,7 @@
 ---
 title: "Best Open-Source Bulk Email Senders on GitHub (Free, Self-Hosted)"
-description: "Compare free, self-hosted bulk email senders from GitHub: listmonk, phpList, Mautic, BillionMail, Keila and PHP options, with licenses, stars and setup effort."
+seo_title: "Free Bulk Email Sender Software: Best Open-Source Tools (2026)"
+description: "The best free bulk email sender software is open source. Compare listmonk, phpList, Mautic, BillionMail and Keila from GitHub: stars, licenses, setup effort."
 author: oceanofanything
 date: 2025-11-30
 categories: [Technology, news, Email Marketing]
@@ -23,7 +24,7 @@ The short answer, as of December 2026:
 
 * **Newsletters and mailing lists, sent fast from a small server:** [listmonk](https://github.com/knadh/listmonk). It's one Go binary plus PostgreSQL, has the largest following of any tool here (about 24,550 GitHub stars), and sends through whatever SMTP relay you give it.
 * **You only have PHP hosting:** [phpList](https://github.com/phpList/phplist3) if you want free and open source, or Sendy (a $69 one-time license, sends through Amazon SES) if you'd rather pay once for something simpler.
-* **Marketing automation, not just newsletters** (segments, drip campaigns, lead scoring): [Mautic](https://github.com/mautic/mautic).
+* **Marketing automation, not just newsletters** (segments, drip campaigns, lead scoring): [Mautic](https://github.com/mautic/mautic). For a side-by-side of the full marketing suites, see our [open-source email marketing software comparison](/posts/open-source-email-marketing-software/).
 * **You want the mail server and the campaign tool in one stack:** BillionMail. Our [BillionMail self-hosting guide](/posts/self-host-billionmail-bulk-email-guide/) walks through the install, DNS records and domain warm-up.
 * **A one-off send to a small list:** one of the small Laravel or Flask projects covered below.
 
