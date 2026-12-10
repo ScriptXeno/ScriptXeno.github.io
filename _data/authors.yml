@@ -43,3 +43,7 @@ dikzma:
 # Guest author (Dec 2026), free editorial contribution: plain-text byline, YATools linked once, nofollow, in the author note.
 yasir:
   name: Yasir Abbas
+
+# Guest author (Jan 2027), free editorial contribution: plain-text byline, HaatBot linked once, nofollow, in the author note.
+tarek:
+  name: MD Tarek
