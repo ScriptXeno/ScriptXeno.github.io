@@ -15,3 +15,4 @@
 - 2026-12-07: tools/test.sh fails locally at htmlproofer (Windows has no libcurl.dll for typhoeus). Local check instead: build, then a Python scan of _site hrefs starting with "/" against files on disk; CI's htmlproofer still runs on deploy.
 - 2026-12-07: GSC kept "Couldn't fetch" on a valid sitemap.xml (200, application/xml, parses) for a week; it's a GSC queue state, not a file problem. Resubmitted plus a ?v=2 variant; don't keep changing the file.
 - 2026-12-12: triggering the Pages workflow with the SCRIPTXENO token (gh workflow run) fails with 403 (token lacks actions:write). GitHub's scheduled cron also fired only ~2x/day, so a 09:00 post missed its day. Instead: push an empty '[skip-lastmod]' commit to deploy.
+- 2026-12-12: appending a line to a missing repo-root robots.txt nearly created a one-line file that would override the live robots.txt; the real source is assets/robots.txt (permalink /robots.txt). Check git ls-files before editing site files.
