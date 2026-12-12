@@ -1,16 +1,24 @@
 ---
 title: "Test the first visit, not just the demo: a browser storage checklist for coding agents"
+seo_title: "Test the First Visit: Browser Storage Checks for Coding Agents"
 description: "A reproducible Playwright lab shows how a populated browser hides a first-visit crash, and how to test empty, returning and unreadable saved state separately."
 author: zuchhuang
 guest: true
 date: 2027-01-03 09:00:00 +0530
 categories: [AI Agents, Developer Platforms]
-tags: [ai agents, browser automation, developer-tools, debugging]
+tags: [ai agents, browser automation, developer-tools, debugging, playwright, testing, localstorage]
+image:
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-03-test-first-visit-browser-storage-images@main/2027-01-03-test-first-visit-browser-storage.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-03-test-first-visit-browser-storage-images@main/thumb-800w.webp
+  alt: "Five Playwright test cases for browser storage: returning visitor, first visit with the old code failing, first visit fixed, malformed JSON and old schema"
+  lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 
 When a coding agent implements a feature and then opens it in the same browser it has been using all afternoon, it's easy to mistake a successful demo for a successful first visit. The browser might already have the one piece of data that makes a broken initialization function work. A new user has no such data. The bug does not require a slow network, a failed deployment, or a complicated framework. It can come from a single call to `localStorage.getItem()`.
 
 Here is a small, deliberately broken task-list app and a set of browser checks that expose that difference. I ran all five cases on December 11, 2026 with Playwright 1.65.2 against local Chrome 158.0.8127.108 and separately against a dedicated remote Chrome 158.0.8127.88. Both runs returned the same assertions and visible messages. This is a controlled synthetic experiment, not a report of a customer incident or a browser-provider performance comparison. You can run the entire exercise on your own computer.
+
+> *Guest post by Zuch Huang, who works on Cloudbrowser. ScriptXeno read through the test script and edited for house style.*
 
 ## One successful demo tells you less than you think
 
