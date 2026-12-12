@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /sitemap.txt
+sitemap: false
+---
+{{ site.url }}/
+{% for p in site.tabs %}{% unless p.sitemap == false %}{{ p.url | absolute_url }}
+{% endunless %}{% endfor %}{% for post in site.posts %}{% unless post.sitemap == false %}{{ post.url | absolute_url }}
+{% endunless %}{% endfor %}

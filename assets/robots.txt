@@ -22,3 +22,4 @@ Allow: /*.jpeg$
 Allow: /*.gif$
 
 Sitemap: https://scriptxeno.github.io/sitemap.xml
+Sitemap: https://scriptxeno.github.io/sitemap.txt
