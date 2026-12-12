@@ -1,53 +1,51 @@
-# Cover for _posts/2027-01-01-bangla-sales-agent-facebook-messenger.md: a thermal-printed courier waybill.
+# Cover for _posts/2027-01-01-bangla-sales-agent-facebook-messenger.md: Dhaka rickshaw-art signboard.
+# Reference direction (Dec 12 2026, Pinterest 'rickshaw art graphic design poster modern'): hand-painted Bangla
+# lettering with offset shadow, folk bunting border, petal medallion, bottle green + red + marigold.
 # Run from tools/covers: python cover_bnagent.py  (writes out2/bangla-sales-agent-facebook-messenger*.webp)
 from covers import page, render
 
 def bnagent():
-    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700'
-             '&family=Hind+Siliguri:wght@500;600;700&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500&display=block">')
+    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Galada&family=Anton'
+             '&family=Hind+Siliguri:wght@600;700&family=Work+Sans:wght@500;600&display=block">')
     css = """
-:root{--paper:oklch(93% .03 75);--slip:oklch(98.5% .004 90);--ink:oklch(22% .02 260);--muted:oklch(47% .02 260);
- --green:oklch(52% .13 155);--red:oklch(55% .19 28);--rule:oklch(80% .01 260);
- --display:"Fraunces",Georgia,serif;--bn:"Hind Siliguri",sans-serif;--mono:"Space Mono",monospace;--body:"Work Sans",sans-serif}
-body{color:var(--ink);font-family:var(--body)}
-h1{position:absolute;left:58px;top:64px;width:560px;font:700 60px/1.06 var(--display);letter-spacing:-.015em}
-h1 .bn{font:700 64px/1 var(--bn);color:var(--green)}
-.sub{position:absolute;left:62px;top:236px;width:520px;font:400 23px/1.4 var(--body);color:var(--muted)}
-.steps{position:absolute;left:62px;bottom:60px;display:flex;gap:10px;font:500 16px var(--body)}
-.steps span{border:1.5px solid var(--ink);border-radius:3px;padding:7px 11px}
-.steps span:last-child{background:var(--ink);color:var(--slip)}
-.slip{position:absolute;left:676px;top:-6px;width:452px;height:612px;background:var(--slip);transform:rotate(2.2deg);
- box-shadow:5px 7px 0 oklch(84% .03 75);padding:34px 34px 0;font-family:var(--mono)}
-.slip::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:12px;
- background:radial-gradient(circle at 8px 0,transparent 7px,var(--slip) 7.5px) 0 0/16px 12px repeat-x}
-.co{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px dashed var(--ink);padding-bottom:12px;font:700 21px var(--mono)}
-.co small{font:400 14px var(--mono);color:var(--muted)}
-.f{display:grid;grid-template-columns:118px 1fr;gap:6px;padding:10px 0;border-bottom:1px dashed var(--rule);font:400 15px/1.35 var(--mono)}
-.f b{font-weight:400;color:var(--muted)}
-.f .bn{font:600 22px/1.2 var(--bn)}
-.cod{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:2px dashed var(--ink)}
-.cod span{font:400 15px var(--mono);color:var(--muted)}
-.cod strong{font:700 34px var(--mono)}
-.bar{margin-top:20px;height:84px;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 5px,var(--ink) 5px 6px,transparent 6px 9px,var(--ink) 9px 13px,transparent 13px 15px,var(--ink) 15px 16px,transparent 16px 21px)}
-.trk{margin-top:8px;text-align:center;font:700 18px var(--mono);letter-spacing:.12em}
-.stamp{position:absolute;right:26px;top:392px;border:3px solid var(--red);color:var(--red);font:700 20px var(--mono);
- padding:6px 12px;transform:rotate(-9deg);border-radius:4px;background:var(--slip)}
+:root{--paper:oklch(36% .085 162);--green:oklch(36% .085 162);--deep:oklch(27% .06 165);--red:oklch(56% .21 27);
+ --gold:oklch(84% .16 85);--pink:oklch(66% .2 355);--cream:oklch(96% .03 90);--ink:oklch(20% .03 160)}
+body{background:var(--green);color:var(--cream);font-family:"Work Sans",sans-serif}
+.bunt{position:absolute;left:0;right:0;height:34px;
+ background:conic-gradient(from 135deg at 50% 0,var(--red) 0 90deg,transparent 0) 0 0/34px 34px repeat-x,
+ conic-gradient(from 135deg at 50% 0,var(--gold) 0 90deg,transparent 0) 17px 0/34px 34px repeat-x}
+.bunt.t{top:0}.bunt.b{bottom:0;transform:scaleY(-1)}
+.rule{position:absolute;left:0;right:0;height:6px;background:var(--pink)}
+.rule.t{top:34px}.rule.b{bottom:34px}
+.bn{position:absolute;left:62px;top:84px;font:400 168px/1 "Galada",cursive;color:var(--gold);
+ text-shadow:7px 7px 0 var(--red),14px 14px 0 var(--deep)}
+h1{position:absolute;left:66px;top:296px;width:640px;font:400 54px/1.04 "Anton",sans-serif;color:var(--cream)}
+h1 span{color:var(--gold)}
+.chain{position:absolute;left:66px;bottom:72px;display:flex;align-items:center;gap:12px;font:600 19px "Work Sans"}
+.chain i{font-style:normal;color:var(--gold);font-size:22px}
+.chain b{font-weight:600;background:var(--cream);color:var(--ink);padding:7px 13px;border-radius:999px}
+.med{position:absolute;left:780px;top:96px;width:380px;height:380px;border-radius:50%;
+ background:repeating-conic-gradient(var(--red) 0 15deg,var(--pink) 15deg 30deg)}
+.med::before{content:"";position:absolute;inset:26px;border-radius:50%;background:var(--gold)}
+.med::after{content:"";position:absolute;inset:44px;border-radius:50%;background:var(--deep);border:5px dotted var(--gold)}
+.bub{position:absolute;left:850px;top:160px;width:240px;padding:22px 24px 20px;background:var(--cream);color:var(--ink);
+ border-radius:26px 26px 26px 6px;z-index:2;box-shadow:6px 6px 0 var(--red)}
+.bub .q{font:700 30px/1.15 "Hind Siliguri";}
+.bub .a{margin-top:10px;font:600 17px/1.35 "Work Sans";color:oklch(40% .03 160)}
+.bub .p{margin-top:12px;display:flex;justify-content:space-between;align-items:baseline;border-top:2px dashed oklch(70% .03 160);padding-top:10px}
+.bub .p span{font:600 15px "Work Sans"}
+.bub .p strong{font:400 34px "Anton";color:var(--red)}
+.tag{position:absolute;left:930px;top:420px;z-index:3;background:var(--red);color:var(--cream);font:400 26px "Anton";
+ padding:6px 18px;transform:rotate(-6deg);box-shadow:4px 4px 0 var(--deep)}
 """
-    body = """<h1>From <span class="bn">“দাম কত?”</span> to a booked parcel</h1>
-<div class="sub">A Facebook Messenger sales agent in Node.js: comment-to-DM, Banglish replies, voice notes and courier booking.</div>
-<div class="steps"><span>comment</span><span>private reply</span><span>order</span><span>courier API</span></div>
-<div class="slip">
- <div class="co">CONSIGNMENT<small>COD · Dhaka</small></div>
- <div class="f"><b>comment</b><span class="bn">দাম কত? XL hobe?</span></div>
- <div class="f"><b>intent</b><span>price, size</span></div>
- <div class="f"><b>source</b><span>voice note, 0:42</span></div>
- <div class="f"><b>phone</b><span>01X-XXXX-XXXX ✓</span></div>
- <div class="f"><b>history</b><span>delivered 9 / returned 0</span></div>
- <div class="cod"><span>collect</span><strong>৳1,250</strong></div>
- <div class="bar"></div>
- <div class="trk">TRACKING · SAMPLE-0001</div>
- <div class="stamp">BOOKED</div>
-</div>"""
+    body = """<div class="bunt t"></div><div class="rule t"></div><div class="rule b"></div><div class="bunt b"></div>
+<div class="bn">দাম কত?</div>
+<h1>A Bangla sales agent that <span>sells inside Messenger</span></h1>
+<div class="chain"><b>comment</b><i>→</i><b>private reply</b><i>→</i><b>voice note</b><i>→</i><b>courier booked</b></div>
+<div class="med"></div>
+<div class="bub"><div class="q">XL hobe, ভাইয়া?</div><div class="a">Yes, XL in stock. Delivery inside Dhaka tomorrow.</div>
+<div class="p"><span>COD</span><strong>৳1,250</strong></div></div>
+<div class="tag">BOOKED</div>"""
     return page(fonts, css, body)
 
 if __name__ == '__main__':
