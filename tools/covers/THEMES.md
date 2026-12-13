@@ -26,3 +26,4 @@ colour); never copy a pin or someone else's artwork. Build in HTML/CSS with `cov
 | best-email-client-for-linux | Periodic-table wall chart | in-house |
 | bangla-sales-agent-facebook-messenger (Jan 1) | Dhaka rickshaw-art signboard: Galada hand-painted Bangla, folk bunting, petal medallion | Pinterest 'rickshaw art graphic design poster modern', 2026-12-12 |
 | test-first-visit-browser-storage (Jan 3) | Conceptual magazine cover: two storage jars on a coral field, heavy Archivo | Pinterest 'MIT Technology Review cover illustration minimal', 2026-12-12 |
+| n8n-workflows-small-business (Jan 5) | Carbonless triplicate order pad: pink, canary and white NCR slips fanned on a green desk, red serial numbers, typed fields, Approved stamp | printers' carbonless form listings (white/canary/pink sets), 2026-12-13 |
