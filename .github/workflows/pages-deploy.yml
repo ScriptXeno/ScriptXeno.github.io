@@ -79,7 +79,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
       - name: Checkout (for IndexNow)
-        if: github.event_name == 'schedule'
+        if: github.event_name != 'push'
         uses: actions/checkout@v4
         with:
           sparse-checkout: _posts
@@ -89,7 +89,7 @@ jobs:
       # makes sure a post is pinged whichever run publishes it. Re-pinging the same URL is harmless.
       # The key is public by design (it sits at the site root).
       - name: IndexNow ping for posts published in the last 26 hours
-        if: github.event_name == 'schedule'
+        if: github.event_name != 'push'
         run: |
           python3 - <<'PY'
           import datetime, glob, json, os, re, urllib.request
