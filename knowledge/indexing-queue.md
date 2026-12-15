@@ -3,18 +3,18 @@
 Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Request ~10 a day in Search Console (quota is per Google account, shared with The CBD Blog, resets ~13:30 IST). Tick each one when requested. Re-inspect weekly with the claude-seo gsc_inspect.py batch.
 
 ## The CBD Blog (first)
-- [ ] https://thecbdblog.blogspot.com/
-- [ ] https://thecbdblog.blogspot.com/2026/12/us-hemp-rules-cbd-thc-cap.html
-- [ ] https://thecbdblog.blogspot.com/2026/12/is-cbd-legal-in-uk.html
+- [x] https://thecbdblog.blogspot.com/ (requested 2026-12-15)
+- [x] https://thecbdblog.blogspot.com/2026/12/us-hemp-rules-cbd-thc-cap.html (requested 2026-12-15)
+- [x] https://thecbdblog.blogspot.com/2026/12/is-cbd-legal-in-uk.html (requested 2026-12-15)
 
 ## ScriptXeno (traffic order, then the rest)
-- [ ] https://scriptxeno.github.io/posts/best-trending-github-repositories-2026/
-- [ ] https://scriptxeno.github.io/posts/claude-code-unlimited-opencode-zen/
-- [ ] https://scriptxeno.github.io/posts/best-free-ai-coding-tools-2026-solo-developers/
-- [ ] https://scriptxeno.github.io/posts/all-about-gitingest/
-- [ ] https://scriptxeno.github.io/posts/best-email-scraper-projects-github/
-- [ ] https://scriptxeno.github.io/posts/self-hosted-ai-assistant/
-- [ ] https://scriptxeno.github.io/posts/best-mcp-servers-claude-code/
+- [x] https://scriptxeno.github.io/posts/best-trending-github-repositories-2026/ (requested 2026-12-15)
+- [x] https://scriptxeno.github.io/posts/claude-code-unlimited-opencode-zen/ (requested 2026-12-15)
+- [x] https://scriptxeno.github.io/posts/best-free-ai-coding-tools-2026-solo-developers/ (requested 2026-12-15)
+- [x] https://scriptxeno.github.io/posts/all-about-gitingest/ (requested 2026-12-15)
+- [x] https://scriptxeno.github.io/posts/best-email-scraper-projects-github/ (requested 2026-12-15)
+- [x] https://scriptxeno.github.io/posts/self-hosted-ai-assistant/ (requested 2026-12-15)
+- [x] https://scriptxeno.github.io/posts/best-mcp-servers-claude-code/ (requested 2026-12-15)
 - [ ] https://scriptxeno.github.io/posts/claude-code-skills-guide/
 - [ ] https://scriptxeno.github.io/posts/trending-github-repos-fall-2026/
 - [ ] https://scriptxeno.github.io/posts/claude-code-hooks-examples/
