@@ -6,7 +6,7 @@ date: 2025-05-05 10:00:00
 categories: [tools, productivity]
 tags: [text-to-handwriting, handwriting-generator, handwriting-pdf, assignment-helper, study-tools, student-productivity, writing-simulation, online-tools]
 image:
-  path: https://oceanofanything.github.io/text-to-handwriting/images/text-to-handwriting.webp
+  path: https://cdn.jsdelivr.net/gh/oceanofanything/text-to-handwriting@main/images/text-to-handwriting.webp
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
   alt: "Text to Handwriting Tool"
 noindex: true

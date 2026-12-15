@@ -6,7 +6,7 @@ date: 2025-05-02
 categories: [automation, email-scraping]
 tags: [email-scraper, automation, python, web-crawler, marketing, data-collection, lead-generation, mailgrab, email-harvesting, contact-extraction]
 image:
-  path: https://oceanofanything.github.io/MailGrab/MailGrab.png
+  path: https://cdn.jsdelivr.net/gh/oceanofanything/MailGrab@main/MailGrab.png
   alt: MailGrab Email Scraper Banner
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: email-outreach

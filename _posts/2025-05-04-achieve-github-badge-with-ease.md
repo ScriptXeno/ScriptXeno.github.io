@@ -6,7 +6,7 @@ date: 2025-05-04 10:00:00
 categories: [automation, github]
 tags: [github-badges, open-source, automation, pull-request, pull-shark, pair-extraordinaire, github-actions, productivity, developer-tools]
 image:
-  path: https://oceanofanything.github.io/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease.png
+  path: https://cdn.jsdelivr.net/gh/oceanofanything/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease@main/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease.png
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
   alt: "GitHub Badges"
 hub: github-projects

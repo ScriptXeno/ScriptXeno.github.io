@@ -6,7 +6,7 @@ date: 2025-05-18
 categories: [AI, AI Tools, Content Writing, news]
 tags: [AI content rewriting, SEO tools, content optimization, Chirpy markdown, OpenAI API, plagiarism free articles, AI for bloggers, Python CLI tools, content creation automation, SEO article writer, blog optimization tool, AI detection evasion, human readable content, interactive CLI AI tools]
 image:
-  path: https://oceanofanything.github.io/ai-human-like-article-rewriter/images/ai-human-like-article-rewriter.webp
+  path: https://cdn.jsdelivr.net/gh/oceanofanything/ai-human-like-article-rewriter@main/images/ai-human-like-article-rewriter.webp
   alt: AI Human-Like Article Rewriter Banner
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 noindex: true

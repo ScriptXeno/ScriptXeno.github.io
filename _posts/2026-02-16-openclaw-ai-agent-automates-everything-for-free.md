@@ -6,7 +6,7 @@ date: 2026-02-16
 categories: [Artificial Intelligence, LLMs, news]
 tags: [OpenClaw, agentic ai, ai agents, autonomous ai agents, automation, browser automation, AI safety, cybersecurity, open-source, PicoClaw]
 image:
-  path: https://oceanofanything.github.io/scriptxeno-images-2-17-26/2026-02-16-openclaw-ai-agent-automates-everything-for-free.webp
+  path: https://cdn.jsdelivr.net/gh/oceanofanything/scriptxeno-images-2-17-26@main/2026-02-16-openclaw-ai-agent-automates-everything-for-free.webp
   alt: OpenClaw AI - The Autonomous AI That *Actually Does Things
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects

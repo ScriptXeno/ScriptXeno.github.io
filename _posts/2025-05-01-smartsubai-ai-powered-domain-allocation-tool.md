@@ -7,7 +7,7 @@ parmalink: /smartsubai-ai-powered-domain-allocation-tool/
 categories: [cybersecurity, subdomain-enumeration]
 tags: [subdomain, enumeration, recon, dns, ai, cohere, risk-assessment, penetration-testing, bug-bounty, cybersecurity, hacking, ethical-hacking, reconnaissance, automation, dns-records]
 image:
-  path: https://oceanofanything.github.io/SmartSubAI/docs/images/SMARTSUBAI.png
+  path: https://cdn.jsdelivr.net/gh/oceanofanything/SmartSubAI@main/docs/images/SMARTSUBAI.png
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
   alt: SmartSubAI
 noindex: true
