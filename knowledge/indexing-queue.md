@@ -6,6 +6,7 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Reque
 - [x] https://thecbdblog.blogspot.com/ (requested 2026-12-15)
 - [x] https://thecbdblog.blogspot.com/2026/12/us-hemp-rules-cbd-thc-cap.html (requested 2026-12-15)
 - [x] https://thecbdblog.blogspot.com/2026/12/is-cbd-legal-in-uk.html (requested 2026-12-15)
+- [ ] https://thecbdblog.blogspot.com/2026/12/does-cbd-help-anxiety.html
 
 ## ScriptXeno (traffic order, then the rest)
 - [x] https://scriptxeno.github.io/posts/best-trending-github-repositories-2026/ (requested 2026-12-15)

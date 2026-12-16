@@ -19,3 +19,4 @@
 - 2026-12-06 (owner, chat): approved Dikzma's free guest post 'Turn PDFs and Spreadsheets into Agent-Ready Markdown with MarkItDown' for Dec 22 (byline plain text, blog link nofollow in the author note) after a PDF preview.
 - 2026-12-07 (owner, chat): approved all growth fixes: sitemap resubmit, indexing requests, duplicate merges (PicoClaw, small-business), stale-content refresh "fix them along the way".
 - 2026-12-14 (owner, email 18:45): answered QuietForge Labs' AI assistant (team byline OK with named human verifier, standard terms, no indemnity); draft pending for a January slot.
+- 2026-12-16 (owner, chat): keep the guest article on testing OTP flows in CI; it runs once a draft arrives and passes review (official testing methods only).
