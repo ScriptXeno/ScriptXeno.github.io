@@ -11,7 +11,7 @@ image:
   alt: "Hand-drawn illustration of a personified self-hosted server box holding n8n's node-chain logo, next to a sad cloud labeled n8n Cloud"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: self-hosted-automation
-last_modified_at: 2026-12-03 12:00:00 +0530
+last_modified_at: 2026-12-16 14:20:00 +0530
 ---
 If you've followed an n8n self-hosting tutorial from 2024 and hit a dead link or a config that silently doesn't work, you're not doing anything wrong: n8n's docs and Docker Compose setup have both changed enough that older guides are actively stale. This is a from-scratch walkthrough based on n8n's current official docs and hosting repo, plus the pitfalls that actually show up in n8n's GitHub issues and community forum, not a fictional dry-run.
 
@@ -21,7 +21,7 @@ If you've followed an n8n self-hosting tutorial from 2024 and hit a dead link or
 - The current stable release is [n8n 3.4.3](https://github.com/n8n-io/n8n/releases/tag/n8n@3.4.3) (December 3, 2026). From 3.0 on, `npm install n8n` and `npx n8n` no longer work for new installs; n8n ships as Docker images ([one-line setup docs](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)).
 - Budget **2-4 vCPU / 4-8 GB RAM / 40-80 GB SSD** for a real production instance; a 1 vCPU / 2 GB box is fine for testing only ([Cherry Servers](https://www.cherryservers.com/blog/n8n-self-hosting-requirements), [Latenode](https://latenode.com/blog/low-code-no-code-platforms/n8n-setup-workflows-self-hosting-templates/n8n-system-requirements-2025-complete-hardware-specs-real-world-resource-analysis)).
 - Set `N8N_ENCRYPTION_KEY` explicitly **before** first boot and back it up somewhere durable. Losing it (or letting n8n auto-generate one inside a volume you later discard) permanently breaks every saved credential ([n8nlogic](https://n8nlogic.com/blog/n8n-environment-variables-the-complete-reference)).
-- Skip **queue mode** unless you're genuinely past tens of thousands of executions a month. It requires Postgres, Redis, and S3-compatible storage for binary data, and adds real operational complexity most small-business workflows don't need yet ([Enable queue mode](https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode)).
+- Skip **queue mode** unless you're genuinely past tens of thousands of executions a month. It requires Postgres and Redis, and adds real operational complexity most small-business workflows don't need yet ([Enable queue mode](https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode)).
 - A **$10-20/month VPS runs n8n with no execution cap**, versus n8n Cloud's €20-667/month plans (roughly $20-730) that hard-stop every workflow the instant you exceed your monthly execution limit ([n8n pricing](https://n8n.io/pricing/)).
 
 ## Why self-host n8n instead of using n8n Cloud
@@ -161,7 +161,7 @@ Two environment variables actually matter here:
 
 ## Should you bother with queue mode?
 
-Probably not yet. n8n's own [scaling reference](https://docs.n8n.io/reference/scaling-n8n.html) claims a single instance handles roughly **220 workflow executions/second**. Most small-business automation setups are nowhere near that ceiling on one VPS. Queue mode ([Enable queue mode](https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode)) requires Postgres (SQLite isn't supported), Redis, the same `N8N_ENCRYPTION_KEY` on every worker, and, a detail that's easy to miss until it bites you, it **doesn't support filesystem binary-data storage at all**, so any workflow processing files needs S3-compatible storage once you add a worker. Reach for it only once you're genuinely scaling horizontally, not preemptively.
+Probably not yet. n8n's own [scaling reference](https://docs.n8n.io/reference/scaling-n8n.html) claims a single instance handles roughly **220 workflow executions/second**. Most small-business automation setups are nowhere near that ceiling on one VPS. Queue mode ([Enable queue mode](https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode)) requires Postgres (SQLite isn't supported), Redis, and the same `N8N_ENCRYPTION_KEY` on every worker. Files are the detail that's easy to miss: in queue mode n8n stores binary data **in the database by default**, and if you switch to `filesystem`, the main instance and every worker must share the same volume at the same path ([Handle binary data](https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/handle-binary-data)). S3 and Azure Blob Storage are options on licences that include external storage. Reach for it only once you're genuinely scaling horizontally, not preemptively.
 
 ## What it actually costs: self-hosted vs n8n Cloud
 
@@ -194,7 +194,7 @@ Almost always a missing or misconfigured `N8N_PROXY_HOPS` or a proxy hop that is
 No: it was deprecated as of n8n 2.35.0 in favor of `N8N_WEBHOOK_URL`. If you copied a guide predating that and webhooks aren't registering correctly, this is usually why.
 
 **Do I need queue mode for a small business workflow setup?**
-Almost certainly not. A single instance handles roughly 220 executions/second per n8n's own scaling docs, and queue mode adds Redis, mandatory Postgres, and S3-compatible storage for binaries as real new dependencies. Save it for when you're actually scaling horizontally.
+Almost certainly not. A single instance handles roughly 220 executions/second per n8n's own scaling docs, and queue mode adds Redis and mandatory Postgres as real new dependencies. Save it for when you're actually scaling horizontally.
 
 **Is self-hosting actually cheaper than n8n Cloud?**
 It depends on volume. Under about 10,000 executions/month, Cloud's Starter/Pro tiers can beat a self-hosted setup once you count your own time. Past that, a $10-20/month VPS with no execution cap wins clearly against Cloud's €667/month (~$720-730) Business tier for the same volume.
