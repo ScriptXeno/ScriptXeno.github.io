@@ -1,6 +1,6 @@
 # GSC Request indexing queue
 
-Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Request ~10 a day in Search Console (quota is per Google account, shared with The CBD Blog, looks like a rolling 24 h window: 16 Dec was still blocked at 14:08 and open at 14:25, after 15 Dec requests at 14:07-14:17; start after the previous day's last request, which was 14:35 IST on 16 Dec). Tick each one when requested. Re-inspect weekly with the claude-seo gsc_inspect.py batch.
+Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota is per Google account, so use the right Chrome: ScriptXeno = Noktis (noktisorg account); The CBD Blog = oceanofanything, shared with ndcompany.in (Noktis has no access to the CBD property, checked 2026-12-16). Daily limit is not a fixed number: oceanofanything took about 11 on 16 Dec, Noktis took 16 the same day (about 16:00-16:37 IST). One "Quota Exceeded" can be temporary (the next request often works); stop after two in a row. The window looks like a rolling 24 h, so start after the previous day's last request. Tick each one when requested. Re-inspect weekly with the claude-seo gsc_inspect.py batch.
 
 ## The CBD Blog (first)
 - [x] https://thecbdblog.blogspot.com/ (requested 2026-12-15)
@@ -23,24 +23,24 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Reque
 - [x] https://scriptxeno.github.io/posts/claude-code-hooks-examples/ (requested 2026-12-16)
 - [x] https://scriptxeno.github.io/posts/hyperframes-heygen-html-to-video-ai-agents/ (requested 2026-12-16)
 - [x] https://scriptxeno.github.io/posts/brag-claude-code-launch-video-skill/ (requested 2026-12-16)
-- [ ] https://scriptxeno.github.io/posts/ai-code-review-tools/
-- [ ] https://scriptxeno.github.io/posts/open-source-email-marketing-software/
-- [ ] https://scriptxeno.github.io/posts/best-self-hosted-email-server/
-- [ ] https://scriptxeno.github.io/posts/local-llm-for-coding-tested/
-- [ ] https://scriptxeno.github.io/posts/why-openclaw-is-dengerous/
-- [ ] https://scriptxeno.github.io/posts/chatgpt-go-free-in-india/
-- [ ] https://scriptxeno.github.io/posts/achieve-github-badge-with-ease/
-- [ ] https://scriptxeno.github.io/posts/github-copilot-vs-claude-code-vs-opencode/
-- [ ] https://scriptxeno.github.io/posts/docker-mailserver-self-hosted-mail-server/
-- [ ] https://scriptxeno.github.io/posts/leaked-llm-system-prompts/
-- [ ] https://scriptxeno.github.io/posts/openclaw-ai-agent-automates-everything-for-free/
-- [ ] https://scriptxeno.github.io/posts/picoclaw-the-ultimate-lightweight-ai-agent/
-- [ ] https://scriptxeno.github.io/posts/vibe-coding-small-teams-custom-apps-2026/
-- [ ] https://scriptxeno.github.io/posts/agentic-ai-small-business-workflows/
-- [ ] https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/
+- [x] https://scriptxeno.github.io/posts/ai-code-review-tools/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/open-source-email-marketing-software/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/best-self-hosted-email-server/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/local-llm-for-coding-tested/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/why-openclaw-is-dengerous/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/chatgpt-go-free-in-india/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/achieve-github-badge-with-ease/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/github-copilot-vs-claude-code-vs-opencode/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/docker-mailserver-self-hosted-mail-server/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/leaked-llm-system-prompts/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/openclaw-ai-agent-automates-everything-for-free/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/picoclaw-the-ultimate-lightweight-ai-agent/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/vibe-coding-small-teams-custom-apps-2026/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/agentic-ai-small-business-workflows/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/ (requested 2026-12-16)
 - [ ] https://scriptxeno.github.io/posts/ai-agent-runaway-cost-controls-checklist/
 - [ ] https://scriptxeno.github.io/posts/ai-browser-agents-safe-for-small-business/
-- [ ] https://scriptxeno.github.io/posts/best-openclaw-agentskills-small-business-security-checked/
+- [x] https://scriptxeno.github.io/posts/best-openclaw-agentskills-small-business-security-checked/ (requested 2026-12-16)
 - [ ] https://scriptxeno.github.io/posts/claude-code-opencode-zen-cost-calculator/
 - [ ] https://scriptxeno.github.io/posts/claude-cowork-vs-openclaw-small-business/
 - [ ] https://scriptxeno.github.io/posts/github-copilot-promo-credits-drop-september-1/
