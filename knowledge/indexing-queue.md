@@ -1,12 +1,12 @@
 # GSC Request indexing queue
 
-Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Request ~10 a day in Search Console (quota is per Google account, shared with The CBD Blog, resets ~13:30 IST). Tick each one when requested. Re-inspect weekly with the claude-seo gsc_inspect.py batch.
+Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Request ~10 a day in Search Console (quota is per Google account, shared with The CBD Blog, looks like a rolling 24 h window: 16 Dec was still blocked at 14:08 and open at 14:25, after 15 Dec requests at 14:07-14:17; start after the previous day's last request, which was 14:35 IST on 16 Dec). Tick each one when requested. Re-inspect weekly with the claude-seo gsc_inspect.py batch.
 
 ## The CBD Blog (first)
 - [x] https://thecbdblog.blogspot.com/ (requested 2026-12-15)
 - [x] https://thecbdblog.blogspot.com/2026/12/us-hemp-rules-cbd-thc-cap.html (requested 2026-12-15)
 - [x] https://thecbdblog.blogspot.com/2026/12/is-cbd-legal-in-uk.html (requested 2026-12-15)
-- [ ] https://thecbdblog.blogspot.com/2026/12/does-cbd-help-anxiety.html
+- [x] https://thecbdblog.blogspot.com/2026/12/does-cbd-help-anxiety.html (requested 2026-12-16)
 
 ## ScriptXeno (traffic order, then the rest)
 - [x] https://scriptxeno.github.io/posts/best-trending-github-repositories-2026/ (requested 2026-12-15)
@@ -16,13 +16,13 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Reque
 - [x] https://scriptxeno.github.io/posts/best-email-scraper-projects-github/ (requested 2026-12-15)
 - [x] https://scriptxeno.github.io/posts/self-hosted-ai-assistant/ (requested 2026-12-15)
 - [x] https://scriptxeno.github.io/posts/best-mcp-servers-claude-code/ (requested 2026-12-15)
-- [ ] https://scriptxeno.github.io/posts/open-source-zapier-alternatives/
+- [x] https://scriptxeno.github.io/posts/open-source-zapier-alternatives/ (requested 2026-12-16)
 - [ ] https://scriptxeno.github.io/posts/agents-md-vs-claude-md/ (live 2026-12-18 09:00, not before)
-- [ ] https://scriptxeno.github.io/posts/claude-code-skills-guide/
-- [ ] https://scriptxeno.github.io/posts/trending-github-repos-fall-2026/
-- [ ] https://scriptxeno.github.io/posts/claude-code-hooks-examples/
-- [ ] https://scriptxeno.github.io/posts/hyperframes-heygen-html-to-video-ai-agents/
-- [ ] https://scriptxeno.github.io/posts/brag-claude-code-launch-video-skill/
+- [x] https://scriptxeno.github.io/posts/claude-code-skills-guide/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/trending-github-repos-fall-2026/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/claude-code-hooks-examples/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/hyperframes-heygen-html-to-video-ai-agents/ (requested 2026-12-16)
+- [x] https://scriptxeno.github.io/posts/brag-claude-code-launch-video-skill/ (requested 2026-12-16)
 - [ ] https://scriptxeno.github.io/posts/ai-code-review-tools/
 - [ ] https://scriptxeno.github.io/posts/open-source-email-marketing-software/
 - [ ] https://scriptxeno.github.io/posts/best-self-hosted-email-server/
