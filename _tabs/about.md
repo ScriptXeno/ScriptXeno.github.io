@@ -33,6 +33,7 @@ I’m **Nakshatra Ranjan Saha**, the developer and designer behind ScriptXeno. I
 - [Twitter / X](https://twitter.com/oceanofanything)
 - [LinkedIn](https://linkedin.com/in/nakshatra-ranjan-saha-93a31b262)
 - [Facebook](https://facebook.com/nakshatra.ranjan.saha)
+- [ORCID](https://orcid.org/0009-0005-1033-3823) (research and published datasets)
 
 ### 📫 Get in Touch
 
