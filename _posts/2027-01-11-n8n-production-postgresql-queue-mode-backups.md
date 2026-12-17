@@ -515,10 +515,14 @@ I tested this routine going from n8n 3.5.8 to 3.6.4 on a separate stack with a c
 4. Check it: log in, run a workflow that uses credentials, call a webhook. Mine returned the stored credential value as before.
 5. If it fails, roll back: set the old version, restore the dump from step 2 into a fresh database, start again.
 
-These are the rollback commands. Leave out any service you don't run, for example `n8n-worker` if you don't use queue mode.
+These are the rollback commands. Use the stop line that matches your setup, because Compose stops with an error if you name a service that isn't in your file.
 
 ```bash
-docker compose stop n8n n8n-worker n8n-worker-runners n8n-runners
+# queue mode:
+docker compose stop n8n n8n-worker n8n-worker-runners
+# without queue mode, run this instead:
+# docker compose stop n8n n8n-runners
+
 docker compose exec -T postgres psql -U n8n -d postgres \
   -c "DROP DATABASE n8n WITH (FORCE)" \
   -c "CREATE DATABASE n8n OWNER n8n"
