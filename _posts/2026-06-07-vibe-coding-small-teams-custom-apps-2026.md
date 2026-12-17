@@ -6,8 +6,9 @@ date: 2026-06-07
 categories: [Vibe Coding, Developer Platforms, news]
 tags: [AI-powered development, workflow automation, internal tools, business automation, app development costs, rapid prototyping]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-vibe-coding-small-teams-custom-apps-2026@main/2026-06-07-vibe-coding-small-teams-custom-apps-2026.webp
-  alt: What if your business could build a custom software application in days instead of months—and save up to 70% of traditional development costs?
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-vibe-coding-small-teams-custom-apps-2026@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-vibe-coding-small-teams-custom-apps-2026@main/cover-v2-800w.webp
+  alt: "Seventies striped lettering for vibe coding: custom apps for small teams, up to 70% less"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 ---

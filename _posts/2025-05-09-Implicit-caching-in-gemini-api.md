@@ -5,8 +5,9 @@ author: oceanofanything
 date: 2025-05-09
 tags: [gemini-api, implicit-caching, google-ai, token-savings, ai-cost-reduction]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-Implicit-caching-in-gemini-api-images@main/2025-05-09-Implicit-caching-in-gemini-api.webp
-  alt: Google Gemini API Implicit Caching
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-Implicit-caching-in-gemini-api-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-Implicit-caching-in-gemini-api-images@main/cover-v2-800w.webp
+  alt: "Shelf price card for Gemini prompt caching: 95% off cached input, from $3.00 to $0.15 per million tokens"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 category: [AI, Google]
 permalink: /google-gemini-api-implicit-caching/

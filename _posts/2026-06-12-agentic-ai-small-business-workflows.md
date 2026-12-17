@@ -6,8 +6,9 @@ date: 2026-06-12
 categories: [Chatbots, AI Agents, AI]
 tags: [agentic ai, Small business AI automation, AI agents vs chatbots, Business process automation with AI]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-12-agentic-ai-small-business-workflows@main/2026-06-12-agentic-ai-small-business-workflows.webp
-  alt: Artificial intelligence has evolved far beyond simple chatbots
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-12-agentic-ai-small-business-workflows@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-12-agentic-ai-small-business-workflows@main/cover-v2-800w.webp
+  alt: "Bauhaus tiles beside the words beyond chatbots: agentic AI in a small business workflow"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 

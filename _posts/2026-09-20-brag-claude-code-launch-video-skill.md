@@ -6,8 +6,9 @@ date: 2026-09-20 17:42:00 +0530
 categories: [AI Agents, Developer Platforms, Generative Video, GitHub Projects, Vibe Coding]
 tags: [ai, ai agents, agentic ai, vibe coding, Claude, Claude Code Guide, developer-tools, open-source, github, video generation with ai, generative-ai, creative-ai, AI video, skills.sh]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-brag-claude-code-launch-video-skill-images@main/2026-09-20-brag-claude-code-launch-video-skill.webp
-  alt: Hand-drawn poster illustration of a person with a red retro TV/camera for a head, screen showing a play button, headline reading Your Project Just Shipped, Now Let It Brag
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-brag-claude-code-launch-video-skill-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-brag-claude-code-launch-video-skill-images@main/cover-v2-800w.webp
+  alt: "Pop art comic panel with a megaphone shouting /brag: the Claude Code skill that makes your launch video"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

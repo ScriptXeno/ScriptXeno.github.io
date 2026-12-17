@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><title>MailGrab logo</title>
+<rect width="256" height="256" rx="56" fill="#00161b"/>
+<g transform="translate(128 128) scale(.78) translate(-128 -128)">
+<g fill="#69ff00"><path d="M30 46 H76 V68 H54 V184 H76 V206 H30 Z"/><path d="M226 46 H180 V68 H202 V184 H180 V206 H226 Z"/></g>
+<g fill="none" stroke="#ff1616" stroke-width="17"><circle cx="125" cy="124" r="21"/>
+<path d="M146 108 V136 a14 14 0 0 0 28 0 V124 a49 49 0 1 0 -19 38.7"/></g></g></svg>

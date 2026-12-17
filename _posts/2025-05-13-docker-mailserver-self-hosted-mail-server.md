@@ -6,8 +6,9 @@ date: 2025-05-13
 categories: [GitHub Projects, Self-Hosting, Email Server]
 tags: [docker, docker-mailserver, self-hosted email, mail server, smtp, imap, email security, linux server, email hosting, dkim, spf, dmarc, postfix, dovecot, opensource, docker-compose, mailserver setup, email privacy, sysadmin, devops, system administration, email configuration, tls ssl, ldap integration, spam filtering]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-13-docker-mailserver-self-hosted-mail-server-images@main/2025-05-13-docker-mailserver-self-hosted-mail-server.webp
-  alt: docker-mailserver secure self-hosted mail server with docker
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-13-docker-mailserver-self-hosted-mail-server-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-13-docker-mailserver-self-hosted-mail-server-images@main/cover-v2-800w.webp
+  alt: "Blue shipping container doors lettered docker and mailserver: one Compose file, your own mail"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 hub: email-outreach

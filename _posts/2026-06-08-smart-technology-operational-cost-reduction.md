@@ -6,8 +6,9 @@ date: 2026-06-08
 categories: [Vibe Coding, Developer Platforms, news]
 tags: [Operational Cost Reduction, IoT for Small Business, Smart Business Technology, Business Productivity Tools 2026]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-smart-technology-operational-cost-reduction@main/2026-06-08-smart-technology-operational-cost-reduction.webp
-  alt: Every growing business eventually hits the same wall.
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-smart-technology-operational-cost-reduction@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-smart-technology-operational-cost-reduction@main/cover-v2-800w.webp
+  alt: "Energy-rating style label: smart heating can save 15 to 30% on energy, small businesses report 10 to 30% lower running costs"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 noindex: true
 sitemap: false

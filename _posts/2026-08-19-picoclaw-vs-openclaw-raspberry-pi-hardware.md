@@ -6,9 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, AI, Self-Hosting]
 tags: [PicoClaw, OpenClaw, hardware upgrade, Energy-Efficient Hardware, ai agents, Open Source AI Agent, agentic ai, linux server]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-picoclaw-vs-openclaw-raspberry-pi-hardware-images@main/2026-08-19-picoclaw-vs-openclaw-raspberry-pi-hardware.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-picoclaw-vs-openclaw-raspberry-pi-hardware-images@main/thumb-800w.webp
-  alt: Hardware cost comparison graphic for PicoClaw versus OpenClaw on a Raspberry Pi
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-picoclaw-vs-openclaw-raspberry-pi-hardware-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-picoclaw-vs-openclaw-raspberry-pi-hardware-images@main/cover-v2-800w.webp
+  alt: "Boxing poster for PicoClaw against OpenClaw: a $10 board against a Raspberry Pi with at least 4GB RAM"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: self-hosted-automation
 ---

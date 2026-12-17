@@ -7,8 +7,9 @@ date: 2025-11-30
 categories: [Technology, news, AI]
 tags: [Antigravity, Google, AI IDE, Gemini 3 Pro, Claude Sonnet 4.5, GPT-OSS, VS Code fork, vibe coding, browser automation, frontend development ]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-google-antigravity-images@main/2025-11-30-google-antigravity.webp
-  alt: Google Antigravity the AI-first VS Code fork that brings vibe coding to the browser
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-google-antigravity-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-google-antigravity-images@main/cover-v2-800w.webp
+  alt: "Space-age travel poster with an apple in orbit: Google Antigravity, a VS Code fork with a free tier"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 ---

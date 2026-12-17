@@ -7,8 +7,9 @@ date: 2025-11-30
 categories: [Technology, news, Email Marketing]
 tags: [open-source, bulk email, github, self-hosted email, email marketing, newsletter tools, smtp, list management]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-best-bulk-email-sender-free-images@main/2025-11-30-best-bulk-email-sender-free.webp
-  alt: Best open-source bulk email senders on GitHub, free and self-hosted
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-best-bulk-email-sender-free-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-best-bulk-email-sender-free-images@main/cover-v2-800w.webp
+  alt: "Mail pigeonholes with stacks sized by GitHub stars for listmonk, BillionMail, Mautic, Keila and phpList"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 hub: email-outreach

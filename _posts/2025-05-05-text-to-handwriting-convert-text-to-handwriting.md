@@ -6,9 +6,10 @@ date: 2025-05-05 10:00:00
 categories: [tools, productivity]
 tags: [text-to-handwriting, handwriting-generator, handwriting-pdf, assignment-helper, study-tools, student-productivity, writing-simulation, online-tools]
 image:
-  path: https://cdn.jsdelivr.net/gh/oceanofanything/text-to-handwriting@main/images/text-to-handwriting.webp
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-05-text-to-handwriting-convert-text-to-handwriting-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-05-text-to-handwriting-convert-text-to-handwriting-images@main/cover-v2-800w.webp
+  alt: "Copybook page with the same text in three handwriting styles and ink colours, made by a free text to handwriting tool"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-  alt: "Text to Handwriting Tool"
 noindex: true
 sitemap: false
 ---

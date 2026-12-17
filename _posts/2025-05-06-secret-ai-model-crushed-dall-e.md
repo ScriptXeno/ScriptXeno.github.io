@@ -6,9 +6,10 @@ date: 2025-05-06 10:00:00
 categories: [news, AI]
 tags: [ai, ai-startups, creative-ai, tech-news, image-generation, startup-funding, generative-ai, branding, ai-models, recraft, dall·e, midjourney]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-06-secret-ai-model-crushed-dall-e-images@main/1.webp
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-06-secret-ai-model-crushed-dall-e-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-06-secret-ai-model-crushed-dall-e-images@main/cover-v2-800w.webp
+  alt: "Gallery wall of framed pictures with a label: Recraft beat DALL-E and Midjourney on the Artificial Analysis benchmark and raised $30M"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-  alt: "Recraft AI"
 noindex: true
 sitemap: false
 ---

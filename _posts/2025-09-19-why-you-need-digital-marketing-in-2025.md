@@ -6,8 +6,9 @@ date: 2025-05-22
 categories: [N&D Co., Digital Marketing]
 tags: [N&D Co., digital marketing, SEO advertising, digital display advertising]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-09-19-why-you-need-digital-marketing-in-2025-images@main/2025-09-19-why-you-need-digital-marketing-in-2025.webp
-  alt: Why Digital Marketing Is Essential for Business Growth in 2025
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-09-19-why-you-need-digital-marketing-in-2025-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-09-19-why-you-need-digital-marketing-in-2025-images@main/cover-v2-800w.webp
+  alt: "Roadside billboard in an empty desert reading Great product. No traffic."
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 noindex: true
 sitemap: false

@@ -6,8 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, Artificial Intelligence, AI]
 tags: [OpenClaw, ai agents, agentic ai, Small business AI automation, cybersecurity, AI safety, ai agents for smb, AI risk]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-openclaw-agentskills-small-business-security-checked-images@main/2026-08-19-best-openclaw-agentskills-small-business-security-checked.webp
-  alt: A security-verification graphic showing OpenClaw AgentSkills for small business automation (email, invoicing, scheduling, contacts, shopping, analytics, and support) radiating from a central verified security shield icon.
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-openclaw-agentskills-small-business-security-checked-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-openclaw-agentskills-small-business-security-checked-images@main/cover-v2-800w.webp
+  alt: "Airport X-ray of a suitcase with a fish hook flagged among OpenClaw skills: 341 malicious skills found in one audit"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 ## Best OpenClaw AgentSkills for Small Business Automation (Security-Checked)

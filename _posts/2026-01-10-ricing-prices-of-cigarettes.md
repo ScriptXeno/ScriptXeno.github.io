@@ -6,8 +6,9 @@ date: 2026-01-10
 categories: [Policy, Economics, Health]
 tags: [india, cigarette tax, tobacco control, public health, excise duty, GST, WHO guidelines, smoking cessation, government revenue, health economics, tobacco taxation, fiscal policy]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-01-10-ricing-prices-of-cigarettes-images@main/2026-01-10-ricing-prices-of-cigarettes.webp
-  alt: Rising Cigarette Prices in India Causes and Economic Impacts
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-01-10-ricing-prices-of-cigarettes-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-01-10-ricing-prices-of-cigarettes-images@main/cover-v2-800w.webp
+  alt: "Pack of 20 cigarettes with 13 coloured red for tax: cigarettes in India to cost 25 to 40% more from February 2026"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 noindex: true

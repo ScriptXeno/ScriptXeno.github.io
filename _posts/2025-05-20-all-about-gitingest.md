@@ -6,8 +6,9 @@ date: 2025-05-20
 categories: [AI, tools, news, github]
 tags: [ai tools, developer-tools, github, python, open-source, GitIngest, LLM Integration, codebase analysis, code summarization, Git workflow, GitHub integration, docker, Python CLI tools, prompt engineering]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-20-all-about-gitingest-images@main/2025-05-20-all-about-gitingest.webp
-  alt: Banner Art By Nakshatra Ranjan Saha
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-20-all-about-gitingest-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-20-all-about-gitingest-images@main/cover-v2-800w.webp
+  alt: "Worn purple paperback titled Gitingest: a whole GitHub repo your LLM can read in one text file"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
 last_modified_at: 2026-12-03 12:00:00 +0530

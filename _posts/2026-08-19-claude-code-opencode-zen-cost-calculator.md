@@ -7,8 +7,9 @@ last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [Vibe Coding, AI Agents, AI]
 tags: [Opencode Zen, Claude Max Alternative, Claude, Anthropic, pricing, ai coding tools, vibe coding, OpenCode AI]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-claude-code-opencode-zen-cost-calculator-images@main/2026-08-19-claude-code-opencode-zen-cost-calculator.webp
-  alt: A cost comparison graphic contrasting Claude Max's flat monthly subscription with Opencode Zen's pay-as-you-go pricing that increases with usage.
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-claude-code-opencode-zen-cost-calculator-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-claude-code-opencode-zen-cost-calculator-images@main/cover-v2-800w.webp
+  alt: "Pocket calculator showing $0.50 beside light, medium and heavy session costs for Claude Code with OpenCode Zen"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

@@ -6,8 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, automation, AI]
 tags: [Claude, Claude Cowork, Anthropic, OpenClaw, agentic ai for small business]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-claude-cowork-vs-openclaw-small-business-images@main/2026-08-19-claude-cowork-vs-openclaw-small-business.webp
-  alt: Hosted Claude Cowork versus self-hosted OpenClaw comparison graphic
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-claude-cowork-vs-openclaw-small-business-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-claude-cowork-vs-openclaw-small-business-images@main/cover-v2-800w.webp
+  alt: "A motel key tagged Claude Cowork and a house key tagged OpenClaw: hosted against self-hosted"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 ## Claude Cowork vs OpenClaw: Which One Actually Fits a Small Business

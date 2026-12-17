@@ -6,8 +6,9 @@ date: 2026-02-17
 categories: [Artificial Intelligence, LLMs, news]
 tags: [PicoClaw, OpenClaw, golang, docker, edge computing, self-hosted, ai agents, automation]
 image:
-  path: https://cdn.jsdelivr.net/gh/oceanofanything/scriptxeno-images-2-17-26@main/2026-02-17-picoclaw-the-ultimate-lightweight-ai-agent.webp
-  alt: 🦐 PicoClaw - The Ultra-Lightweight AI Assistant Built for $10 Hardware
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-02-17-picoclaw-the-ultimate-lightweight-ai-agent-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-02-17-picoclaw-the-ultimate-lightweight-ai-agent-images@main/cover-v2-800w.webp
+  alt: "Tiny crab pinned in a specimen box: PicoClaw, an AI agent in Go that runs in under 10MB of RAM"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
 ---

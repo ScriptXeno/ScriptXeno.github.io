@@ -6,8 +6,9 @@ date: 2025-11-27
 categories: [Technology, news, AI]
 tags: [Openvibe, RSS, Social Media, Mastodon, Bluesky, Threads, Open Web, News, Aggregators, ai ]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-27-openvibe-combines-news-and-social-media-images@main/2025-11-27-openvibe-combines-news-and-social-media.webp
-  alt: Openvibe Combines News and Social Media in One App
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-27-openvibe-combines-news-and-social-media-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-27-openvibe-combines-news-and-social-media-images@main/cover-v2-800w.webp
+  alt: "Transistor radio tuned to RSS, with Bluesky, Mastodon, Threads and Nostr on the dial: Openvibe"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 noindex: true

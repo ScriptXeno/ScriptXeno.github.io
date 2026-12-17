@@ -6,8 +6,9 @@ date: 2026-08-19
 categories: [Vibe Coding, AI, cybersecurity]
 tags: [vibe coding, AI safety, Vibe Coding Tools, AI risk, startups, Claude Code for Indie Hackers, AI code generation, app development]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-indie-hacker-vibe-coding-security-checklist-images@main/2026-08-19-indie-hacker-vibe-coding-security-checklist.webp
-  alt: Checklist graphic of six vibe-coding security categories for indie hackers
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-indie-hacker-vibe-coding-security-checklist-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-indie-hacker-vibe-coding-security-checklist-images@main/cover-v2-800w.webp
+  alt: "One door with six locks labelled secrets, auth, input, defaults, packages and logging: vibe-coding security"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 ## The Indie Hacker's Vibe-Coding Security Checklist: What to Fix Before You Launch

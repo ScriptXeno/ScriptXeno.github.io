@@ -6,8 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, automation]
 tags: [n8n, MCP, automation, persistent memory for ai agents, Claude]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-n8n-ai-agent-node-rebuild-august-2026-images@main/2026-08-19-n8n-ai-agent-node-rebuild-august-2026.webp
-  alt: A row of five wrench and gear icons with one highlighted and checked, representing incremental fixes
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-n8n-ai-agent-node-rebuild-august-2026-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-n8n-ai-agent-node-rebuild-august-2026-images@main/cover-v2-800w.webp
+  alt: "Five light switches for n8n's August agent update with human approval switched on"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: self-hosted-automation
 ---

@@ -7,9 +7,10 @@ parmalink: /smartsubai-ai-powered-domain-allocation-tool/
 categories: [cybersecurity, subdomain-enumeration]
 tags: [subdomain, enumeration, recon, dns, ai, cohere, risk-assessment, penetration-testing, bug-bounty, cybersecurity, hacking, ethical-hacking, reconnaissance, automation, dns-records]
 image:
-  path: https://cdn.jsdelivr.net/gh/oceanofanything/SmartSubAI@main/docs/images/SMARTSUBAI.png
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-01-smartsubai-ai-powered-domain-allocation-tool-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-01-smartsubai-ai-powered-domain-allocation-tool-images@main/cover-v2-800w.webp
+  alt: "Radar plotting sheet of subdomains with staging and old-admin circled in red: SmartSubAI marks the risky ones"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-  alt: SmartSubAI
 noindex: true
 sitemap: false
 ---

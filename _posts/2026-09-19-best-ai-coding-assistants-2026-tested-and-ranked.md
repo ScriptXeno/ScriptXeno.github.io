@@ -7,9 +7,9 @@ last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [AI Tools, Developer Platforms]
 tags: [GitHub Copilot, Claude, Cursor, ai coding tools, developer productivity, self-hosted, pricing]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-19-best-ai-coding-assistants-2026-tested-and-ranked-images@main/2026-09-19-best-ai-coding-assistants-2026-tested-and-ranked.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-19-best-ai-coding-assistants-2026-tested-and-ranked-images@main/thumb-800w.webp
-  alt: "Best AI coding assistants in 2026 compared: GitHub Copilot, Claude Code, and Cursor"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-19-best-ai-coding-assistants-2026-tested-and-ranked-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-19-best-ai-coding-assistants-2026-tested-and-ranked-images@main/cover-v2-800w.webp
+  alt: "County fair rosettes for GitHub Copilot, Claude Code and Cursor: best AI coding assistants of 2026"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

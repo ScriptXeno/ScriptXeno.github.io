@@ -6,8 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, AI, Developer Platforms]
 tags: [GitHub Copilot, AI Credits, usage-based billing, pricing, developer productivity, AI Coding Agent, budget management, ai coding tools]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-promo-credits-drop-september-1-images@main/2026-08-19-github-copilot-promo-credits-drop-september-1.webp
-  alt: Bar chart showing GitHub Copilot's Business tier credits dropping from 3,000 to 1,900 on September 1
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-promo-credits-drop-september-1-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-promo-credits-drop-september-1-images@main/cover-v2-800w.webp
+  alt: "Fuel gauge for GitHub Copilot credits after September 1: Business drops from 3,000 to 1,900, Enterprise from 7,000 to 3,900"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

@@ -6,9 +6,9 @@ date: 2026-09-20 18:58:00 +0530
 categories: [GitHub Projects, AI Tools, Developer Platforms]
 tags: [github, opensource, docker, docker-compose, python, self-hosted, lead-generation, web-crawler, contact-extraction, data-collection, AI Coding Agent]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-google-maps-scraper-kit-claude-code-review-images@main/feature.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-google-maps-scraper-kit-claude-code-review-images@main/feature-sm.webp
-  alt: "Hand-drawn poster illustration of a cracked, overheating Google Maps location pin spilling phone, email, and contact-card icons, headline reading You're one job away from a block"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-google-maps-scraper-kit-claude-code-review-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-google-maps-scraper-kit-claude-code-review-images@main/cover-v2-800w.webp
+  alt: "Folded city map with red pins for Google Maps Scraper Kit: 673 stars, 3 open pull requests, none merged"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: email-outreach
 ---

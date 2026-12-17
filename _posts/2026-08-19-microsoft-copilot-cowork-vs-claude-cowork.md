@@ -6,8 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, AI, news]
 tags: [Microsoft Copilot Cowork, Claude Cowork, Anthropic, Claude, Microsoft 365 E7, pricing, AI news, ai agents for business, subscription model]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-microsoft-copilot-cowork-vs-claude-cowork-images@main/2026-08-19-microsoft-copilot-cowork-vs-claude-cowork.webp
-  alt: Two nearly identical agent icons labeled $99 per seat and bundled, showing the Cowork naming confusion
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-microsoft-copilot-cowork-vs-claude-cowork-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-microsoft-copilot-cowork-vs-claude-cowork-images@main/cover-v2-800w.webp
+  alt: "Two name badges that both say Cowork, one from Microsoft Copilot and one from Claude"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 ## Microsoft Copilot Cowork vs Claude Cowork, Explained for Small Teams

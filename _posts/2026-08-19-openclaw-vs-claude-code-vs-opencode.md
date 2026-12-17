@@ -6,9 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, Artificial Intelligence, AI]
 tags: [OpenClaw, OpenCode, OpenCode AI, OpenCode vs Claude Code, Claude Code alternative, agentic ai, ai agents, autonomous ai agents]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-vs-claude-code-vs-opencode-images@main/2026-08-19-openclaw-vs-claude-code-vs-opencode.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-vs-claude-code-vs-opencode-images@main/thumb-800w.webp
-  alt: Three-column comparison graphic for OpenClaw, Claude Code, and OpenCode
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-vs-claude-code-vs-opencode-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-vs-claude-code-vs-opencode-images@main/cover-v2-800w.webp
+  alt: "Three playing cards, two kings and a joker, for Claude Code, OpenCode and OpenClaw"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

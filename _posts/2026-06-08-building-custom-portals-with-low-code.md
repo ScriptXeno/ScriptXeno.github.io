@@ -6,8 +6,9 @@ date: 2026-06-08
 categories: [Vibe Coding, Developer Platforms, news]
 tags: [Low-code development, Custom business portals, business process automation, internal tools]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-building-custom-portals-with-low-code@main/2026-06-08-building-custom-portals-with-low-code.webp
-  alt: Every growing business eventually hits the same wall.
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-building-custom-portals-with-low-code@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-building-custom-portals-with-low-code@main/cover-v2-800w.webp
+  alt: "Four painted arched doorways for staff, clients, vendors and stock: build the portal yourself with low-code"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 noindex: true
 sitemap: false

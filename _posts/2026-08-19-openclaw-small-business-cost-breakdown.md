@@ -6,9 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, AI, automation]
 tags: [OpenClaw, pricing, smb automation tools]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-small-business-cost-breakdown-images@main/2026-08-19-openclaw-small-business-cost-breakdown.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-small-business-cost-breakdown-images@main/thumb-800w.webp
-  alt: Bar chart graphic showing three monthly cost tiers for running OpenClaw in a small business
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-small-business-cost-breakdown-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-small-business-cost-breakdown-images@main/cover-v2-800w.webp
+  alt: "Exploded burger labelled skills, tokens and server: OpenClaw costs $40 to $105 a month in regular use"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: self-hosted-automation
 ---

@@ -6,9 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, Artificial Intelligence, cybersecurity]
 tags: [OpenClaw, cybersecurity, AI safety, AI risk, ai agents, agentic ai, AI incidents]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-2026-8-1-security-update-images@main/2026-08-19-openclaw-2026-8-1-security-update.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-2026-8-1-security-update-images@main/thumb-800w.webp
-  alt: Three security checklist tiles showing two fixes checked and the ClawHub skill problem left open
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-2026-8-1-security-update-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-2026-8-1-security-update-images@main/cover-v2-800w.webp
+  alt: "Patched inner tube with one hole still leaking: OpenClaw 2026.8.1 patches two flaws, ClawHub skills still leak"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 ## OpenClaw 2026.8.1: what the new security hardening actually fixes

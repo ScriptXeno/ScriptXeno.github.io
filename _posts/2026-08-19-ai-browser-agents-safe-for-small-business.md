@@ -6,8 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, cybersecurity, AI Tools]
 tags: [ai agents, AI prompt injection, AI risk, AI safety, browser automation, cybersecurity, Small business AI automation, agentic ai, OpenAI, Perplexity]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-browser-agents-safe-for-small-business-images@main/2026-08-19-ai-browser-agents-safe-for-small-business.webp
-  alt: A browser window with a robot cursor icon inside it next to a cracked shield icon
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-browser-agents-safe-for-small-business-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-browser-agents-safe-for-small-business-images@main/cover-v2-800w.webp
+  alt: "Airline safety card asking whether AI browser agents are safe: keep them away from money for now"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 ## Quick answer

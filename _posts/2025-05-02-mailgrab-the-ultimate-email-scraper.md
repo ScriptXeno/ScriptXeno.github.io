@@ -6,8 +6,9 @@ date: 2025-05-02
 categories: [automation, email-scraping]
 tags: [email-scraper, automation, python, web-crawler, marketing, data-collection, lead-generation, mailgrab, email-harvesting, contact-extraction]
 image:
-  path: https://cdn.jsdelivr.net/gh/oceanofanything/MailGrab@main/MailGrab.png
-  alt: MailGrab Email Scraper Banner
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-02-mailgrab-the-ultimate-email-scraper-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-02-mailgrab-the-ultimate-email-scraper-images@main/cover-v2-800w.webp
+  alt: "MailGrab, the email scraper that finds its own URLs: an @ sign drawn as a fishing hook, with the MailGrab logo"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: email-outreach
 last_modified_at: 2026-12-03 12:00:00 +0530

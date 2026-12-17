@@ -6,8 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, AI Tools, Vibe Coding]
 tags: [ai agents, agentic ai, AI Coding Agent, Claude Code Guide, GitHub Copilot, OpenCode, ai-cost-reduction, Cost-Saving Tech for SMBs]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-agent-runaway-cost-controls-checklist-images@main/2026-08-19-ai-agent-runaway-cost-controls-checklist.webp
-  alt: A cost line chart spiking upward off the frame, with a limit marker placed before the spike begins
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-agent-runaway-cost-controls-checklist-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-agent-runaway-cost-controls-checklist-images@main/cover-v2-800w.webp
+  alt: "Endless till receipt of tool calls titled The Runaway Agent Bill, with the limit set to none"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

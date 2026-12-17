@@ -6,8 +6,9 @@ date: 2025-05-12 12:00:00
 categories: [Tech News, Smartphones, news]
 tags: [Apple, iPhone 2025, iPhone price increase, Apple tariffs, iPhone ultra-thin, iPhone redesign, iPhone glass body, U.S.-China trade war, iPhone X successor, Apple India production, Apple 20th anniversary iPhone, new iPhone features, smartphone industry, Apple supply chain, Apple iPhone price hike, technology news, gadget updates, Apple rumors, curved iPhone, future iPhones, tech tariffs, smartphone manufacturing, Apple innovations]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-12-upcoming-iphones-may-get-price-hike-images@main/2025-05-12-upcoming-iphones-may-get-price-hike-images.webp
-  alt: Apple may increase iPhone prices in 2025 due to tariffs and new features
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-12-upcoming-iphones-may-get-price-hike-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-12-upcoming-iphones-may-get-price-hike-images@main/cover-v2-800w.webp
+  alt: "Price-gun stickers reading this fall, new design and tariffs on the back of a phone: the next iPhone may cost more"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 noindex: true

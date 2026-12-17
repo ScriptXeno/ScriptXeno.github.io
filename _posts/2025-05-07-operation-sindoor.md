@@ -6,8 +6,9 @@ date: 2025-05-07
 categories: [news, military]
 tags: [india, pakistan, operation-sindoor, military-strikes, terrorism, national-security, precision-strikes, kashmir, india-pakistan-relations, counterterrorism]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-images@main/1.webp
-  alt: Operation Sindoor
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-images@main/cover-v2-800w.webp
+  alt: "Telegram dated 7 May 2025 about Operation Sindoor: India says nine locations were struck, Pakistani media report 26 civilians dead"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 permalink: /operation-sindoor-7th-may/
 noindex: true

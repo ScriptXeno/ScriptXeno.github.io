@@ -5,8 +5,9 @@ author: oceanofanything
 date: 2025-05-10
 tags: [ai, china, benchmark, startups, national-security, investment, venture-capital]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-chinese-startup-ai-manus-under-us-review-images@main/2025-05-09-chinese-startup-ai-manus-under-us-review.webp
-  alt: AI and China
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-chinese-startup-ai-manus-under-us-review-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-chinese-startup-ai-manus-under-us-review-images@main/cover-v2-800w.webp
+  alt: "Banknote-style cover: Manus AI, $75M round led by Benchmark, under US Treasury review"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 twitter_embed: "true"
 category: [AI, Google]

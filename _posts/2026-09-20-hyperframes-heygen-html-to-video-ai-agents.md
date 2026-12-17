@@ -6,9 +6,9 @@ date: 2026-09-20 16:59:00 +0530
 categories: [AI Agents, Generative Video, GitHub Projects]
 tags: [ai, agentic ai, ai agents, AI video, video generation with ai, MCP, open-source, github, generative-ai]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-hyperframes-heygen-html-to-video-ai-agents-images@main/2026-09-20-hyperframes-heygen-html-to-video-ai-agents.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-hyperframes-heygen-html-to-video-ai-agents-images@main/2026-09-20-hyperframes-heygen-html-to-video-ai-agents-sm.webp
-  alt: "Hand-drawn illustration of a browser window unspooling into a filmstrip, with a personified AI agent typing HTML beside it"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-hyperframes-heygen-html-to-video-ai-agents-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-hyperframes-heygen-html-to-video-ai-agents-images@main/cover-v2-800w.webp
+  alt: "Film contact strips spelling HyperFrames: HTML to video, directed by AI agents"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
 ---

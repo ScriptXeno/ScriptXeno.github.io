@@ -29,3 +29,71 @@ colour); never copy a pin or someone else's artwork. Build in HTML/CSS with `cov
 | n8n-workflows-small-business (Jan 5) | Carbonless triplicate order pad: pink, canary and white NCR slips fanned on a green desk, red serial numbers, typed fields, Approved stamp | printers' carbonless form listings (white/canary/pink sets), 2026-12-13 |
 | agents-md-vs-claude-md (Dec 18) | Car workshop-manual wiring diagram: two connector blocks, colour-coded looms drawn to scale, cut grey wires for the unconnected repos | reproduction factory colour wiring diagrams (1957 Cadillac, 1965 Corvair sheets), 2026-12-16 |
 | n8n-production-postgresql-queue-mode-backups (Jan 11) | Plastic model-kit sprue: title moulded as red letters, each container a snap-off part (cylinder, padlock, gear, hex block) on pale blue | Pinterest 'model kit sprue poster graphic design', 2026-12-17 |
+| smartsubai-ai-powered-domain-allocation-tool (redone Dec 2026) | Radar plotting sheet, pale green, risky hosts circled in red grease pencil | Pinterest 'vintage sonar screen graphic poster', 2026-12-17 |
+| mailgrab-the-ultimate-email-scraper (redone Dec 2026) | The @ as a feathered fish hook over still water | Pinterest fishing lure prints, 2026-12-17 |
+| achieve-github-badge-with-ease (redone Dec 2026) | Two embroidered merit patches on green felt | Pinterest scout patches, 2026-12-17 |
+| text-to-handwriting-convert-text-to-handwriting (redone Dec 2026) | School copybook page, three hands and inks | in-house |
+| secret-ai-model-crushed-dall-e (redone Dec 2026) | Salon-hang gallery wall with museum label, teal | Pinterest 'gallery wall frames flat illustration', 2026-12-17 |
+| operation-sindoor (redone Dec 2026) | Telegram form with pasted paper strips, slate | in-house |
+| mock-drill-in-india-on-7th-may (redone Dec 2026) | Flat skyline, 244 windows for 244 districts, red-orange | Pinterest 'civil defence public notice poster typography', 2026-12-17 |
+| operation-sindoor-day-2 (redone Dec 2026) | Stacked ink ridgelines on stone grey | in-house |
+| Implicit-caching-in-gemini-api (redone Dec 2026) | Fluorescent supermarket shelf price card | Pinterest supermarket price tags, 2026-12-17 |
+| chinese-startup-ai-manus-under-us-review (redone Dec 2026) | Guilloche banknote with red stamp | Pinterest banknote guilloche, 2026-12-17 |
+| imf-approves-7-billion-loan-for-pakistan (redone Dec 2026) | Coin stacks to scale, lilac and copper | in-house |
+| pakistan-violates-ceasefire-agreement (redone Dec 2026) | Torn sheet, headline ripped through, brick red | Pinterest 'torn paper poster design minimal', 2026-12-17 |
+| next-gen-wood-stronger-than-wood (redone Dec 2026) | One-ink lino print, forest green on cream | Pinterest 'linocut tree poster print', 2026-12-17 |
+| upcoming-iphones-may-get-price-hike (redone Dec 2026) | Orange price-gun stickers on a phone, stencil type | in-house |
+| whoop-faces-backlash-over-upgrade-policy (redone Dec 2026) | Woven care label stitched on black strap | Pinterest 'garment care label graphic design', 2026-12-17 |
+| docker-mailserver-self-hosted-mail-server (redone Dec 2026) | Shipping container doors | Pinterest shipping containers, 2026-12-17 |
+| openai-publish-safety-test-more-often (redone Dec 2026) | Nutrition facts panel and cereal loops on pink | Pinterest 'nutrition facts label graphic poster', 2026-12-17 |
+| ai-video-startu-lands-53M (redone Dec 2026) | Strip of art deco cinema tickets, peach on bottle green | Pinterest 'vintage cinema ticket design', 2026-12-17 |
+| leaked-llm-system-prompts (redone Dec 2026) | Redacted typewriter file | Pinterest redacted documents, 2026-12-17 |
+| ai-article-rewriter-that-writes-like-a-pro-in-2025 (redone Dec 2026) | Alphabet fridge magnets and notes | Pinterest 'alphabet fridge magnets graphic design', 2026-12-17 |
+| all-about-gitingest (redone Dec 2026) | Worn tri-band paperback | Pinterest Penguin tri-band covers, 2026-12-17 |
+| build-full-stack-apps-using-ai-von-dev (redone Dec 2026) | Shut shop front with taped notice | Pinterest 'closed shop shutter illustration storefront', 2026-12-17 |
+| why-you-need-digital-marketing-in-2025 (redone Dec 2026) | Desert billboard on an empty road | Pinterest 'roadside billboard illustration retro desert', 2026-12-17 |
+| chatgpt-go-free-in-india (redone Dec 2026) | Indian matchbox label with a spent match | Pinterest Indian matchboxes, 2026-12-17 |
+| openvibe-combines-news-and-social-media (redone Dec 2026) | Transistor radio, cream on teal | Pinterest 'vintage radio dial graphic design', 2026-12-17 |
+| best-bulk-email-sender-free (redone Dec 2026) | Mail sorting pigeonholes, stacks to scale | Pinterest mail pigeonholes, 2026-12-17 |
+| google-antigravity (redone Dec 2026) | Space-age travel poster | Pinterest space-age and Concorde posters, 2026-12-17 |
+| ricing-prices-of-cigarettes (redone Dec 2026) | Plain olive pack, 13 of 20 sticks shown as tax | in-house |
+| openclaw-ai-agent-automates-everything-for-free (redone Dec 2026) | Arcade claw machine | Pinterest claw machines, 2026-12-17 |
+| picoclaw-the-ultimate-lightweight-ai-agent (redone Dec 2026) | Entomology box with a tiny crab | Pinterest entomology boxes, 2026-12-17 |
+| why-openclaw-is-dengerous (redone Dec 2026) | Enamel danger sign on corrugated steel | Pinterest industrial warning labels, 2026-12-17 |
+| best-email-scraper-projects-github (redone Dec 2026) | Tool pegboard with painted outlines | Pinterest tool pegboards, 2026-12-17 |
+| best-trending-github-repositories-2026 (redone Dec 2026) | Jukebox title strips | Pinterest jukebox strips, 2026-12-17 |
+| vibe-coding-small-teams-custom-apps-2026 (redone Dec 2026) | Seventies looping stripes | Pinterest 70s groovy posters, 2026-12-17 |
+| building-custom-portals-with-low-code (redone Dec 2026) | Rainbow arched doorways on a checked floor | Pinterest 'coloured arches doorway illustration poster', 2026-12-17 |
+| smart-technology-operational-cost-reduction (redone Dec 2026) | Energy rating label on royal blue | in-house |
+| agentic-ai-small-business-workflows (redone Dec 2026) | Bauhaus tile grid | Pinterest Bauhaus posters, 2026-12-17 |
+| opencode-open-source-ai-agent (redone Dec 2026) | Constructivist wedge poster | Pinterest constructivism, 2026-12-17 |
+| claude-code-unlimited-opencode-zen (redone Dec 2026) | Raked zen garden from above | Pinterest zen gardens, 2026-12-17 |
+| ai-agent-runaway-cost-controls-checklist (redone Dec 2026) | Endless till receipt | Pinterest receipts, 2026-12-17 |
+| ai-browser-agents-safe-for-small-business (redone Dec 2026) | Airline safety card | Pinterest airline safety cards, 2026-12-17 |
+| best-free-ai-coding-tools-2026-solo-developers (redone Dec 2026) | Fruit stickers on orange peel | Pinterest fruit stickers, 2026-12-17 |
+| best-openclaw-agentskills-small-business-security-checked (redone Dec 2026) | Airport baggage X-ray | Pinterest X-ray luggage, 2026-12-17 |
+| claude-code-opencode-zen-cost-calculator (redone Dec 2026) | Braun-style pocket calculator | Pinterest Braun calculators, 2026-12-17 |
+| claude-cowork-vs-openclaw-small-business (redone Dec 2026) | Motel key and house key | Pinterest hotel key tags, 2026-12-17 |
+| github-copilot-promo-credits-drop-september-1 (redone Dec 2026) | Vintage fuel gauge on burgundy | Pinterest vintage gauges, 2026-12-17 |
+| github-copilot-vs-claude-code-vs-opencode (redone Dec 2026) | Diner letterboard | Pinterest letterboards, 2026-12-17 |
+| how-i-run-this-blog-claude-code-mcp-server (redone Dec 2026) | Flat-pack assembly leaflet | Pinterest IKEA manuals, 2026-12-17 |
+| indie-hacker-vibe-coding-security-checklist (redone Dec 2026) | One door, six locks | Pinterest doors with locks, 2026-12-17 |
+| kimi-k3-kimi-code-cli-vs-claude-code (redone Dec 2026) | Chinese tear-off calendar | Pinterest tear-off calendars, 2026-12-17 |
+| microsoft-copilot-cowork-vs-claude-cowork (redone Dec 2026) | Two hello-my-name-is badges on felt | Pinterest hello my name is stickers, 2026-12-17 |
+| n8n-ai-agent-node-rebuild-august-2026 (redone Dec 2026) | Row of light switches | Pinterest light switches, 2026-12-17 |
+| n8n-vs-openclaw-vs-custom-agent (redone Dec 2026) | Transit map | Pinterest Vignelli subway map, 2026-12-17 |
+| openclaw-2026-8-1-security-update (redone Dec 2026) | Patched inner tube | Pinterest vintage bandage tins, 2026-12-17 |
+| openclaw-small-business-cost-breakdown (redone Dec 2026) | Exploded burger | Pinterest exploded burgers, 2026-12-17 |
+| openclaw-vs-claude-code-vs-opencode (redone Dec 2026) | Playing cards on navy | Pinterest playing cards, 2026-12-17 |
+| picoclaw-vs-openclaw-raspberry-pi-hardware (redone Dec 2026) | Fight-night poster | Pinterest boxing posters, 2026-12-17 |
+| skills-sh-credential-theft-campaign-checklist (redone Dec 2026) | Ransom note letters | Pinterest ransom notes, 2026-12-17 |
+| spacex-cursor-acquisition-unpatched-vulnerability (redone Dec 2026) | Die-cut paper layers in pinks | Pinterest die-cut paper layers, 2026-12-17 |
+| mailgrab-v2-mcp-server-ai-coding-agents (redone Dec 2026) | Op art bulge | Pinterest op art, 2026-12-17 |
+| self-host-billionmail-bulk-email-guide (redone Dec 2026) | Security envelope linings | Pinterest security envelopes, 2026-12-17 |
+| best-ai-coding-assistants-2026-tested-and-ranked (redone Dec 2026) | County fair rosettes on gingham | Pinterest rosettes, 2026-12-17 |
+| brag-claude-code-launch-video-skill (redone Dec 2026) | Pop art comic panel | Pinterest pop-art megaphones, 2026-12-17 |
+| cursor-vs-claude-code-comparison (redone Dec 2026) | Tennis court from above | Pinterest tennis courts, 2026-12-17 |
+| google-maps-scraper-kit-claude-code-review (redone Dec 2026) | Folded city map | Pinterest folded topographic maps, 2026-12-17 |
+| how-to-self-host-n8n-installation-guide (redone Dec 2026) | Recipe card with a pot | Pinterest retro recipe cards, 2026-12-17 |
+| hyperframes-heygen-html-to-video-ai-agents (redone Dec 2026) | 35mm contact strips | Pinterest film contact sheets, 2026-12-17 |
+| n8n-vs-zapier-vs-make-comparison (redone Dec 2026) | Coin-op washers | Pinterest laundromats, 2026-12-17 |

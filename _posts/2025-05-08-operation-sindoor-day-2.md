@@ -6,9 +6,10 @@ author: oceanofanything
 permalink: /operation-sindoor-day-2-8th-may/
 tags: [india, pakistan, operation-sindoor, military-strikes, terrorism, national-security, precision-strikes, kashmir, india-pakistan-relations, counterterrorism, day-2]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-day-2-images@main/1.webp
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-day-2-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-day-2-images@main/cover-v2-800w.webp
+  alt: "Day 2 of Operation Sindoor, 8 May 2025, over mountain ridgelines drawn in ink"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-  alt: "Operation Sindoor Day 2: Tensions Escalate Between India and Pakistan"
 noindex: true
 sitemap: false
 ---

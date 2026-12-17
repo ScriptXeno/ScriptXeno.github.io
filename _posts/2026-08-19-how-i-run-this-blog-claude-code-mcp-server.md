@@ -6,8 +6,9 @@ date: 2026-08-19
 categories: [AI Agents, AI, productivity]
 tags: [Claude Code Tutorial, AI coding workflow, ai coding tools, Chirpy markdown, GitHub Pages, Claude, developer productivity, AI Assisted Development Tools]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-how-i-run-this-blog-claude-code-mcp-server-images@main/2026-08-19-how-i-run-this-blog-claude-code-mcp-server.webp
-  alt: Diagram of the five-step Claude Code and MCP server publishing pipeline used to run this blog
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-how-i-run-this-blog-claude-code-mcp-server-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-how-i-run-this-blog-claude-code-mcp-server-images@main/cover-v2-800w.webp
+  alt: "Flat-pack assembly leaflet showing how CLAUDE.md, blog-mcp and Claude Code build one Jekyll post"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

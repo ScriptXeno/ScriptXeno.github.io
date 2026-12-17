@@ -6,9 +6,9 @@ date: 2026-09-12
 categories: [AI Tools, email-scraping]
 tags: [mailgrab, MCP, ai coding tools, email-scraper, email-harvesting, web-crawler, python, automation, open-source]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/mailgrab-v2-mcp-server-ai-coding-agents-images@main/mailgrab-v2-mcp-server-ai-coding-agents.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/mailgrab-v2-mcp-server-ai-coding-agents-images@main/thumb-800w.webp
-  alt: MailGrab's concurrent crawler connecting multiple websites through a central node to an AI coding agent
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/mailgrab-v2-mcp-server-ai-coding-agents-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/mailgrab-v2-mcp-server-ai-coding-agents-images@main/cover-v2-800w.webp
+  alt: "Op art bulge around an @ sign: MailGrab v2, a concurrent crawler with an MCP server for AI agents"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: email-outreach
 ---

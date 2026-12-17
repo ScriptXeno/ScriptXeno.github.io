@@ -6,8 +6,9 @@ date: 2026-06-13
 categories: [Vibe Coding, AI Agents, AI]
 tags: [OpenCode, Open Source AI Agent, AI coding assistant, AI software development tools, Agentic AI development, Autonomous coding agent, AI code generation, OpenCode AGENTS.md guide, OpenCode local models, OpenCode with Ollama, OpenCode vs Claude Code, OpenCode vs Cursor, OpenCode vs GitHub Copilot, OpenCode vs Devin, OpenCode vs Windsurf, OpenCode vs Aider, OpenCode vs Goose, Claude Code alternative, Cursor alternative, Best AI coding agent 2026]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-13-opencode-open-source-ai-agent@main/2026-06-13-opencode-open-source-ai-agent.webp
-  alt: Among the most talked-about tools in this category is OpenCode.
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-13-opencode-open-source-ai-agent@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-13-opencode-open-source-ai-agent@main/cover-v2-800w.webp
+  alt: "Constructivist poster for OpenCode, the open source agent that works with any model"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

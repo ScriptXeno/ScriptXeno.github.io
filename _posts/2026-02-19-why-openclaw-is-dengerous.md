@@ -6,8 +6,9 @@ date: 2026-02-19
 categories: [Artificial Intelligence, LLMs, news]
 tags: [OpenClaw, agentic ai, ai agents, cybersecurity, AI safety, AI risk, AI governance]
 image:
-  path: https://cdn.jsdelivr.net/gh/oceanofanything/scriptxeno-images-2-17-26@main/2026-02-19-why-openclaw-is-dengerous.webp
-  alt: Why OpenClaw Is Dangerous If Misconfigured - A Security Playbook
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-02-19-why-openclaw-is-dengerous-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-02-19-why-openclaw-is-dengerous-images@main/cover-v2-800w.webp
+  alt: "Danger sign with a claw holding a key: OpenClaw holds your keys, lock it down first"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 ---
 ## 1) What is OpenClaw - short technical description

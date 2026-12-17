@@ -5,8 +5,9 @@ date: 2025-05-11
 categories: [Politics, South Asia, Conflict & Peace]
 tags: [india, pakistan, kashmir, ceasefire, nuclear tensions, line of control, indus waters treaty]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-11-pakistan-violates-ceasefire-agreement-images@main/1.webp
-  alt: "India-Pakistan Ceasefire Agreement"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-11-pakistan-violates-ceasefire-agreement-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-11-pakistan-violates-ceasefire-agreement-images@main/cover-v2-800w.webp
+  alt: "The word Ceasefire torn in half on a sheet of paper: India and Pakistan agreed on 10 May 2025, violations were reported within hours"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 noindex: true

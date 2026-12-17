@@ -7,9 +7,9 @@ last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [AI Tools, Developer Platforms]
 tags: [Cursor, Claude, GitHub Copilot, AI coding assistant, ai coding tools, developer productivity, VS Code fork, Cursor security vulnerability]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-cursor-vs-claude-code-comparison-images@main/2026-09-20-cursor-vs-claude-code-comparison.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-cursor-vs-claude-code-comparison-images@main/thumb-800w.webp
-  alt: "Hand-drawn illustration of Cursor and Claude Code personified as boxers facing off in a ring"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-cursor-vs-claude-code-comparison-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-cursor-vs-claude-code-comparison-images@main/cover-v2-800w.webp
+  alt: "Tennis court with Cursor at 19% and Claude Code at 46% most loved on either side of the net"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

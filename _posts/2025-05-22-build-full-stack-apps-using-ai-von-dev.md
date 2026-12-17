@@ -6,8 +6,9 @@ date: 2025-05-22
 categories: [AI Tools, Developer Platforms, news]
 tags: [Von.dev, AI IDE, vibe coding, Free AI Coding Tools, developer productivity]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-22-build-full-stack-apps-using-ai-von-dev-images@main/2025-05-22-build-full-stack-apps-using-ai-von-dev.webp
-  alt: AI-powered full-stack development with Von.dev platform
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-22-build-full-stack-apps-using-ai-von-dev-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-22-build-full-stack-apps-using-ai-von-dev-images@main/cover-v2-800w.webp
+  alt: "Closed shop shutter under a von.dev sign with a taped 404 notice: the free AI coding IDE is gone"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 noindex: true
 sitemap: false

@@ -6,9 +6,10 @@ date: 2025-05-08 10:00:00
 categories: [news, national-security]
 tags: [india, pakistan, operation-sindoor, military-strikes, terrorism, national-security, precision-strikes, kashmir, counterterrorism, operation-abhyaas, civil-defence, mock-drill, may-7-2025, maharashtra, delhi, blackout-drill, air-raid-sirens, emergency-preparedness, mha, ndma, pahalgam-attack, india-pakistan-tensions, evacuation-drill, public-safety, disaster-management, home-guards, ncc, nss, nyks, school-drills, urban-safety, rural-preparedness, communication-systems, control-rooms, shadow-control-rooms, air-force-coordination, blackout-measures, camouflaging-installations, evacuation-plans, civil-defence-districts, day-2]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-08-mock-drill-in-india-on-7th-may-images@main/1.webp
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-08-mock-drill-in-india-on-7th-may-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-08-mock-drill-in-india-on-7th-may-images@main/cover-v2-800w.webp
+  alt: "City skyline of 244 windows going dark for India's civil defence drill in 244 districts on 7 May 2025"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-  alt: "Operation Abhyaas 2025 Civil Defence Mock Drill in India"
 noindex: true
 sitemap: false
 ---

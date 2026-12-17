@@ -6,9 +6,9 @@ date: 2026-09-20 06:15:00 +0530
 categories: [automation, AI, Self-Hosting]
 tags: [n8n, Zapier, Make, workflow automation, automation tools, self-hosted, pricing]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-n8n-vs-zapier-vs-make-comparison-images@main/2026-09-20-n8n-vs-zapier-vs-make-comparison.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-n8n-vs-zapier-vs-make-comparison-images@main/thumb-800w.webp
-  alt: "Hand-drawn illustration of n8n, Zapier, and Make personified on a winner's podium, with an unclaimed trophy in front"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-n8n-vs-zapier-vs-make-comparison-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-n8n-vs-zapier-vs-make-comparison-images@main/cover-v2-800w.webp
+  alt: "Three launderette washers for n8n, Zapier and Make with their prices and what each one counts"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: self-hosted-automation
 last_modified_at: 2026-12-03 12:00:00 +0530

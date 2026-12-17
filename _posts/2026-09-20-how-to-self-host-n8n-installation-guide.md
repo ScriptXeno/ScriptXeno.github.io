@@ -6,9 +6,9 @@ date: 2026-09-20 06:10:00 +0530
 categories: [Self-Hosting, automation]
 tags: [n8n, self-hosted, docker, docker-compose, workflow automation, automation tools, linux server, ai infrastructure tools]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-how-to-self-host-n8n-installation-guide-images@main/2026-09-20-how-to-self-host-n8n-installation-guide.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-how-to-self-host-n8n-installation-guide-images@main/thumb-800w.webp
-  alt: "Hand-drawn illustration of a personified self-hosted server box holding n8n's node-chain logo, next to a sad cloud labeled n8n Cloud"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-how-to-self-host-n8n-installation-guide-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-how-to-self-host-n8n-installation-guide-images@main/cover-v2-800w.webp
+  alt: "Recipe card for self-hosted n8n listing 2 to 4 vCPU, 4 to 8 GB RAM, 40 to 80 GB SSD and one Docker Compose file"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: self-hosted-automation
 last_modified_at: 2026-12-16 14:20:00 +0530

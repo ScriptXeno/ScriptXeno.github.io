@@ -6,8 +6,9 @@ date: 2025-11-15
 categories: [chatgpt, india, AI]
 tags: [ChatGPT Go Free India, ChatGPT Go Pricing India, ChatGPT Go Features, GPT-5 India Access, AI Tools India, Free AI Tools 2025, OpenAI India Promotion, AI Content Creation India, AI for Entrepreneurs, Freelancer Tech Tools, AI for Small Business, Productivity Tools India, Ai-powered Content Creation, ChatGPT for Students, ChatGPT for Freelancers]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-15-chatgpt-go-free-in-india@main/2025-11-15-chatgpt-go-free-in-india.webp
-  alt: 12 months of ChatGPT Go for free
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-15-chatgpt-go-free-in-india@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-15-chatgpt-go-free-in-india@main/cover-v2-800w.webp
+  alt: "Indian matchbox label for ChatGPT Go, free in India for 12 months; the offer ended on 21 January 2026"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 last_modified_at: 2026-12-03 12:00:00 +0530
 ---

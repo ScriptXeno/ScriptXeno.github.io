@@ -6,8 +6,9 @@ date: 2026-06-05
 categories: [automation, email-scraping]
 tags: [email-scraper, automation, python, web-crawler, marketing, data-collection, lead-generation, mailgrab, email-harvesting, contact-extraction]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/best-email-scraper-projects-github@main/best-email-scraper-projects-github.webp
-  alt: The best projects focus not only on extracting emails but also on ensuring data quality and usability
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/best-email-scraper-projects-github@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/best-email-scraper-projects-github@main/cover-v2-800w.webp
+  alt: "Tool pegboard of 7 email scrapers on GitHub; only three tools are in place, the rest are outlines because they are unmaintained"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: email-outreach
 last_modified_at: 2026-12-03 12:00:00 +0530

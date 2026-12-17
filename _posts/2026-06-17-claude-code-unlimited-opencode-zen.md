@@ -7,8 +7,9 @@ last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [Vibe Coding, AI Agents, AI]
 tags: [Claude Code Unlimited, Claude Code Unlimited 2026, Claude Max Alternative, Opencode Zen, Opencode Zen Setup, Claude Code Configuration, Claude Code settings.json, Anthropic Compatible API, Claude Code Tutorial, Claude Code for Developers, Claude Code with MiniMax M2.5, Free AI Coding Tools, vibe coding, Open Source AI Coding Tools, OpenCode AI, Opencode CLI, Claude Code alternative, AI coding workflow]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-17-claude-code-unlimited-opencode-zen@main/2026-06-17-claude-code-unlimited-opencode-zen.webp
-  alt: Anthropic's Claude Max and Ultra plans cost $100 and $200 per month, which puts advanced AI coding workflows out of reach for many developers.
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-17-claude-code-unlimited-opencode-zen@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-17-claude-code-unlimited-opencode-zen@main/cover-v2-800w.webp
+  alt: "Raked sand garden with Claude and OpenCode stones: Claude Code and OpenCode Zen, cheaper than Max but not unlimited"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 redirect_from: [/posts/how-to-use-claude-code-unlimited-with-opencode-zen-free-alternative-to-claude-max/]
 hub: claude-code

@@ -7,8 +7,9 @@ last_modified_at: 2026-11-30 12:30:00 +0530
 categories: [AI Tools, AI, Developer Platforms]
 tags: [Free AI Coding Tools, OpenCode AI, GitHub Copilot, Opencode Zen, Claude Max Alternative]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-free-ai-coding-tools-2026-solo-developers-images@main/2026-08-19-best-free-ai-coding-tools-2026-solo-developers.webp
-  alt: Grid of six free AI coding tool tiles for solo developers
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-free-ai-coding-tools-2026-solo-developers-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-free-ai-coding-tools-2026-solo-developers-images@main/cover-v2-800w.webp
+  alt: "Fruit stickers for free AI coding tools: OpenCode, Aider, Cline, Goose and Kilo Code, no credit card needed"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---

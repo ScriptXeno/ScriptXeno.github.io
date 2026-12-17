@@ -6,9 +6,10 @@ date: 2025-05-04 10:00:00
 categories: [automation, github]
 tags: [github-badges, open-source, automation, pull-request, pull-shark, pair-extraordinaire, github-actions, productivity, developer-tools]
 image:
-  path: https://cdn.jsdelivr.net/gh/oceanofanything/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease@main/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease.png
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-04-achieve-github-badge-with-ease-images@main/cover-v2.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-04-achieve-github-badge-with-ease-images@main/cover-v2-800w.webp
+  alt: "Two embroidered merit patches for the GitHub Pull Shark and Pair Extraordinaire badges"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-  alt: "GitHub Badges"
 hub: github-projects
 ---
 
