@@ -20,3 +20,4 @@
 - 2026-12-07 (owner, chat): approved all growth fixes: sitemap resubmit, indexing requests, duplicate merges (PicoClaw, small-business), stale-content refresh "fix them along the way".
 - 2026-12-14 (owner, email 18:45): answered QuietForge Labs' AI assistant (team byline OK with named human verifier, standard terms, no indemnity); draft pending for a January slot.
 - 2026-12-16 (owner, chat): keep the guest article on testing OTP flows in CI; it runs once a draft arrives and passes review (official testing methods only).
+- 2026-12-17 (owner, chat): approved all 68 new covers from the preview page ("everything on the preview is approved"); asked by comment for the MailGrab logo on cover 1, done first.
