@@ -1,6 +1,6 @@
 # GSC Request indexing queue
 
-Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota is per Google account, so use the right Chrome: ScriptXeno = Noktis (noktisorg account); The CBD Blog = oceanofanything, shared with ndcompany.in (Noktis has no access to the CBD property, checked 2026-12-16). Daily limit is not a fixed number: oceanofanything took about 11 on 16 Dec, Noktis took 16 the same day (about 16:00-16:37 IST). One "Quota Exceeded" can be temporary (the next request often works); stop after two in a row. The window looks like a rolling 24 h, so start after the previous day's last request. Tick each one when requested. Re-inspect weekly with the claude-seo gsc_inspect.py batch.
+Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota is per Google account, so use the right Chrome: ScriptXeno = Noktis (noktisorg account); The CBD Blog = oceanofanything, shared with ndcompany.in (Noktis has no access to the CBD property, checked 2026-12-16). Daily limit is not a fixed number: oceanofanything took about 11 on 16 Dec, Noktis took 16 the same day (about 16:00-16:37 IST). On 17 Dec Noktis took 24 (16:53-18:00 IST) with 3 single "Quota Exceeded" messages that went through on retry. One "Quota Exceeded" can be temporary (the next request often works); stop after two in a row. The window looks like a rolling 24 h, so start after the previous day's last request. Tick each one when requested. Re-inspect weekly with the claude-seo gsc_inspect.py batch.
 
 ## The CBD Blog (first)
 - [x] https://thecbdblog.blogspot.com/ (requested 2026-12-15)
@@ -38,28 +38,28 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [x] https://scriptxeno.github.io/posts/vibe-coding-small-teams-custom-apps-2026/ (requested 2026-12-16)
 - [x] https://scriptxeno.github.io/posts/agentic-ai-small-business-workflows/ (requested 2026-12-16)
 - [x] https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/ (requested 2026-12-16)
-- [ ] https://scriptxeno.github.io/posts/ai-agent-runaway-cost-controls-checklist/
-- [ ] https://scriptxeno.github.io/posts/ai-browser-agents-safe-for-small-business/
+- [x] https://scriptxeno.github.io/posts/ai-agent-runaway-cost-controls-checklist/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/ai-browser-agents-safe-for-small-business/ (requested 2026-12-17)
 - [x] https://scriptxeno.github.io/posts/best-openclaw-agentskills-small-business-security-checked/ (requested 2026-12-16)
-- [ ] https://scriptxeno.github.io/posts/claude-code-opencode-zen-cost-calculator/
-- [ ] https://scriptxeno.github.io/posts/claude-cowork-vs-openclaw-small-business/
-- [ ] https://scriptxeno.github.io/posts/github-copilot-promo-credits-drop-september-1/
-- [ ] https://scriptxeno.github.io/posts/how-i-run-this-blog-claude-code-mcp-server/
-- [ ] https://scriptxeno.github.io/posts/indie-hacker-vibe-coding-security-checklist/
-- [ ] https://scriptxeno.github.io/posts/kimi-k3-kimi-code-cli-vs-claude-code/
-- [ ] https://scriptxeno.github.io/posts/microsoft-copilot-cowork-vs-claude-cowork/
-- [ ] https://scriptxeno.github.io/posts/n8n-ai-agent-node-rebuild-august-2026/
-- [ ] https://scriptxeno.github.io/posts/n8n-vs-openclaw-vs-custom-agent/
-- [ ] https://scriptxeno.github.io/posts/openclaw-2026-8-1-security-update/
-- [ ] https://scriptxeno.github.io/posts/openclaw-small-business-cost-breakdown/
-- [ ] https://scriptxeno.github.io/posts/openclaw-vs-claude-code-vs-opencode/
-- [ ] https://scriptxeno.github.io/posts/picoclaw-vs-openclaw-raspberry-pi-hardware/
-- [ ] https://scriptxeno.github.io/posts/skills-sh-credential-theft-campaign-checklist/
-- [ ] https://scriptxeno.github.io/posts/spacex-cursor-acquisition-unpatched-vulnerability/
-- [ ] https://scriptxeno.github.io/posts/mailgrab-v2-mcp-server-ai-coding-agents/
-- [ ] https://scriptxeno.github.io/posts/self-host-billionmail-bulk-email-guide/
-- [ ] https://scriptxeno.github.io/posts/best-ai-coding-assistants-2026-tested-and-ranked/
-- [ ] https://scriptxeno.github.io/posts/how-to-self-host-n8n-installation-guide/
-- [ ] https://scriptxeno.github.io/posts/n8n-vs-zapier-vs-make-comparison/
-- [ ] https://scriptxeno.github.io/posts/cursor-vs-claude-code-comparison/
-- [ ] https://scriptxeno.github.io/posts/google-maps-scraper-kit-claude-code-review/
+- [x] https://scriptxeno.github.io/posts/claude-code-opencode-zen-cost-calculator/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/claude-cowork-vs-openclaw-small-business/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/github-copilot-promo-credits-drop-september-1/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/how-i-run-this-blog-claude-code-mcp-server/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/indie-hacker-vibe-coding-security-checklist/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/kimi-k3-kimi-code-cli-vs-claude-code/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/microsoft-copilot-cowork-vs-claude-cowork/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/n8n-ai-agent-node-rebuild-august-2026/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/n8n-vs-openclaw-vs-custom-agent/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/openclaw-2026-8-1-security-update/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/openclaw-small-business-cost-breakdown/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/openclaw-vs-claude-code-vs-opencode/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/picoclaw-vs-openclaw-raspberry-pi-hardware/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/skills-sh-credential-theft-campaign-checklist/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/spacex-cursor-acquisition-unpatched-vulnerability/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/mailgrab-v2-mcp-server-ai-coding-agents/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/self-host-billionmail-bulk-email-guide/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/best-ai-coding-assistants-2026-tested-and-ranked/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/how-to-self-host-n8n-installation-guide/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/n8n-vs-zapier-vs-make-comparison/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/cursor-vs-claude-code-comparison/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/google-maps-scraper-kit-claude-code-review/ (requested 2026-12-17)
