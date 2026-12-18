@@ -17,7 +17,7 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [x] https://scriptxeno.github.io/posts/self-hosted-ai-assistant/ (requested 2026-12-15)
 - [x] https://scriptxeno.github.io/posts/best-mcp-servers-claude-code/ (requested 2026-12-15)
 - [x] https://scriptxeno.github.io/posts/open-source-zapier-alternatives/ (requested 2026-12-16)
-- [ ] https://scriptxeno.github.io/posts/agents-md-vs-claude-md/ (live 2026-12-18 09:00, not before)
+- [ ] https://scriptxeno.github.io/posts/agents-md-vs-claude-md/ (live 2026-12-18, answers 200 since 09:45 IST; request next)
 - [x] https://scriptxeno.github.io/posts/claude-code-skills-guide/ (requested 2026-12-16)
 - [x] https://scriptxeno.github.io/posts/trending-github-repos-fall-2026/ (requested 2026-12-16)
 - [x] https://scriptxeno.github.io/posts/claude-code-hooks-examples/ (requested 2026-12-16)
