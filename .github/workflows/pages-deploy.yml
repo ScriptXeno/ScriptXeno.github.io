@@ -16,7 +16,7 @@ on:
   # build runs after its date and time (Asia/Kolkata, per _config.yml). GitHub's cron is often late, so
   # a single daily run could miss a post by a day; every 3 hours keeps the delay short.
   schedule:
-    - cron: "23 */3 * * *"
+    - cron: "35 */3 * * *"  # 03:35 UTC = 09:05 IST, just after the usual 09:00 post time
 
 permissions:
   contents: read
