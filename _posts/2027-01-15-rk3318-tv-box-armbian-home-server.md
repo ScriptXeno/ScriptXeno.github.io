@@ -170,7 +170,7 @@ So why did the Multitool say it had finished? In [multitool.sh](https://github.c
 ERR=$?
 ```
 
-`$?` holds the exit status of the last command in a pipeline, which is `dialog`, the progress bar. The script doesn't set `pipefail`, and `dd`'s own "No space left on device" message is sent to `/dev/null`. When `dd` fails, the progress bar still closes normally and the script prints "Backup has been completed!". The restore function uses the same pattern.
+`$?` holds the exit status of the last command in a pipeline, which is `dialog`, the progress bar. The script doesn't set `pipefail`, and `dd`'s own "No space left on device" message is sent to `/dev/null`. When `dd` fails, the progress bar still closes normally and the script prints "Backup has been completed!". The restore function uses the same pattern. I reported it to the maintainer with a suggested fix as [issue #15](https://github.com/paolosabatino/multitool/issues/15).
 
 What to do about it:
 
