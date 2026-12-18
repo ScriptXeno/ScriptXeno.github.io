@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Narrow:wght@600;700&display=block">
+<style>*{margin:0;box-sizing:border-box}html,body{width:1200px;height:630px;overflow:clip}
+:root{--floor:#e9e2d3;--ink:#1c1b1f;--gz:#24395c;--br:#1f6f73;--zs:#d4562a;--tag:#f4e3b0}
+text{font-family:"Archivo Narrow";font-weight:700;fill:var(--ink)}.h{font-family:Anton;letter-spacing:-1px}</style></head>
+<body><svg width="1200" height="630" viewBox="0 0 1200 630" style="position:absolute;inset:0">
+<defs>
+  <pattern id="tiles" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="#e9e2d3"/><path d="M0 0H120V120" fill="none" stroke="#d8cfbc" stroke-width="3"/></pattern>
+  <!-- one case: 230 wide; height set per use by scaling y from the floor line -->
+</defs>
+<rect width="1200" height="630" fill="url(#tiles)"/>
+<rect y="560" width="1200" height="70" fill="#d8cfbc"/>
+
+<text class="h" x="60" y="112" font-size="92">Zstd vs Brotli vs Gzip</text>
+<text x="62" y="162" font-size="34" style="fill:#4a463d">2,000 homepages, compressed and timed</text>
+
+<!-- heights are the median compressed page: gzip 6 = 20.5 KB, Brotli 5 = 18.4 KB, zstd 3 = 21.1 KB, at 16 px per KB -->
+<g id="gz" transform="translate(-326 0)">
+  <rect x="452" y="232" width="20" height="60" rx="6" fill="#55595f"/><rect x="530" y="232" width="20" height="60" rx="6" fill="#55595f"/><rect x="446" y="222" width="110" height="18" rx="9" fill="#55595f"/>
+  <rect x="386" y="284" width="230" height="328" rx="26" fill="var(--gz)"/>
+  <rect x="410" y="304" width="14" height="288" rx="7" fill="#1a2b47"/><rect x="458" y="304" width="14" height="288" rx="7" fill="#1a2b47"/><rect x="530" y="304" width="14" height="288" rx="7" fill="#1a2b47"/><rect x="578" y="304" width="14" height="288" rx="7" fill="#1a2b47"/>
+  <circle cx="420" cy="614" r="12" fill="var(--ink)"/><circle cx="582" cy="614" r="12" fill="var(--ink)"/>
+</g>
+<g id="br" transform="translate(-175 0)">
+  <rect x="726" y="266" width="20" height="60" rx="6" fill="#55595f"/><rect x="804" y="266" width="20" height="60" rx="6" fill="#55595f"/><rect x="720" y="256" width="110" height="18" rx="9" fill="#55595f"/>
+  <rect x="660" y="318" width="230" height="294" rx="26" fill="var(--br)"/>
+  <rect x="684" y="338" width="14" height="254" rx="7" fill="#17575a"/><rect x="732" y="338" width="14" height="254" rx="7" fill="#17575a"/><rect x="804" y="338" width="14" height="254" rx="7" fill="#17575a"/><rect x="852" y="338" width="14" height="254" rx="7" fill="#17575a"/>
+  <circle cx="694" cy="614" r="12" fill="var(--ink)"/><circle cx="856" cy="614" r="12" fill="var(--ink)"/>
+</g>
+<g id="zs" transform="translate(-24 0)">
+  <rect x="1000" y="222" width="20" height="60" rx="6" fill="#55595f"/><rect x="1078" y="222" width="20" height="60" rx="6" fill="#55595f"/><rect x="994" y="212" width="110" height="18" rx="9" fill="#55595f"/>
+  <rect x="934" y="274" width="230" height="338" rx="26" fill="var(--zs)"/>
+  <rect x="958" y="294" width="14" height="298" rx="7" fill="#b2451f"/><rect x="1006" y="294" width="14" height="298" rx="7" fill="#b2451f"/><rect x="1078" y="294" width="14" height="298" rx="7" fill="#b2451f"/><rect x="1126" y="294" width="14" height="298" rx="7" fill="#b2451f"/>
+  <circle cx="968" cy="614" r="12" fill="var(--ink)"/><circle cx="1130" cy="614" r="12" fill="var(--ink)"/>
+</g>
+
+<!-- luggage tags, strapped to each handle -->
+<g>
+  <path d="M174 240 L144 330" stroke="var(--ink)" stroke-width="4" fill="none"/>
+  <g transform="translate(72 330) rotate(-4)"><rect id="t1" width="190" height="150" rx="14" fill="var(--tag)" stroke="var(--ink)" stroke-width="4"/><circle cx="95" cy="20" r="8" fill="var(--floor)" stroke="var(--ink)" stroke-width="3"/>
+    <text data-in="t1" x="22" y="74" font-size="40">gzip 6</text><text data-in="t1" x="22" y="110" font-size="30">52 MB/s</text><text data-in="t1" x="22" y="138" font-size="28" style="fill:#5b5547">20.5 KB</text></g>
+  <path d="M599 274 L571 364" stroke="var(--ink)" stroke-width="4" fill="none"/>
+  <g transform="translate(497 364) rotate(3)"><rect id="t2" width="190" height="150" rx="14" fill="var(--tag)" stroke="var(--ink)" stroke-width="4"/><circle cx="95" cy="20" r="8" fill="var(--floor)" stroke="var(--ink)" stroke-width="3"/>
+    <text data-in="t2" x="22" y="74" font-size="40">Brotli 5</text><text data-in="t2" x="22" y="110" font-size="30">51 MB/s</text><text data-in="t2" x="22" y="138" font-size="28" style="fill:#5b5547">18.4 KB</text></g>
+  <path d="M1024 230 L994 320" stroke="var(--ink)" stroke-width="4" fill="none"/>
+  <g transform="translate(922 320) rotate(-3)"><rect id="t3" width="190" height="150" rx="14" fill="var(--tag)" stroke="var(--ink)" stroke-width="4"/><circle cx="95" cy="20" r="8" fill="var(--floor)" stroke="var(--ink)" stroke-width="3"/>
+    <text data-in="t3" x="22" y="74" font-size="40">zstd 3</text><text data-in="t3" x="22" y="110" font-size="30">277 MB/s</text><text data-in="t3" x="22" y="138" font-size="28" style="fill:#5b5547">21.1 KB</text></g>
+</g>
+</svg></body></html>
