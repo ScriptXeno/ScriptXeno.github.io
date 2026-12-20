@@ -8,6 +8,7 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [x] https://thecbdblog.blogspot.com/2026/12/is-cbd-legal-in-uk.html (requested 2026-12-15)
 - [x] https://thecbdblog.blogspot.com/2026/12/does-cbd-help-anxiety.html (requested 2026-12-16)
 - [x] https://thecbdblog.blogspot.com/2026/12/how-to-read-cbd-lab-report.html (requested 2026-12-18)
+- [x] https://thecbdblog.blogspot.com/2026/12/does-cbd-help-you-sleep.html (requested 2026-12-20)
 
 ## ScriptXeno (traffic order, then the rest)
 - [x] https://scriptxeno.github.io/posts/best-trending-github-repositories-2026/ (requested 2026-12-15)
@@ -64,3 +65,4 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [x] https://scriptxeno.github.io/posts/n8n-vs-zapier-vs-make-comparison/ (requested 2026-12-17)
 - [x] https://scriptxeno.github.io/posts/cursor-vs-claude-code-comparison/ (requested 2026-12-17)
 - [x] https://scriptxeno.github.io/posts/google-maps-scraper-kit-claude-code-review/ (requested 2026-12-17)
+- [x] https://scriptxeno.github.io/posts/number-systems-for-programmers/ (requested 2026-12-20)
