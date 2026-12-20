@@ -17,6 +17,10 @@ on:
   # a single daily run could miss a post by a day; every 3 hours keeps the delay short.
   schedule:
     - cron: "35 */3 * * *"  # 03:35 UTC = 09:05 IST, just after the usual 09:00 post time
+    # GitHub sometimes drops scheduled runs (both 00:35 and 03:35 UTC were skipped on 2026-12-20),
+    # so two extra tries in the post-time window.
+    - cron: "52 3 * * *"  # 09:22 IST
+    - cron: "17 4 * * *"  # 09:47 IST
 
 permissions:
   contents: read
