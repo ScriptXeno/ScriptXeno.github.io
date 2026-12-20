@@ -63,3 +63,7 @@ dragoi:
 # Guest author (Jan 2027), free editorial contribution: plain-text byline, ToolKnit linked once, nofollow, in the author note.
 henry:
   name: Henry (Zihang Dong)
+
+# Guest author (Jan 2027), free editorial contribution: plain-text byline, Bitpont linked once, nofollow, in the author note.
+viorel:
+  name: Viorel Ciprian Brisc
