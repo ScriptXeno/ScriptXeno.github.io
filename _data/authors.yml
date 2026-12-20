@@ -59,3 +59,7 @@ zuchhuang:
 # Guest author (Jan 2027), free editorial contribution: plain-text byline, NexonHost linked once, nofollow, in the author note.
 dragoi:
   name: Dragoi B.
+
+# Guest author (Jan 2027), free editorial contribution: plain-text byline, ToolKnit linked once, nofollow, in the author note.
+henry:
+  name: Henry (Zihang Dong)

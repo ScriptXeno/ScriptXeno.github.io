@@ -99,3 +99,4 @@ colour); never copy a pin or someone else's artwork. Build in HTML/CSS with `cov
 | n8n-vs-zapier-vs-make-comparison (redone Dec 2026) | Coin-op washers | Pinterest laundromats, 2026-12-17 |
 | rk3318-tv-box-armbian-home-server | Hardware-store blister pack on a peg hook, owner's real board photo in the bubble | retail blister card guides + Hongkiat vintage packaging roundup, 2026-12-18 |
 | zstd-vs-brotli-vs-gzip | Three hard-shell suitcases sized by median compressed page, luggage tags with speed and size | none (drawn with FussyBowerbird v0.1.0, check clean), 2026-12-18 |
+| building-133-browser-tools-solo-developer | Street vending machine of tool packets, every tag "free", the aim trainer dropping into the tray | web search for flat Japanese vending machine posters, 2026-12-20 |
