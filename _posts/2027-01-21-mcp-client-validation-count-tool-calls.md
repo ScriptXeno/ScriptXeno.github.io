@@ -154,6 +154,7 @@ Blocked locally | 'b' is a required property
 tools/call requests = 0
 Result = 5 | tools/call requests = 1
 ```
+{: .nolineno .wrap-lines }
 
 My environment also printed a Pydantic settings warning about the `lifespan` annotation on standard error. The process exited successfully and all the assertions passed.
 

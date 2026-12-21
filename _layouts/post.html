@@ -176,7 +176,10 @@ script_includes:
       "
     >
       <div class="license-wrapper">
-        {% if site.data.locales[lang].copyright.license.template %}
+        {% if page.guest %}
+          {% comment %} Guest posts stay the author's copyright; the CC BY footer is for staff posts only. {% endcomment %}
+          &copy; {{ page.date | date: '%Y' }} {{ site.data.authors[page.author].name | default: page.author }}. Published on ScriptXeno with the author's permission.
+        {% elsif site.data.locales[lang].copyright.license.template %}
           {% capture _replacement %}
         <a href="{{ site.data.locales[lang].copyright.license.link }}">
           {{ site.data.locales[lang].copyright.license.name }}

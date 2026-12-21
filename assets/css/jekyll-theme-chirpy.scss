@@ -23,3 +23,9 @@
   -o-border-radius: 12px;
 }
 
+
+/* Program output that must show whole lines on every screen: add {: .wrap-lines } under the fenced block. */
+.wrap-lines pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
