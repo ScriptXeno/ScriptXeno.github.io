@@ -2,7 +2,7 @@
 title: "Browser Automation Tools for AI Agents, Compared (Dec 2026)"
 description: "Browser automation tools for AI agents in Dec 2026: Playwright MCP, Chrome DevTools MCP, browser-use, Stagehand and hosted browsers, with setup and security."
 author: oceanofanything
-date: 2026-12-30 09:00:00 +0530
+date: 2027-01-31 09:00:00 +0530
 categories: [AI Agents, Developer Platforms]
 tags: [MCP, Claude Code, python, browser automation]
 image:
