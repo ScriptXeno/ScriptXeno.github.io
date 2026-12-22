@@ -67,3 +67,7 @@ henry:
 # Guest author (Jan 2027), free editorial contribution: plain-text byline, Bitpont linked once, nofollow, in the author note.
 viorel:
   name: Viorel Ciprian Brisc
+
+# Guest author (Jan 2027), free editorial contribution: team byline with a named human verifier (Sherdon), Apify actor linked once, nofollow, in the author note.
+quietforge:
+  name: QuietForge Labs
