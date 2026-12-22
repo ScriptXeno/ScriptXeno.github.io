@@ -78,7 +78,7 @@ text{font-family:"Shrikhand";fill:var(--a)}
         g += f'<path d="M{900-r} 318A{r} {r} 0 0 1 900 {318-r}H1220" fill="none" stroke="var(--{c})" stroke-width="36.6"/>'
     g += '<circle cx="900" cy="318" r="62" fill="var(--c)"/>'
     g += '<text x="56" y="172" font-size="142">Vibe</text><text x="56" y="306" font-size="142">Coding</text>'
-    g += '<text x="62" y="374" font-size="35" style="fill:var(--b)">Custom apps, up to 70% less</text>'
+    g += '<text x="62" y="374" font-size="35" style="fill:var(--b)">Small apps, real costs</text>'
     return page(fonts('family=Shrikhand'), css, canvas(g))
 
 
