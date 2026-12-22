@@ -1,157 +1,96 @@
 ---
-title: Benchmark's $75M Manus AI Bet Faces U.S. Treasury Review
-description: Benchmark's $75M bet on Manus AI, a Cayman-incorporated China-linked startup, faces a U.S. Treasury review over 2023 China-tech investment rules.
+title: "What Happened to Manus AI? Benchmark, the US Treasury Review, Meta and China"
+seo_title: "Manus AI Timeline: Benchmark, US Treasury, Meta, China"
+description: "Manus AI was reviewed by the US Treasury, bought by Meta, blocked by China and is independent again. The dates, the sources and what it means if you use it."
 author: oceanofanything
 date: 2025-05-10
+last_modified_at: 2026-12-23 12:00:00 +0530
 tags: [ai agents, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-chinese-startup-ai-manus-under-us-review-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-chinese-startup-ai-manus-under-us-review-images@main/cover-v2-800w.webp
   alt: "Banknote-style cover: Manus AI, $75M round led by Benchmark, under US Treasury review"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-twitter_embed: "true"
-category: [AI, Google]
+categories: [Artificial Intelligence, LLMs, news]
 ---
-## Benchmark's Investment in Chinese AI Startup Manus Under U.S. Review
+Manus makes an AI agent that carries out tasks such as research and building slides or websites. In 20 months it has been questioned by the US Treasury, sold to Meta for about $2 billion, and taken back out of Meta because China said no.
 
-Benchmark, one of Silicon Valley's most prominent venture capital firms, led a $75 million funding round into Manus AI, a fast-growing startup in the AI agent space. According to [Semafor's original reporting](https://www.semafor.com/article/05/09/2025/us-treasury-examining-benchmark-capitals-ties-to-chinese-startup-manus-ai), the U.S. Treasury Department has opened a review to determine whether the investment complies with 2023 rules restricting American financial flows into Chinese technology ventures.
+It's an independent company again. This is what happened, in order, with a source for each step.
 
-## Table of Contents
+> **In short:** Benchmark led a $75 million investment in Manus in 2025, and the US Treasury asked whether it broke the rules on American money going into Chinese AI. No result was ever made public. Meta bought Manus in December 2025, China ordered the sale undone in April 2026, and Manus was independent again by 1 September. In October it raised more than $500 million. Some users had to back up their data in August or lose it.
+{: .prompt-tip }
 
-- [Benchmark's Investment in Chinese AI Startup Manus Under U.S. Review](#benchmarks-investment-in-chinese-ai-startup-manus-under-us-review)
-  - [Table of Contents](#table-of-contents)
-  - [Understanding the Core Players](#understanding-the-core-players)
-    - [Benchmark](#benchmark)
-    - [Manus AI](#manus-ai)
-    - [The U.S. Treasury's Role in Foreign Investments](#the-us-treasurys-role-in-foreign-investments)
-  - [The Deal That Sparked Scrutiny](#the-deal-that-sparked-scrutiny)
-    - [A $75 Million Round](#a-75-million-round)
-    - [Valuation and Market Reaction](#valuation-and-market-reaction)
-    - [Legal Structuring and Cayman Islands Incorporation](#legal-structuring-and-cayman-islands-incorporation)
-  - [The 2023 U.S. Restrictions Explained](#the-2023-us-restrictions-explained)
-    - [Why the U.S. Is Concerned About Chinese Tech](#why-the-us-is-concerned-about-chinese-tech)
-    - [Key Restrictions Affecting Venture Capital](#key-restrictions-affecting-venture-capital)
-    - [How These Restrictions Apply to Manus AI](#how-these-restrictions-apply-to-manus-ai)
-  - [Benchmark's Legal Defense](#benchmarks-legal-defense)
-  - [Public Backlash and Industry Tensions](#public-backlash-and-industry-tensions)
-    - [Delian Asparouhov Sounds Off](#delian-asparouhov-sounds-off)
-    - [Industry Polarization](#industry-polarization)
-  - [Strategic Implications for Startups and VCs](#strategic-implications-for-startups-and-vcs)
-    - [A Stricter Due Diligence Standard](#a-stricter-due-diligence-standard)
-    - [Founders Face a Harder Choice](#founders-face-a-harder-choice)
-    - [VCs Must Rethink Their Global Thesis](#vcs-must-rethink-their-global-thesis)
-  - [What Comes Next](#what-comes-next)
-  - [What changed since May 2025](#what-changed-since-may-2025)
-  - [Final Thoughts](#final-thoughts)
+## Timeline
 
-## Understanding the Core Players
+| Date | What happened |
+|---|---|
+| 2022 | Manus's parent company, Butterfly Effect, is founded in Beijing |
+| 2 January 2025 | US rules on investing in Chinese AI, chips and quantum technology [take effect](https://home.treasury.gov/policy-issues/international/outbound-investment-program) |
+| 9 May 2025 | [Semafor reports](https://www.semafor.com/article/05/09/2025/us-treasury-examining-benchmark-capitals-ties-to-chinese-startup-manus-ai) that the US Treasury is asking about the $75 million round led by Benchmark |
+| July 2025 | Manus closes its offices in China and moves to Singapore, [according to Reuters](https://finance.yahoo.com/sectors/technology/articles/china-orders-meta-unwind-2-154056185.html) |
+| 29 December 2025 | Meta buys Manus. Reports put the price at $2 billion or slightly more |
+| January 2026 | China's commerce ministry opens an inquiry |
+| 27 April 2026 | China's state planner, the NDRC, bans the purchase and [orders both sides to undo it](https://techcrunch.com/2026/04/27/china-vetoes-metas-2b-manus-deal-after-months-long-probe/) |
+| 11 August 2026 | Manus says it will be independent again and [tells some users to back up their data](https://manus.im/blog/a-note-to-our-users) |
+| 1 September 2026 | Manus says it has [formally resumed independent operations](https://manus.im/blog/manus-resumes-independent-operations) |
+| 8 October 2026 | Butterfly Effect announces a round of [more than $500 million](https://thenextweb.com/news/manus-raises-500m-after-meta-exit), led by Boyu Capital and IDG Capital |
 
-### Benchmark
+## Why the US Treasury looked at Benchmark
 
-Benchmark has long been a major force in tech investing, backing early-stage successes like Uber, Twitter, and eBay. Its investment in Manus AI signals confidence in the startup's market potential, and it also raises questions about risk tolerance as regulatory scrutiny of Chinese tech investment tightens.
+Since January 2025, US investors have had to report some investments in Chinese AI, chip and quantum companies, and some are banned outright. The rules follow an executive order from August 2023.
 
-### Manus AI
+The question was whether Manus counted. Semafor reported that Benchmark's lawyers had decided it didn't, mainly because Manus doesn't train its own AI models. It builds on models made by others, which people in the industry call a "wrapper". The parent company was also registered in the Cayman Islands and kept its data on servers outside China.
 
-Manus AI builds "wrapper" products around existing AI models, making them more accessible for businesses and consumers. These wrappers act as interfaces, letting users interact with models like GPT or Claude in more task-oriented ways rather than through a raw chat interface. Manus's own system prompt has even turned up in a [public collection of leaked LLM system prompts](/posts/leaked-llm-system-prompts/).
+Not everyone agreed. Josh Wolfe of Lux Capital said the investment "makes zero sense", and Delian Asparouhov of Founders Fund criticised it as well.
 
-Recently valued at half a billion dollars, Manus has become one of the more closely watched names in the AI agent space, and its ties to China and its corporate structure have drawn attention from U.S. regulators.
+**How did the review end?** I found no public answer. Benchmark and the Treasury declined to comment at the time, and none of the later reports I read give a result. If you see a page saying Benchmark was cleared or fined, check where that comes from.
 
-### The U.S. Treasury's Role in Foreign Investments
+The rules have moved on since. Congress wrote outbound investment limits into law in December 2025, and in October 2026 the Treasury proposed new regulations to put that law into practice. Comments closed on 7 December 2026.
 
-As part of its national security mandate, the U.S. Treasury, through the Committee on Foreign Investment in the United States (CFIUS) and the newer Outbound Investment Security Program, monitors and sometimes restricts transactions that could transfer sensitive technology or expertise to countries the U.S. considers strategic competitors. A 2023 executive order expanded that scope, particularly for AI, quantum computing, and semiconductors.
+## Why China blocked the Meta deal
 
-## The Deal That Sparked Scrutiny
+The NDRC's notice said foreign investment in Manus was prohibited and told the parties to withdraw. It didn't explain why. Some sites say it was about technology exports, but Reuters and TechCrunch both reported that no reason was given.
 
-### A $75 Million Round
+Two details show how serious it was. Reuters reported that Manus's chief executive and chief scientist were called to Beijing in March and then barred from leaving the country. And the order came about four months after the deal had closed, when roughly 100 Manus staff had already moved into Meta's Singapore offices.
 
-Benchmark's investment in Manus AI was widely covered when it happened. A $75 million round is large for an early-stage startup, especially one still in the infrastructure and tooling phase, and a top-tier firm like Benchmark leading it lent the deal immediate credibility.
+Meta said the purchase "complied fully with applicable law". It cut Manus off from its data systems in June, and Manus's early investors moved to buy the company back at the $2 billion price.
 
-But that same investment is what has since drawn regulatory attention.
+So a company that left China, with its base in Singapore, still needed Beijing's agreement to be sold. That's the part other founders with Chinese roots are likely to remember.
 
-### Valuation and Market Reaction
+## If you use Manus
 
-Manus's $500 million valuation puts it among the more richly valued startups in the AI agent space. Investors see [AI agents as a likely next wave](/posts/agentic-ai-small-business-workflows/) after foundation models, and Manus has positioned itself as an early mover there.
+**Your data from the Meta period.** Manus deleted data that certain users had created on or after 29 December 2025. Those users had until 7:59 a.m. Singapore time on 23 August 2026 to make a backup. Manus said it had to do this to follow regulations in some places, and that it wasn't a security breach.
 
-Valuations at that level also draw more scrutiny, particularly when a startup's ownership and operations touch a country the U.S. treats as a strategic competitor.
+**If you made a backup but never restored it,** you still can. Manus says there's no deadline, and the tool is at manus.im/backup.
 
-### Legal Structuring and Cayman Islands Incorporation
+**If you didn't make one,** I found nothing saying the deleted data can be recovered. Contact Manus support and ask.
 
-Manus AI is incorporated in the Cayman Islands, a structure commonly used by companies with Chinese ties to raise foreign capital (Alibaba and Tencent both use similar structures).
+**What to do from now on.** This applies to any AI service, not just this one:
 
-On paper, that makes Manus a Cayman entity, not a Chinese one. Its underlying operations, team locations, and data-handling practices are the part actually under Treasury's review.
+- Download finished work when it's done. Don't use the tool as storage.
+- Keep your prompts and instructions in your own files, so you can move.
+- Check that you can sign in with an email address. Manus couldn't email users who had signed up with Apple or Facebook, so they only saw the warning inside the app.
 
-## The 2023 U.S. Restrictions Explained
+If you're choosing an agent for work, my guide to [agentic AI for small businesses](/posts/agentic-ai-small-business-workflows/) covers what to hand over first. For one that runs on your own computer, see [what OpenClaw is and how safe it is](/posts/openclaw-ai-agent-automates-everything-for-free/).
 
-### Why the U.S. Is Concerned About Chinese Tech
+## FAQ
 
-U.S. policymakers have treated Chinese AI development as a national security question for several administrations now, not just because of chatbots and consumer products, but because the same underlying technology has surveillance, defense, and cybersecurity applications.
+### Does Meta own Manus?
 
-China's AI investment is substantial, and the U.S. government's position is that ties between Chinese firms and the state, whether formal or informal, make U.S. investment in Chinese AI companies a meaningful risk to manage.
+No. Meta bought it in December 2025, but China ordered the sale undone in April 2026. Manus has been independent again since 1 September 2026.
 
-### Key Restrictions Affecting Venture Capital
+### Is Manus a Chinese company?
 
-In August 2023, the U.S. introduced rules that prohibit, or require formal notification for, U.S. investors funding Chinese companies in a set of designated critical-technology sectors. AI is on that list.
+It was founded in Beijing in 2022 and moved to Singapore in 2025. China still had enough say over it to block its sale.
 
-These rules look past where a company is legally incorporated and weigh where it actually operates, develops its technology, and hires, which is why Manus's Cayman registration alone doesn't settle the question.
+### Did the US Treasury punish Benchmark over Manus?
 
-### How These Restrictions Apply to Manus AI
+There's no public record of it that I could find. The inquiry was reported in May 2025, and no outcome has been announced.
 
-Per Semafor's reporting, Benchmark's legal counsel concluded Manus was outside the restrictions' scope because it doesn't develop its own foundation models and isn't legally domiciled in China.
+### How much is Manus worth?
 
-Treasury is reportedly examining whether Manus's actual operations tie it closely enough to China to change that conclusion.
+It hasn't said. Meta agreed to pay about $2 billion, and Bloomberg reported in September 2026 that the new round valued it at about $4 billion.
 
-## Benchmark's Legal Defense
+### Does Manus have its own AI model?
 
-Benchmark's legal team reportedly justified the investment on the grounds that Manus AI does not build its own foundation models. Instead, it builds interfaces on top of existing models from providers like OpenAI and Anthropic. That distinction, the argument goes, places Manus outside the direct scope of the restrictions.
-
-Benchmark's team also pointed to Manus's Cayman Islands incorporation as evidence it isn't "China-based" under the letter of the law. Critics counter that this kind of structuring means less than it appears to if a company's core operations, developers, and data handling still sit under Chinese jurisdiction or influence.
-
-It's a familiar approach in venture law: comply with the rules as written while operating close to their edge. Whether the current regulatory climate tolerates that is the open question this review is actually about.
-
-## Public Backlash and Industry Tensions
-
-### Delian Asparouhov Sounds Off
-
-One of the most vocal critics of the deal was Founders Fund partner Delian Asparouhov, who posted on X (formerly Twitter) that Benchmark's partners are "def assets to China." Lux Capital co-founder Josh Wolfe was similarly blunt, calling the investment a deal that "makes zero sense."
-
-{% raw %}
-<div id="tweet-container" data-tweet-id="1920969526864134650"></div>
-{% endraw %}
-
-The criticism has sparked wider debate in the tech community about national security, AI development ethics, and investor responsibility in cross-border deals.
-
-### Industry Polarization
-
-Some in the startup world see Manus as unfairly singled out. Others view Benchmark's move as reckless given the current regulatory climate. Either way, the episode has surfaced a real split among U.S. venture firms between those still pursuing a global investment thesis and those pulling back toward domestic-only bets.
-
-That tension is likely to shape venture capital decisions in AI, quantum computing, and semiconductors for the next several years, not just this one deal.
-
-## Strategic Implications for Startups and VCs
-
-### A Stricter Due Diligence Standard
-
-This case sets a real precedent. Startups touching AI, quantum computing, biotech, or semiconductors should expect stricter vetting going forward, not just from their own investors but from regulators watching in something closer to real time.
-
-U.S. venture funds may increasingly need national security counsel alongside their usual legal teams, and cross-border deals in these sectors will likely take longer and carry more compliance overhead than they used to.
-
-### Founders Face a Harder Choice
-
-AI startups with ties to China, or teams split across both countries, will face growing pressure to align clearly with one market. Operating comfortably in both the U.S. and Chinese markets at once is likely to get harder, not easier, in the next few years.
-
-### VCs Must Rethink Their Global Thesis
-
-Investment theses built in the 2010s, when capital moved fairly freely across borders into promising tech, don't map cleanly onto the current regulatory environment. Investors now have to weigh regulatory survivability alongside expected return when deciding where to put capital to work.
-
-## What Comes Next
-
-At the time of Semafor's May 2025 report, the U.S. Treasury's review was ongoing, and Benchmark, Manus, and the Treasury Department all declined to comment publicly on its status.
-
-Regardless of the outcome, this case is likely to be referenced going forward as an early, concrete example of how the 2023 restrictions actually get applied to a real venture deal, not just how they read on paper.
-
-## What changed since May 2025
-
-Manus moved its headquarters from China to Singapore around mid-2025, and in December 2025 Meta announced it was buying the company in a deal reported at about $2 billion. That deal did not survive: on April 27, 2026, China's National Development and Reform Commission blocked it and ordered both sides to unwind the acquisition ([TechCrunch](https://techcrunch.com/2026/04/27/china-vetoes-metas-2b-manus-deal-after-months-long-probe/)). Meta split off Manus's operations and data access in June ([Bloomberg](https://www.bloomberg.com/news/articles/2026-06-11/meta-severs-manus-data-access-after-china-orders-buyout-unwound)), and in August Manus said it would soon return to operating as an independent company ([Yahoo Finance](https://sg.finance.yahoo.com/news/manus-resume-independent-operations-unwind-071844539.html)). We found no public report of how the U.S. Treasury review of Benchmark's investment ended. In the end, the regulator that undid Manus's biggest deal was Beijing, not Washington.
-
-## Final Thoughts
-
-Benchmark's investment in Manus AI is a useful test case for how far "wrapper" companies and offshore incorporation can go in satisfying restrictions written with direct foundation-model development in mind. As enforcement catches up with how AI companies are actually structured, both startups and investors will have to make a real judgment call: how much cross-border exposure is worth the regulatory risk.
+According to the 2025 reporting, no. It's built on other companies' models. Its system prompt has also turned up in a [public collection of leaked prompts](/posts/leaked-llm-system-prompts/).
