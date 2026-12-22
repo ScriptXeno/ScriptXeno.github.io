@@ -1,397 +1,295 @@
 ---
-title: "Best Trending GitHub Repositories in 2026: 15 Open-Source Projects Developers Are Watching"
-description: "The best trending GitHub repositories in 2026: 15 open-source AI agent and developer tools, with star counts, licenses and who each one is for."
+title: "Best Trending GitHub Repositories in 2026: 20 Repos Ranked by Stars Gained"
+description: "The best trending GitHub repositories in 2026, ranked by stars gained in two weeks: 20 checked repos with forks, licence, last release and open issues."
 author: oceanofanything
 date: 2026-06-07
 categories: [AI Tools, Developer Platforms, news]
 tags: [github, open-source, ai coding tools, ai agents]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/cover-v2.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/cover-v2-800w.webp
-  alt: "Jukebox title strips listing trending GitHub repositories of 2026 with their star counts"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/cover-v3.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/cover-v3-800w.webp
+  alt: "Jukebox title strips listing 15 trending GitHub repositories with the stars each gained in two weeks"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
+last_modified_at: 2026-12-23 12:00:00 +0530
 ---
 
-The best trending GitHub repositories in 2026 are tools for AI coding agents. As of December 8, 2026, OpenClaw (395,840 stars), Matt Pocock's skills, Superpowers, DeepSeek Harness and OpenCode lead on total stars, while T3 Code gained 42,034 stars in the past month, the most of any repo on GitHub's monthly trending list when we checked. Below are 15 picks with their stars, license and who each one is for.
+**Orca is the fastest-growing repo on this list.** It gained 39,983 stars between 8 and 22 December 2026. T3 Code (15,875), REA (14,845), HyperFrames (14,829) and Matt Pocock's skills (13,026) come next. All five are tools for AI coding agents, or built to be used by one.
 
-This list is part of our [GitHub projects hub](/github-projects/), which collects every open-source repo we have written up. For the newest repos only, see [our fall 2026 picks from 11,223 new projects](/posts/trending-github-repos-fall-2026/).
+The biggest totals tell a different story. OpenClaw has 396,623 stars, second only to REA here, but it gained just 783 in the same two weeks. So this list is ranked by stars gained, not by total.
 
-## The 15 repos at a glance
+This is our running list for the whole year, and a repo of any age can be on it. If you only want projects created this autumn, read [14 picks from 11,223 new repos](/posts/trending-github-repos-fall-2026/). The two lists don't overlap.
 
-Stars and licenses from the GitHub API on December 8, 2026.
+## The 20 repos, ranked by stars gained
 
-| Repo | Category | Stars | License | Best for |
-|---|---|---|---|---|
-| [OpenClaw](https://github.com/openclaw/openclaw) | Self-hosted AI assistant | 395,840 | MIT | Running your own agent in your chat apps |
-| [Matt Pocock's skills](https://github.com/mattpocock/skills) | Agent skills | 342,340 | MIT | Engineers who want small, editable skills |
-| [Superpowers](https://github.com/obra/superpowers) | Agent workflow | 334,643 | MIT | A full development method for coding agents |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Agent harness | 292,135 | MIT | Tinkerers who want a plugin-based agent |
-| [OpenCode](https://github.com/anomalyco/opencode) | Coding agent | 231,721 | MIT | An open-source terminal coding agent |
-| [Ponytail](https://github.com/DietrichGebert/ponytail) | Agent skill | 206,854 | MIT | Smaller diffs from your coding agent |
-| [Anthropic's skills](https://github.com/anthropics/skills) | Agent skills | 205,661 | Apache-2.0 (many skills) | Learning to write skills from the source |
-| [Orca](https://github.com/stablyai/orca) | Agent orchestration | 164,671 | MIT | Teams that hand bugs to bots from Slack |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | AI video | 97,262 | Apache-2.0 | Videos made by you or your agent |
-| [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) | Code visualization | 95,850 | MIT | Onboarding onto a big codebase |
-| [T3 Code](https://github.com/pingdotgg/t3code) | Agent interface | 92,797 | MIT | Driving several agents from desk or phone |
-| [AI Engineering From Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Education | 82,102 | MIT | Learning how AI systems work inside |
-| [CodeGraph](https://github.com/colbymchenry/codegraph) | Code intelligence | 79,805 | MIT | Cutting agent token use on large repos |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Browser automation | 61,909 | Apache-2.0 | Letting your agent debug a live browser |
-| [Agent Memory](https://github.com/rohitg00/agentmemory) | Agent memory | 30,813 | Apache-2.0 | Keeping context across sessions and tools |
+Data from the GitHub API, 22 December 2026, 20:29 UTC. None of the 20 is archived.
 
-## How we picked these
+| Repo | Gained 8 to 22 Dec | Total stars | Forks | Licence | Last release | Last commit | Open issues | Created |
+|---|---|---|---|---|---|---|---|---|
+| [Orca](https://github.com/stablyai/orca) | 39,983 (24.3%) | 204,654 | 13,277 | MIT | 22 Dec 2026 | 22 Dec 2026 | 9,007 | Mar 2026 |
+| [T3 Code](https://github.com/pingdotgg/t3code) | 15,875 (17.1%) | 108,672 | 18,060 | MIT | 19 Dec 2026 | 22 Dec 2026 | 2,172 | Feb 2026 |
+| [REA](https://github.com/morluto/rea) | 14,845 (3.0%) | 507,765 | 121,049 | MIT | 17 Dec 2026 | 22 Dec 2026 | 605 | Apr 2026 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | 14,829 (15.2%) | 112,091 | 10,525 | Apache-2.0 | 22 Dec 2026 | 22 Dec 2026 | 101 | Mar 2026 |
+| [Matt Pocock's skills](https://github.com/mattpocock/skills) | 13,026 (3.8%) | 355,366 | 30,089 | MIT | 29 Oct 2026 | 19 Dec 2026 | 193 | Feb 2026 |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | 11,409 (5.5%) | 218,263 | 12,889 | MIT | 12 Dec 2026 | 14 Dec 2026 | 186 | Jun 2026 |
+| [ECC](https://github.com/affaan-m/ECC) | 7,942 (2.5%) | 326,756 | 47,687 | MIT | 1 Oct 2026 | 22 Dec 2026 | 120 | Jan 2026 |
+| [Superpowers](https://github.com/obra/superpowers) | 7,659 (2.3%) | 342,302 | 30,324 | MIT | 12 Dec 2026 | 12 Dec 2026 | 173 | Oct 2025 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 6,663 (2.3%) | 298,798 | 37,669 | MIT | none | 17 Dec 2026 | off | Aug 2026 |
+| [Graphify](https://github.com/Graphify-Labs/graphify) | 5,646 (3.6%) | 163,953 | 15,851 | Apache-2.0 | 20 Dec 2026 | 20 Dec 2026 | 955 | Apr 2026 |
+| [Anthropic's skills](https://github.com/anthropics/skills) | 5,206 (2.5%) | 210,867 | 24,611 | Per skill (see note) | none | 22 Dec 2026 | 499 | Sep 2025 |
+| [OpenCode](https://github.com/anomalyco/opencode) | 3,606 (1.6%) | 235,327 | 32,433 | MIT | 22 Dec 2026 | 22 Dec 2026 | 3,203 | Apr 2025 |
+| [gstack](https://github.com/garrytan/gstack) | 2,552 (1.8%) | 145,414 | 21,498 | MIT | 18 Dec 2026 | 22 Dec 2026 | 50 | Mar 2026 |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 2,172 (3.5%) | 64,081 | 4,579 | BSD-3-Clause | 17 Dec 2026 | 22 Dec 2026 | 0 | Sep 2025 |
+| [AI Engineering From Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 1,803 (2.2%) | 83,905 | 15,168 | MIT | 18 Dec 2026 | 19 Dec 2026 | 13 | Mar 2026 |
+| [Understand Anything](https://github.com/KnowifyLab/Understand-Anything) | 1,533 (1.6%) | 97,383 | 8,266 | MIT | 17 Dec 2026 | 22 Dec 2026 | 110 | Mar 2026 |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | 1,048 (1.3%) | 80,853 | 5,394 | MIT | 30 Nov 2026 | 13 Dec 2026 | 203 | Jan 2026 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 783 (0.2%) | 396,623 | 83,250 | MIT | 22 Dec 2026 | 22 Dec 2026 | 6,330 | Nov 2025 |
+| [Agent Memory](https://github.com/rohitg00/agentmemory) | 246 (0.8%) | 31,059 | 2,783 | Apache-2.0 | 20 Dec 2026 | 22 Dec 2026 | 151 | Feb 2026 |
+| [RTK](https://github.com/rtk-ai/rtk) | no baseline | 90,787 | 5,907 | Apache-2.0 | 16 Dec 2026 | 17 Dec 2026 | 967 | Jan 2026 |
 
-On December 8, 2026 we checked GitHub's trending page (monthly, weekly and daily views) and ran GitHub API searches for the most-starred repos created in 2026. Every star count, license and last-commit date above comes from the GitHub REST API on that day. A repo made the list if it is useful to developers working with AI agents, automation or self-hosted tools, has a license, is not archived, and had commits pushed in the last three weeks.
+How to read it:
 
-Five repos from our June 2026 list are still here: CodeGraph, Understand Anything, Agent Memory, AI Engineering From Scratch and Matt Pocock's skills. We dropped ViMax, CloakBrowser, Anthropic's financial-services repo, MoneyPrinterTurbo, 9Router, Academic Research Skills and AiToEarn. Most are still maintained, but they fit this audience less well than the new picks. 9Router advertises free access to paid models, and we won't recommend that without knowing how the access is paid for.
+- **Gained** is the 22 December count minus the count we published here on 8 December. RTK is new to our tracking, so it has no figure yet.
+- **Last commit** is on the default branch. GitHub's "last pushed" date can come from a side branch, so it can make a quiet repo look busy.
+- **Open issues** excludes pull requests. DeepSeek Harness has GitHub issues switched off and uses Discussions. Chrome DevTools MCP now sends reports to Chromium's own tracker, so its zero doesn't mean zero bugs.
 
-Stars are not usage. GitHub's stargazer endpoint returned 404 when we tried it, so we could not check who starred these repos. Descriptions come from each project's README; we did not install or test them for this list.
+## What two weeks of data shows
 
-## Why developers search for trending GitHub repositories
+**One repo took a quarter of the growth.** The 19 repos with a baseline gained 156,826 stars together. Orca took 25% of that.
 
-GitHub hosts hundreds of millions of repositories, and new projects appear every day, so finding the useful ones is hard. Checking what is trending helps engineers, founders and AI builders spot new tools before everyone else adopts them.
+**Big totals can hide a slowdown.** OpenClaw grew 0.2% in two weeks. Orca grew 24.3%, T3 Code 17.1% and HyperFrames 15.2%.
 
-In 2026 the answer has been clear: most of the fastest-growing repos are skills, harnesses and add-ons for coding agents like Claude Code, Codex and OpenCode.
+**The June picks kept growing.** Five repos have been on this list since 7 June 2026. GitHub's preview cards from that day give us rounded star counts to compare with:
 
-## What makes a GitHub repository trend?
+| Repo | 7 June | 22 December | Growth |
+|---|---|---|---|
+| Matt Pocock's skills | 120k | 355,366 | about 3x |
+| AI Engineering From Scratch | 30k | 83,905 | about 2.8x |
+| CodeGraph | 43k | 80,853 | about 1.9x |
+| Understand Anything | 54k | 97,383 | about 1.8x |
+| Agent Memory | 22k | 31,059 | about 1.4x |
 
-**A trending GitHub repository is a project gaining stars, forks, contributors and discussion much faster than usual.** Trending projects often point to new technology, a common developer pain point, or a shift in how people work.
+## How we picked them
 
-When you evaluate one, look at:
+We started with 93 repos:
 
-* Community growth
-* Documentation quality
-* Contributor activity
-* Real-world adoption
-* Long-term maintainability
+- the 19 repos we gave star counts for on 8 December
+- all 80 repos created between 1 January and 31 August 2026 that have 40,000 or more stars and aren't archived
+- the 17 repos on GitHub's monthly trending page on 22 December
 
----
+Some appear in more than one group. Each repo then had to pass four checks: not archived, a licence GitHub can detect, a commit on the default branch in the last 30 days, and at least 50 commits. **75 of the 93 passed.**
 
-## 1. OpenClaw
+From those we chose by hand. A pick has to be useful to a developer, and its README has to say clearly what it does. That last step is judgement, not maths.
 
-### What is OpenClaw?
+What changed this time:
 
-OpenClaw is an open-source AI assistant that runs on your own computer and talks to you through the chat apps you already use. The README lists Discord, iMessage, Slack, Teams, Telegram, WhatsApp and more than 20 others, plus native apps. State, memory and credentials stay on your hardware, and models (Claude, Codex, local models) are swappable plugins.
+- **Added:** REA, ECC, Graphify, gstack and RTK.
+- **Dropped:** none. All 15 repos from the last version are active.
+- **One exception:** Anthropic's skills repo has no licence file at the top level, so GitHub detects none. Its README says many of the skills, including the document ones, are Apache 2.0. Check the licence inside each skill folder.
+- **Failed the checks:** [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (242,661 stars, no licence detected, last commit 20 April) and [autoresearch](https://github.com/karpathy/autoresearch) (102,758 stars, no licence detected, last commit 26 March).
+- **Left out on purpose:** repos that offer free access to paid AI models. We couldn't confirm how that access is paid for.
 
-#### [OpenClaw Repository](https://github.com/openclaw/openclaw)
+## Tools that run or manage coding agents
 
-### Why it is trending
+### Orca
 
-It is the most-starred project on this list at 395,840 stars, and commits landed the day we checked. Note that the README says a daily update check is on by default and records version and platform details.
+[Orca](https://github.com/stablyai/orca) is a workspace for running several coding agents at once. You can ask a bot in Slack, Linear or GitHub to fix a bug and get back a tested pull request. It uses your own Claude Code or Codex subscription.
 
-### Best for
+**Good for:** small teams that want agents working from their issue tracker. **Know first:** it collects anonymous usage data, and its docs explain how to opt out.
 
-* Developers and small teams who want a self-hosted assistant
-* Anyone automating tasks across chat apps
+### T3 Code
 
-We covered what it does in [our OpenClaw overview](/posts/openclaw-ai-agent-automates-everything-for-free/).
+[T3 Code](https://github.com/pingdotgg/t3code) puts the agents already on your machine behind one interface. It works with Claude Code, Codex, OpenCode, Antigravity and any agent that speaks ACP. You can start a thread at your desk and approve the next step from your phone.
 
----
+**Good for:** people who switch between agents. **Know first:** it doesn't resell tokens, so you need at least one agent installed and signed in.
 
-## 2. Matt Pocock's skills
+### OpenCode
 
-![Matt Pocock Skills](https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/skills.webp)
+[OpenCode](https://github.com/anomalyco/opencode) is an open-source coding agent for the terminal, with a desktop app in beta. It ships with a full-access `build` agent and a read-only `plan` agent.
 
-### What is it?
+**Good for:** developers who want an agent they can inspect. Our [OpenCode guide](/posts/opencode-open-source-ai-agent/) covers setup.
 
-The agent skills that TypeScript educator Matt Pocock uses every day. The README describes them as small, composable and easy to adapt, and says they work with any model. It installs as a Claude Code plugin or through skills.sh.
+### DeepSeek Harness
 
-#### [Matt Pocock Skills Repository](https://github.com/mattpocock/skills)
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) is DeepSeek AI's agent harness, where everything is a plugin. `npx @deepseek-ai/dsh web` starts a local web UI.
 
-### Why it is trending
+**Good for:** people who like to rewire their tools. **Know first:** it's a developer preview with no GitHub release yet. The README warns of breaking changes and asks you to read its safety notice before you run it.
 
-It was created in February 2026 and is now the second most-starred repo created this year, at 342,340 stars.
+### OpenClaw
 
-### Best for
+[OpenClaw](https://github.com/openclaw/openclaw) is an AI assistant that runs on your own computer and talks to you in Slack, Telegram, WhatsApp, Discord and more than 20 other channels.
 
-* Engineers who want to keep control of the process instead of handing it to a framework
+**Good for:** a self-hosted assistant across chat apps. **Know first:** a daily update check is on by default and records version, platform and approximate location. Our [OpenClaw overview](/posts/openclaw-ai-agent-automates-everything-for-free/) has more.
 
----
+## Skills and working methods for agents
 
-## 3. Superpowers
+Skills are folders of instructions an agent loads. Treat them like code you're about to run: the [skills.sh credential theft campaign](/posts/skills-sh-credential-theft-campaign-checklist/) used cloned skills to steal credentials.
 
-### What is Superpowers?
+### Matt Pocock's skills
 
-Superpowers is a software development method for coding agents, built from composable skills plus starting instructions that make the agent use them. The README has setup steps for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI, OpenCode, Kimi Code and others.
+[These](https://github.com/mattpocock/skills) are the agent skills that TypeScript educator Matt Pocock uses himself. They're small, easy to adapt and meant to work with any model.
 
-#### [Superpowers Repository](https://github.com/obra/superpowers)
+**Good for:** engineers who want to stay in control of the process. **Know first:** the tracker is quiet for its size, at 4 issues and pull requests per 1,000 stars.
 
-### Why it is trending
+### Ponytail
 
-It gained 24,541 stars in the past month and 5,405 in the past week on GitHub's trending page, on top of a 334,643 total.
+[Ponytail](https://github.com/DietrichGebert/ponytail) makes an agent write less code. It checks what the repo already has before it writes anything new.
 
-### Best for
+**Good for:** teams whose agents over-build. **Know first:** the "53% less code" figure is the project's own benchmark, run on 39 tasks in Claude Code.
 
-* Developers who want their agent to plan, test and review in a fixed order
+### ECC
 
----
+[ECC](https://github.com/affaan-m/ECC) is a large toolkit for coding agents: 72 agents and 329 skills, by its own count, plus hooks, memory and security scanning.
 
-## 4. DeepSeek Harness
+**Good for:** people who want one big ready-made setup. **Know first:** it works best with Claude Code. The README warns that unofficial copies may contain malware, so install only from the sources it lists.
 
-### What is DeepSeek Harness?
+### Superpowers
 
-DeepSeek AI's open-source agent harness (`dsh`). Everything in it is a plugin, and `npx @deepseek-ai/dsh web` starts a local web UI. The README says it is a developer preview with compatibility-breaking changes ahead, and asks you to read its safety notice before running it.
+[Superpowers](https://github.com/obra/superpowers) is a full development method for agents: agree a spec, write a plan, then build with tests first.
 
-#### [DeepSeek Harness Repository](https://github.com/deepseek-ai/deepseek-harness)
+**Good for:** developers who want the same order of work every time. **Know first:** an optional visual feature loads a logo from the maker's website to count users.
 
-### Why it is trending
+### Anthropic's skills
 
-Created on August 13, 2026, it reached 292,135 stars by December 8, the fastest rise of any repo here. A plugin ecosystem has grown around it. Be careful there: one third-party plugin with 95,833 stars promises free, unlimited use of frontier models with no API key, and we couldn't confirm how that access is paid for.
+[This repo](https://github.com/anthropics/skills) holds example skills from Anthropic, including the ones behind Claude's Word, PDF, PowerPoint and Excel features.
 
-### Best for
+**Good for:** learning how to write a skill. **Know first:** the README says they're for demonstration and education, so test before you rely on them.
 
-* Developers who like to extend and rewire their agent
+### gstack
 
----
+[gstack](https://github.com/garrytan/gstack) is Garry Tan's set of slash commands for agent-written code: `/review` for bugs, `/qa` in a real browser, and a guard against destructive commands.
 
-## 5. OpenCode
+**Good for:** checking agent work before it ships. **Know first:** it publishes its own test results, including ones it lost. Second-model reviews are on by default and send code to Codex or Claude Code under your own login.
 
-### What is OpenCode?
+## Tools that give agents context
 
-The open-source coding agent for your terminal, with a desktop app in beta. The repo now lives at `anomalyco/opencode`; the old `sst/opencode` address redirects there.
+### Graphify and CodeGraph
 
-#### [OpenCode Repository](https://github.com/anomalyco/opencode)
+Both turn your code into a graph an agent can query instead of searching files.
 
-### Why it is trending
+- [Graphify](https://github.com/Graphify-Labs/graphify) also maps docs, PDFs, images and videos. Code is parsed locally, but the other file types go through your assistant's model. The README says it has no telemetry.
+- [CodeGraph](https://github.com/colbymchenry/codegraph) sticks to code and updates the graph as you edit. It collects anonymous usage statistics. The installer asks first, and `codegraph telemetry off` stops it.
 
-With 231,721 stars and daily commits, it is one of the most-starred open-source coding agents. Many of the skills on this list name OpenCode as a supported agent.
+If you only need to hand a model a whole repo once, [Gitingest](/posts/all-about-gitingest/) is simpler.
 
-### Best for
+### Understand Anything
 
-* Developers who want a coding agent they can inspect and pick models for
+[Understand Anything](https://github.com/KnowifyLab/Understand-Anything) builds a similar graph, but for people. You get a dashboard with guided tours and plain-English summaries.
 
-Read [our OpenCode guide](/posts/opencode-open-source-ai-agent/) for setup and use cases.
+**Good for:** joining a large codebase. **Know first:** it has moved again, from `Egonex-AI` to `KnowifyLab`. The old link redirects.
 
----
+### RTK
 
-## 6. Ponytail
+[RTK](https://github.com/rtk-ai/rtk) shortens the output of commands like `git status` and test runs before the agent reads it. It's a single Rust program with 100+ commands covered.
 
-### What is Ponytail?
+**Good for:** cutting token use without changing how you work. **Know first:** "up to 90% less command output" is the project's claim. Command output is only part of an agent's bill. Telemetry is off by default.
 
-A skill that makes your coding agent write less code: it reuses what already exists in the repo, then the standard library, before writing anything new. It also adds review and audit commands. The README claims 53% less code, 41% less time, 26% lower cost and 45% fewer tokens, measured by the project itself.
+### Agent Memory
 
-#### [Ponytail Repository](https://github.com/DietrichGebert/ponytail)
+[Agent Memory](https://github.com/rohitg00/agentmemory) records coding sessions and lets another agent pick up where the last one stopped. Keyword search works without an API key.
 
-### Why it is trending
+**Good for:** keeping decisions across sessions and tools. **Know first:** it gained the fewest stars here, 246 in two weeks. If you want to see how session hooks work, start with our [Claude Code hooks examples](/posts/claude-code-hooks-examples/).
 
-Created on June 12, 2026, it passed 206,000 stars in under six months.
+## Tools that give agents new abilities
 
-### Best for
+### REA
 
-* Teams tired of agents that over-build
+[REA](https://github.com/morluto/rea) helps a coding agent work out how an app, game or website does something, and shows the evidence. It can use Hopper, Ghidra or IDA if you have them.
 
----
+**Good for:** studying software you own or have permission to examine. **Know first:** with 507,765 stars it's the most-starred repo created in 2026. It also has 121,049 forks, the most on this list. The API can't tell us why.
 
-## 7. Anthropic's skills
+### HyperFrames
 
-### What is it?
+[HyperFrames](https://github.com/heygen-com/hyperframes) is HeyGen's framework for turning HTML, CSS and JavaScript into MP4 video. You can use it from the command line, from an agent or in its Studio app.
 
-Anthropic's own repo of Agent Skills: folders of instructions, scripts and resources that Claude loads when a task needs them. It includes the skills behind Claude's Word, PDF, PowerPoint and Excel features, the Agent Skills spec and a template. The README says many of the skills, including the document ones, are Apache 2.0, and that they are for demonstration and learning.
+**Good for:** product demos and explainers. **Know first:** the framework is free. The Studio app has a free plan and a $25 a month Pro plan. See our [HyperFrames write-up](/posts/hyperframes-heygen-html-to-video-ai-agents/) and the [/brag skill](/posts/brag-claude-code-launch-video-skill/) that uses it.
 
-#### [Anthropic Skills Repository](https://github.com/anthropics/skills)
+### Chrome DevTools MCP
 
-### Why it is trending
+[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) lets an agent control and debug a live Chrome browser: performance traces, network requests, console messages and screenshots.
 
-It gained 17,676 stars in the past month on GitHub's trending page.
+**Good for:** front-end debugging. **Know first:** its licence changed from Apache 2.0 to BSD-3-Clause on 14 December 2026. Google collects usage statistics by default, and `--no-usage-statistics` turns that off.
 
-### Best for
+## One to learn from
 
-* Anyone writing their own skills who wants working examples
+### AI Engineering From Scratch
 
-Only install skills from sources you trust. The [skills.sh credential theft campaign](/posts/skills-sh-credential-theft-campaign-checklist/) showed what a malicious copy can do.
+[This free course](https://github.com/rohitg00/ai-engineering-from-scratch) has you build model internals, retrieval pipelines and agents yourself. The README lists 542 lessons in 20 phases, in Python, TypeScript, Rust, Julia and Go.
 
----
+**Good for:** software engineers moving into AI.
 
-## 8. Orca
+## Five more that passed the checks
 
-### What is Orca?
+- [VoiceStudio](https://github.com/debpalash/VoiceStudio) (134,114 stars, AGPL-3.0): voice cloning and dubbing on your own machine. The default voice model is licensed for non-commercial use only.
+- [Paperclip](https://github.com/paperclipai/paperclip) (123,736, MIT): a task manager for teams of agents. Telemetry is on by default.
+- [Open Code Review](https://github.com/alibaba/open-code-review) (59,931, Apache-2.0): Alibaba's AI code review tool for the command line.
+- [agent-browser](https://github.com/vercel-labs/agent-browser) (56,699, Apache-2.0): Vercel Labs' browser control for agents, from the shell.
+- [herdr](https://github.com/herdrdev/herdr) (56,207, Apache-2.0): keeps agent terminals running after you disconnect.
 
-An agent IDE with bots. Per the README, you ask a bot in Slack, Linear or GitHub to fix a bug and get back a tested pull request, built on your own Claude Code or Codex subscription. It can also split a big task across worker agents in separate workspaces.
+## How to find trending repos yourself
 
-#### [Orca Repository](https://github.com/stablyai/orca)
+GitHub's [trending page](https://github.com/trending) has daily, weekly and monthly views, but no API. The search API gets you close. We ran all of these on 22 December with the [GitHub CLI](https://cli.github.com/).
 
-### Why it is trending
+**1. New repos that took off this month.** This returned 110 repos:
 
-It gained 15,894 stars in the past week, the most on GitHub's weekly trending list when we checked.
+```bash
+gh api -X GET search/repositories \
+  -f q='created:>=2026-12-01 stars:>=1000 archived:false' \
+  -f sort=stars -f per_page=10 \
+  --jq '.total_count, (.items[] | "\(.stargazers_count) \(.full_name)")'
+```
 
-### Best for
+**2. The year's biggest new repos.** We used this one to build the list. It returned 80:
 
-* Small teams that want agents working from their issue tracker
+```bash
+gh api -X GET search/repositories \
+  -f q='created:2026-01-01..2026-08-31 stars:>=40000 archived:false' \
+  -f sort=stars -f per_page=100 \
+  --jq '.total_count, (.items[] | "\(.stargazers_count) \(.full_name)")'
+```
 
----
+**3. One topic.** Swap `mcp` for your own. This returned 419:
 
-## 9. HyperFrames
+```bash
+gh api -X GET search/repositories \
+  -f q='topic:mcp created:>=2026-01-01 stars:>=1000 archived:false' \
+  -f sort=stars -f per_page=10 --jq '.total_count'
+```
 
-### What is HyperFrames?
+**4. A quick health check on one repo:**
 
-HeyGen's open-source framework (Apache 2.0) that turns HTML, CSS, JavaScript and media into MP4 video, plus a Studio app for editing your own footage. Coding agents can use it through `npx skills add heygen-com/hyperframes`. The Studio app has a free plan and a $25 a month Pro plan, per the README.
+```bash
+gh api repos/morluto/rea --jq '"\(.stargazers_count) stars, \(.forks_count) forks, \(.license.spdx_id), pushed \(.pushed_at), archived: \(.archived)"'
+```
 
-#### [HyperFrames Repository](https://github.com/heygen-com/hyperframes)
+To measure growth, save that line today and run it again next week. You have to keep your own snapshots, because GitHub no longer shows when each star was given. On 22 December the stargazers endpoint returned 404, and the GraphQL API returned an empty list.
 
-### Why it is trending
+Two limits to know: search returns at most 1,000 results per query, and logged-in users get 30 searches a minute.
 
-It has 97,262 stars and replaces the two AI video repos from our June list as the video pick: agents already write HTML well, so video as code suits them.
+## What this list can't tell you
 
-### Best for
-
-* Product demos, launch videos and explainers made by an agent
-
-See our write-up of [HeyGen's HyperFrames](/posts/hyperframes-heygen-html-to-video-ai-agents/) and the [/brag skill](/posts/brag-claude-code-launch-video-skill/) that uses it to make launch videos.
-
----
-
-## 10. Understand Anything
-
-![Understand Anything](https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/Understand-Anything.webp)
-
-### What is Understand Anything?
-
-It turns a codebase, knowledge base or docs into an interactive knowledge graph you can explore, search and ask questions about. A domain view maps code to business processes. It works with Claude Code, Codex, Cursor, Copilot, Gemini CLI and more. The repo moved to the `Egonex-AI` organization; the old link redirects.
-
-#### [Understand Anything Repository](https://github.com/Egonex-AI/Understand-Anything)
-
-### Why it is trending
-
-It is one of the June picks that kept growing, now at 95,850 stars with commits on the day we checked.
-
-### Best for
-
-* Large projects
-* Developer onboarding
-* Codebase exploration
-
----
-
-## 11. T3 Code
-
-### What is T3 Code?
-
-One interface for the coding agents already on your machine: Claude Code, Codex, OpenCode, Grok Build, Antigravity and any ACP agent. Start a thread at your desk and approve the next step from your phone. The README says it drives the subscriptions you are signed in to and does not resell tokens.
-
-#### [T3 Code Repository](https://github.com/pingdotgg/t3code)
-
-### Why it is trending
-
-It gained 42,034 stars in the past month, the most on GitHub's monthly trending list when we checked.
-
-### Best for
-
-* Developers who switch between several agents
-* Anyone who wants to review agent work from a phone
-
----
-
-## 12. AI Engineering From Scratch
-
-![AI Engineering From Scratch](https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/ai-engineering-from-scratch.webp)
-
-### What is AI Engineering From Scratch?
-
-A free MIT course where you build model internals, retrieval pipelines and agent runtimes yourself. The README lists 542 lessons in 20 phases, in Python, TypeScript, Rust, Julia and Go, and it can turn your coding agent into a tutor.
-
-#### [AI Engineering From Scratch Repository](https://github.com/rohitg00/ai-engineering-from-scratch)
-
-### Why it is trending
-
-Another June pick still growing: 82,102 stars, with commits on the day we checked.
-
-### Best for
-
-* Software engineers moving into AI
-* Founders who want to know what their AI stack does
-
----
-
-## 13. CodeGraph
-
-![CodeGraph](https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/codegraph.webp)
-
-### What is CodeGraph?
-
-CodeGraph builds a local, pre-indexed knowledge graph of your code that stays in sync as you edit, so coding agents find the right context with fewer tokens. It supports Claude Code, Cursor, Codex, OpenCode, Gemini, GitHub Copilot and more.
-
-If you only need to hand a model the whole repo once, rather than keep a graph up to date, [Gitingest](/posts/all-about-gitingest/) is the simpler tool: it turns a repo into one text digest with a token count.
-
-#### [CodeGraph Repository](https://github.com/colbymchenry/codegraph)
-
-### Why it is trending
-
-It grew to 79,805 stars, and commits landed the day we checked. Graphify, a similar code knowledge graph tool, reached 158,307 stars this year, so this category is one of 2026's biggest.
-
-### Best for
-
-* AI-assisted development on large codebases
-* Engineering teams watching token costs
-
----
-
-## 14. Chrome DevTools MCP
-
-### What is Chrome DevTools MCP?
-
-Google's Chrome DevTools team ships this MCP server and CLI so a coding agent can control and inspect a live Chrome browser: record performance traces, read network requests and console messages, take screenshots and automate clicks through Puppeteer. The README warns that it exposes the browser's content to the MCP client, so keep personal data out of that browser.
-
-#### [Chrome DevTools MCP Repository](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-
-### Why it is trending
-
-It has 61,909 stars and appeared on GitHub's daily trending list on December 8. It replaces CloakBrowser from our June list as the browser pick, because it is built for debugging and testing your own sites rather than for getting past bot detection.
-
-### Best for
-
-* Front-end developers who want their agent to see what the browser sees
-* Performance and debugging work
-
----
-
-## 15. Agent Memory
-
-![Agent Memory](https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/agentmemory.webp)
-
-### What is Agent Memory?
-
-Persistent memory for coding agents. It records session events through hooks and plugins (with secret scrubbing), makes decisions and fixes searchable, and lets another agent pick up where the last one stopped. Keyword search works without an API key. It supports Claude Code, Copilot CLI, Cursor, Gemini CLI, Codex CLI, OpenClaw, OpenCode, DeepSeek Harness and any MCP client.
-
-#### [Agent Memory Repository](https://github.com/rohitg00/agentmemory)
-
-### Why it matters
-
-Agents forget everything between sessions. This is the smallest repo on the list at 30,813 stars, but it is one of the few focused only on memory, and it had commits the day before we checked. If you want to see how session hooks work first, our [Claude Code hooks examples](/posts/claude-code-hooks-examples/) cover the basics.
-
----
-
-## Also big in 2026
-
-A few other 2026 repos passed 140,000 stars but are outside this list's focus or overlap a pick above: [rea](https://github.com/morluto/rea) (reverse engineering, 492,920 stars), [ECC](https://github.com/affaan-m/ECC) (agent harness tuning, 318,814), [Graphify](https://github.com/Graphify-Labs/graphify) (code knowledge graphs, 158,307) and [gstack](https://github.com/garrytan/gstack) (review and QA for agent-written code, 142,862).
-
-## Tools are only part of developer productivity
-
-The best developers don't just collect trending repos, they build systems around them. Developers launching SaaS products often combine automation tools, AI workflows and communication systems. If you want a self-hosted automation layer next to your agents, start with our [n8n self-hosting guide](/posts/how-to-self-host-n8n-installation-guide/).
-
-If you're building products that need bulk email outreach or transactional email, see our guide to the [best free bulk email sender tools](/posts/best-bulk-email-sender-free/).
-
-For lead lists, we also reviewed the [Google Maps Scraper Kit](/posts/google-maps-scraper-kit-claude-code-review/), including what Google's terms of service mean for it.
+- **Stars aren't users.** With stargazer lists hidden, nobody outside GitHub can check who starred a repo or rule out bought stars.
+- **Two weeks is short.** One launch or viral post can move a repo a long way.
+- **We didn't install these for this list.** Descriptions and performance claims come from each project's README.
 
 ## Frequently asked questions
 
 ### What is the most popular trending GitHub repository in 2026?
 
-By total stars on December 8, 2026, OpenClaw leads this list with 395,840. By recent growth, T3 Code gained 42,034 stars in the past month and Orca gained 15,894 in the past week, the top figures on GitHub's monthly and weekly trending lists when we checked.
+By growth, Orca: 39,983 stars from 8 to 22 December 2026. By total stars among repos created in 2026, REA, with 507,765. GitHub's monthly trending page agrees on Orca. It showed 70,792 new stars in a month, the most of the 17 repos listed.
 
 ### Are trending GitHub repositories safe to use?
 
-Not always. Review documentation, contributor history, maintenance activity and security advisories before you deploy anything. The [skills.sh credential theft campaign](/posts/skills-sh-credential-theft-campaign-checklist/) is a good example: cloned agent skills were rewritten to steal credentials.
+Not automatically. Check the licence, recent commits, open issues and what data the tool sends. For agent skills, read the files before you install them.
 
-### How often should developers check GitHub Trending?
+### How often should you check GitHub Trending?
 
-Weekly is usually enough. GitHub's trending page has daily, weekly and monthly views; the monthly view filters out one-day spikes.
+Weekly is enough for most people. The monthly view filters out one-day spikes.
 
-### Why are so many trending repos agent skills?
+### Why are so many trending repos for AI agents?
 
-Coding agents like Claude Code, Codex and OpenCode can load skills, so a well-written folder of instructions can change how thousands of developers work. Most of the 15 picks here are coding agents or tools built for them.
+Because a skill can be a folder of text that works in several agents, it's quick to publish and quick to try. 19 of the 20 repos here either run agents, extend them or can be used by one. The other is a course on building them.
 
-## Final thoughts
+## Related guides
 
-The most valuable GitHub repositories aren't always the ones with the most stars. They're the ones solving a real problem you have.
-
-In 2026, that mostly means making coding agents better: skills that shape how they work, interfaces that drive several at once, and memory and code graphs that give them context. Check the license and recent commits before you build on any of them.
+Our [GitHub projects hub](/github-projects/) collects every repo we've written up. We also reviewed the [Google Maps Scraper Kit](/posts/google-maps-scraper-kit-claude-code-review/), and if you're building outreach, we compared [free bulk email senders](/posts/best-bulk-email-sender-free/). To run automations next to your agents, see the [n8n self-hosting guide](/posts/how-to-self-host-n8n-installation-guide/).

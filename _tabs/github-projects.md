@@ -13,7 +13,7 @@ This hub collects ScriptXeno's deep dives into open-source GitHub projects: what
 
 ## Start here
 
-- [Best Trending GitHub Repositories in 2026](/posts/best-trending-github-repositories-2026/): 12 fast-growing projects covering code understanding, agent memory, AI engineering courses and agent skills, each with what it is for.
+- [Best Trending GitHub Repositories in 2026](/posts/best-trending-github-repositories-2026/): 20 checked projects ranked by the stars they gained in two weeks, each with its licence, last release and what to know first.
 - [Gitingest](/posts/all-about-gitingest/): turns a repository into one LLM-ready text digest, with verified CLI flags, its default limits, and how it compares to Repomix.
 - [HyperFrames](/posts/hyperframes-heygen-html-to-video-ai-agents/): HeyGen's HTML-to-video renderer built for AI agents, and why its 51,781 stars sit alongside very little organic discussion.
 

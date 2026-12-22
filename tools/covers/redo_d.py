@@ -41,19 +41,19 @@ def jukebox():
 text{fill:var(--ink)}
 .t{font-family:"Special Gothic Expanded One","Archivo";font-weight:700}.y{font-family:"Courier Prime";font-weight:700}.h{font-family:"Kaushan Script"}
 """
-    R = [("OpenClaw", "395,840"), ("Matt Pocock's skills", "342,340"), ("Superpowers", "334,643"), ("DeepSeek Harness", "292,135"), ("OpenCode", "231,721"),
-         ("Ponytail", "206,854"), ("Anthropic's skills", "205,661"), ("Orca", "164,671"), ("HyperFrames", "97,262"), ("Understand Anything", "95,850"),
-         ("T3 Code", "92,797"), ("AI Engineering", "82,102"), ("CodeGraph", "79,805"), ("DevTools MCP", "61,909"), ("Agent Memory", "30,813")]
+    R = [("Orca", "39,983"), ("T3 Code", "15,875"), ("REA", "14,845"), ("HyperFrames", "14,829"), ("Matt Pocock's skills", "13,026"),
+         ("Ponytail", "11,409"), ("ECC", "7,942"), ("Superpowers", "7,659"), ("DeepSeek Harness", "6,663"), ("Graphify", "5,646"),
+         ("Anthropic's skills", "5,206"), ("OpenCode", "3,606"), ("gstack", "2,552"), ("DevTools MCP", "2,172"), ("AI Engineering", "1,803")]
     g = '<rect width="1200" height="630" fill="var(--paper)"/>'
     g += '<path d="M0 0H1200V134H0z" fill="var(--red)"/><path d="M0 134H1200" stroke="var(--chr)" stroke-width="10"/><path d="M0 144H1200" stroke="var(--chr2)" stroke-width="5"/>'
-    g += '<text class="h" x="600" y="96" font-size="80" text-anchor="middle" style="fill:var(--strip)">Trending GitHub repos, 2026</text>'
+    g += '<text class="h" x="600" y="92" font-size="63" text-anchor="middle" style="fill:var(--strip)">Trending repos: stars gained in two weeks</text>'
     for k, (n, s) in enumerate(R):
         c, r = divmod(k, 5)
         x, y = 34 + c*382, 166 + r*90
         col = 'var(--red)' if (c + r) % 2 == 0 else 'var(--blue)'
         g += f'<rect x="{x+58}" y="{y}" width="310" height="80" rx="3" fill="var(--strip)"/>'
         g += f'<path d="M{x+58} {y+27}H{x+78}L{x+92} {y+40}L{x+78} {y+53}H{x+58}zM{x+368} {y+27}H{x+348}L{x+334} {y+40}L{x+348} {y+53}H{x+368}z" fill="{col}"/><path d="M{x+92} {y+40}H{x+334}" stroke="{col}" stroke-width="3"/>'
-        g += f'<text class="y" x="{x+213}" y="{y+29}" font-size="{25 if len(n)<17 else 21}" text-anchor="middle">{n}</text><text class="y" x="{x+213}" y="{y+67}" font-size="24" text-anchor="middle" style="fill:#5b5348">{s} stars</text>'
+        g += f'<text class="y" x="{x+213}" y="{y+29}" font-size="{25 if len(n)<17 else 21 if len(n)<20 else 19}" text-anchor="middle">{n}</text><text class="y" x="{x+213}" y="{y+67}" font-size="24" text-anchor="middle" style="fill:#5b5348">+{s} stars</text>'
         g += f'<rect x="{x}" y="{y+8}" width="48" height="64" rx="9" fill="var(--chr)"/><rect x="{x+5}" y="{y+13}" width="38" height="54" rx="6" fill="var(--yel)"/><text class="y" x="{x+24}" y="{y+49}" font-size="27" text-anchor="middle">{"ABC"[c]}{r+1}</text>'
     return page(fonts('family=Courier+Prime:wght@700&family=Kaushan+Script'), css, canvas(g))
 
