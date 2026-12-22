@@ -13,11 +13,11 @@ image:
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 categories: [Artificial Intelligence, LLMs, news]
 ---
-Manus makes an AI agent that carries out tasks such as research and building slides or websites. In 20 months it has been questioned by the US Treasury, sold to Meta for about $2 billion, and taken back out of Meta because China said no.
+Manus makes an AI agent that carries out tasks such as research and building slides or websites. In under two years it has been questioned by the US Treasury, sold to Meta for about $2 billion, and taken back out of Meta because China said no.
 
 It's an independent company again. This is what happened, in order, with a source for each step.
 
-> **In short:** Benchmark led a $75 million investment in Manus in 2025, and the US Treasury asked whether it broke the rules on American money going into Chinese AI. No result was ever made public. Meta bought Manus in December 2025, China ordered the sale undone in April 2026, and Manus was independent again by 1 September. In October it raised more than $500 million. Some users had to back up their data in August or lose it.
+> **In short:** Benchmark led a $75 million investment in Manus in 2025, and the US Treasury asked whether it broke the rules on American money going into Chinese AI. I found no public result. Meta bought Manus in December 2025, China ordered the sale undone in April 2026, and Manus was independent again by 1 September. In October it raised more than $500 million. Some users had to back up their data in August or lose it.
 {: .prompt-tip }
 
 ## Timeline
@@ -89,7 +89,7 @@ There's no public record of it that I could find. The inquiry was reported in Ma
 
 ### How much is Manus worth?
 
-It hasn't said. Meta agreed to pay about $2 billion, and Bloomberg reported in September 2026 that the new round valued it at about $4 billion.
+It hasn't said. Meta agreed to pay about $2 billion, and Bloomberg reported in September 2026 that it was close to a new round at about $4 billion.
 
 ### Does Manus have its own AI model?
 

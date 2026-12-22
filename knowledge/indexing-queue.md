@@ -83,3 +83,7 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [ ] https://scriptxeno.github.io/posts/github-copilot-vs-claude-code-vs-opencode/ (rewritten 2026-12-23, request again)
 - [ ] https://scriptxeno.github.io/posts/n8n-vs-openclaw-vs-custom-agent/ (rewritten 2026-12-23, request again)
 - [ ] https://scriptxeno.github.io/posts/openclaw-small-business-cost-breakdown/ (rewritten 2026-12-23, request again)
+- [ ] https://scriptxeno.github.io/posts/chinese-startup-ai-manus-under-us-review/ (rewritten 2026-12-23, request again)
+- [ ] https://scriptxeno.github.io/posts/openclaw-ai-agent-automates-everything-for-free/ (rewritten 2026-12-23, request again)
+- [ ] https://scriptxeno.github.io/posts/agentic-ai-small-business-workflows/ (rewritten 2026-12-23, request again)
+- [ ] https://scriptxeno.github.io/posts/vibe-coding-small-teams-custom-apps-2026/ (rewritten 2026-12-23, request again)
