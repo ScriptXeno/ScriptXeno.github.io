@@ -1,7 +1,7 @@
 ---
 title: "Best Open-Source Bulk Email Senders on GitHub (Free, Self-Hosted)"
 seo_title: "Free Bulk Email Sender Software: Best Open-Source Tools (2026)"
-description: "The best free bulk email sender software is open source. Compare listmonk, phpList, Mautic, BillionMail and Keila from GitHub: stars, licenses, setup effort."
+description: "Free, open-source bulk email software you host yourself. In PHP: phpList and Mautic. Also listmonk, BillionMail and Keila: stars, licenses, setup effort."
 author: oceanofanything
 date: 2025-11-30
 categories: [Technology, news, Email Marketing]
@@ -24,7 +24,7 @@ The best free bulk email senders are usually open-source software you install yo
 The short answer, as of December 2026:
 
 * **Newsletters and mailing lists, sent fast from a small server:** [listmonk](https://github.com/knadh/listmonk). It's one Go binary plus PostgreSQL, has the largest following of any tool here (about 24,550 GitHub stars), and sends through whatever SMTP relay you give it.
-* **You only have PHP hosting:** [phpList](https://github.com/phpList/phplist3) if you want free and open source, or Sendy (a $69 one-time license, sends through Amazon SES) if you'd rather pay once for something simpler.
+* **You want bulk email software written in PHP:** [phpList](https://github.com/phpList/phplist3) for newsletters on ordinary PHP and MySQL hosting, or [Mautic](https://github.com/mautic/mautic) if you also need automation. Both are free and open source. Sendy is PHP too, but it's paid (a $69 one-time license) and sends through Amazon SES. To send from your own PHP code instead, use a library such as [PHPMailer](https://github.com/PHPMailer/PHPMailer).
 * **Marketing automation, not just newsletters** (segments, drip campaigns, lead scoring): [Mautic](https://github.com/mautic/mautic). For a side-by-side of the full marketing suites, see our [open-source email marketing software comparison](/posts/open-source-email-marketing-software/).
 * **You want the mail server and the campaign tool in one stack:** BillionMail. Our [BillionMail self-hosting guide](/posts/self-host-billionmail-bulk-email-guide/) walks through the install, DNS records and domain warm-up.
 * **A one-off send to a small list:** one of the small Laravel or Flask projects covered below.
