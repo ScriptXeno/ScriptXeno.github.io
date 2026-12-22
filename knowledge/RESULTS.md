@@ -42,3 +42,7 @@ Data-backed roundup (11,223 new repos, top 300 activity-checked, 14 picks). Time
 ## 2026-12-20 Go-live fix and guest post
 - number-systems guest post was 404 at 10:57 IST because GitHub skipped the 00:35 and 03:35 UTC scheduled builds; manual deploy fixed it, and pages-deploy.yml now also runs at 09:22 and 09:47 IST (810c0be). Measure: next go-live days (22, 24, 26 Dec) should answer 200 without a manual run.
 - ToolKnit guest post formatted and scheduled for 2027-01-17 with its own cover (de71993). No measurement yet. Time about 40 min.
+
+## 2026-12-23 Weak pages rewritten from primary sources
+- OpenClaw overview (d4da8db), agentic AI guide (b4118a9), vibe coding (e001473), Manus timeline (c642e59), low-code portal costs (66490bf, noindex removed), smart tech savings (66490bf, still noindex). Unsourced claims removed: "70% less" (vibe coding), "10x faster" (portals), "15-30%" and "10-30%" plus an invented example shop (smart tech); three covers changed to match.
+- Before: only the Manus page had Google impressions (95 since September, average position 10.1). Measure again 2027-01-20 with GSC and the landing-page table. Time about 2 hours for the six.
