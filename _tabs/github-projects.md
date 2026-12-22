@@ -22,7 +22,7 @@ Several GitHub deep dives are filed in other hubs because of their topic:
 - [/brag](/posts/brag-claude-code-launch-video-skill/): a Claude Code skill that writes your launch video brief and hands rendering to HyperFrames.
 - [Google Maps Scraper Kit](/posts/google-maps-scraper-kit-claude-code-review/): a thin Claude Code wrapper around an older scraper, where the "last pushed" date hides that real work stopped in June 2026.
 - [MailGrab v2.0.0](/posts/mailgrab-v2-mcp-server-ai-coding-agents/): an email crawler that added concurrency, robots.txt compliance by default and an MCP server.
-- [OpenCode](/posts/opencode-open-source-ai-agent/): the open-source terminal coding agent that works with more than 75 model providers.
+- [OpenCode](/posts/opencode-open-source-ai-agent/): the open-source terminal coding agent that works with more than 200 model providers.
 
 ## How to judge a repository
 
