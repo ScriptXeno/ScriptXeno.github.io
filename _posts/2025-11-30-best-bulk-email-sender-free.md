@@ -85,6 +85,14 @@ Two things to know before you download anything and press send from your own PC:
 * **Desktop senders still go through someone's SMTP server.** If that's a Gmail account, Google blocks sending once you pass 500 emails in a day or 500 recipients in one message, for 1 to 24 hours ([Gmail sending limits](https://support.google.com/mail/answer/22839)). For real volume, point the tool at a relay such as Amazon SES or your own mail server.
 * **A home IP address is a poor sending address.** Most residential IP ranges are on blocklists, so run the sender on a server (a small VPS is enough for listmonk) and send through a relay with proper SPF, DKIM and DMARC.
 
+### Cracked "full version" bulk mailers
+
+Searches for a bulk mail sender "crack" or "full version free download" lead to repackaged copies of paid Windows senders. Skip them:
+
+* **They ask for your sending credentials.** A bulk sender needs your SMTP login or email password to work, so a tampered copy is in the right place to pass those on. A stolen SMTP account gets used for spam and then blocked, along with your domain's reputation.
+* **The installer is the payload.** Cracked tools are a common way to deliver adware and password stealers, and antivirus warnings on them are often real.
+* **You don't need one.** The open-source tools on this page are already the full version: no trial limit, no feature lock and no licence key. listmonk, phpList, Mautic and Keila are free to run at any volume; your only cost is the server and the relay.
+
 ## Top open-source bulk email senders
 
 Below are five open-source projects we looked at in more detail, first checked in September 2026, roughly in order of how much sending volume they're built for: from established, high-volume systems down to small, single-purpose senders.

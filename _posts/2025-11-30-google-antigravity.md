@@ -105,7 +105,7 @@ People also search for using **Claude in Chrome with Antigravity**. There is no 
 
 The idea behind it hasn't changed since launch. You describe a task, and agents plan it, edit code, run terminal commands and tests, and use the browser to check the result. Instead of only a chat reply you get **artifacts**: the plan, diffs, terminal logs, screenshots and recordings, so you can check the work before you accept it. That review-the-evidence loop is the main reason to pick it over a plain chat sidebar, and it is now the same whether you use the app, the IDE or the VS Code extension.
 
-How it compares with Claude Code, Copilot and the others is in our [AI coding assistants ranking](/posts/best-ai-coding-assistants-2026-tested-and-ranked/).
+How it compares with Claude Code, Copilot and the others is in our [AI coding assistants ranking](/posts/best-ai-coding-assistants-2026-tested-and-ranked/). If you switch between agents, keep your project rules in one instruction file; our [study of AGENTS.md and CLAUDE.md files in the 10,000 most-starred GitHub repos](/posts/agents-md-vs-claude-md/) shows which file teams use and what they put in it.
 
 ## FAQ
 

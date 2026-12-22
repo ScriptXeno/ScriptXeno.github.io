@@ -1,6 +1,7 @@
 ---
 title: MailGrab – The Ultimate Email Scraper That Does It All
-description: "MailGrab is an advanced Python-based email scraper that auto-discovers URLs, harvests bulk emails, and stores them automatically. Now updated for v2.0.0: concurrent crawling, an MCP server for AI agents, and more."
+seo_title: "MailGrab: Open-Source Python Email Scraper on GitHub"
+description: "MailGrab is an open-source Python email scraper on GitHub: it finds URLs on its own, crawls them concurrently, extracts emails in bulk and saves them. Version 2.0.0 adds an MCP server for AI agents."
 author: oceanofanything
 date: 2025-05-02
 categories: [automation, email-scraping]
@@ -61,7 +62,7 @@ Have you ever needed to collect a bunch of email addresses from websites but did
 
 I shipped MailGrab v2.0.0 on September 3, 2026, and it's a bigger update than a quick note here can do justice to: concurrent crawling, robots.txt compliance by default, email de-obfuscation, structured CSV/JSON output, and an MCP server that lets AI coding agents like Claude Code, Cursor, and GitHub Copilot crawl a site and pull emails directly instead of you shelling out to the CLI by hand.
 
-I wrote up the full technical rundown separately, including why the MCP server runs each call in its own isolated subprocess and what changed under the hood for crawling and correctness, in [a dedicated v2.0.0 post](/posts/mailgrab-v2-mcp-server-ai-coding-agents/).
+I wrote up the full technical rundown separately, including why the MCP server runs each call in its own isolated subprocess and what changed under the hood for crawling and correctness, in [a dedicated v2.0.0 post](/posts/mailgrab-v2-mcp-server-ai-coding-agents/). If you're adding MailGrab to Claude Code, our list of the [best MCP servers for Claude Code](/posts/best-mcp-servers-claude-code/) covers the other servers worth installing next to it.
 
 ---
 
