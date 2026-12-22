@@ -66,7 +66,7 @@ body{color:var(--ink);font-family:var(--body)}
 <div class="brand">{svg("claude", 30, "var(--ink)")}Claude Code, a field guide</div>
 <div class="head"><span class="pk">Hooks</span><span class="bl">Hooks</span></div>
 <div class="sub">Working configs for every event that matters, and the Windows details.</div>
-<div class="twelve"><b>12</b><span>real examples,<br>Windows included</span></div>
+<div class="twelve"><b>15</b><span>real examples,<br>Windows included</span></div>
 <div class="sched"><h3>Six events you will use first</h3>{rows}</div>
 <div class="code">{code}</div>
 <div class="grain"></div>'''

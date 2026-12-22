@@ -124,7 +124,7 @@ People mix these up because they all extend Claude Code. They load at different 
 | Slash command | A `.claude/commands/*.md` file | You typing `/name` | Same as a skill | Old setups. Commands are now merged into skills |
 | Plugin | A package of skills, hooks, agents and MCP servers | Installing it | Sum of its parts | Sharing a setup across repos or people |
 
-The docs' line on hooks is the one to remember: "An instruction like 'never edit `.env`' in CLAUDE.md or a skill is a request, not a guarantee. A `PreToolUse` hook that blocks the edit is enforcement." Skills and hooks also combine. A skill can define its own hooks in frontmatter, and the docs suggest pairing a `PostToolUse` lint hook with a `/fix-lint` skill that tells Claude how you want the errors fixed. My [Claude Code hooks examples](/posts/claude-code-hooks-examples/) post has 12 working hooks to pair with.
+The docs' line on hooks is the one to remember: "An instruction like 'never edit `.env`' in CLAUDE.md or a skill is a request, not a guarantee. A `PreToolUse` hook that blocks the edit is enforcement." Skills and hooks also combine. A skill can define its own hooks in frontmatter, and the docs suggest pairing a `PostToolUse` lint hook with a `/fix-lint` skill that tells Claude how you want the errors fixed. My [Claude Code hooks examples](/posts/claude-code-hooks-examples/) post has 15 working hooks to pair with.
 
 For skills vs agents: a skill adds content to your current context, and a subagent runs in its own. They overlap in two places. A skill with `context: fork` runs inside a subagent, and a subagent can preload skills through its `skills` field.
 

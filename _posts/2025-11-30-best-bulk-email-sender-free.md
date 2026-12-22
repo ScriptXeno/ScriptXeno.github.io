@@ -13,7 +13,7 @@ image:
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 
 hub: email-outreach
-last_modified_at: 2026-12-03 12:00:00 +0530
+last_modified_at: 2026-12-23 12:00:00 +0530
 ---
 ## Why open-source bulk email tools make sense
 
@@ -58,8 +58,9 @@ This table covers the main self-hosted options, including the PHP ones people us
 A few notes on reading this:
 
 * **Stars measure attention, not quality.** phpList has fewer stars than Keila but has been in production use for far longer. BillionMail has many stars, but the last commit to its default branch (`dev`) was on June 11, 2026, and its last tagged release ([v4.9](https://github.com/Billionmail/BillionMail/releases/tag/v4.9)) came out on December 11, 2025. The repository has also moved from the aaPanel organization to its own `Billionmail` organization on GitHub.
-* **listmonk v7.0 is in beta.** [v7.0.0-beta.3](https://github.com/knadh/listmonk/releases/tag/v7.0.0-beta.3) shipped on November 28, 2026; v6.2.0 (June 26, 2026) is still the latest stable release.
-* **Latest releases on December 3, 2026:** Mautic [7.2.3](https://github.com/mautic/mautic/releases/tag/7.2.3) (November 25, 2026), Keila [0.40.2](https://github.com/pentacent/keila/releases/tag/0.40.2) (November 4, 2026), phpList [v3.7.0](https://github.com/phpList/phplist3/releases/tag/v3.7.0) (November 30, 2026) and Bulk-Email-Sender [v2.2.0](https://github.com/arafat-web/Bulk-Email-Sender/releases/tag/v2.2.0) (August 24, 2026). These four and listmonk all had commits in the two weeks before that date. BillionMail and web-bulk-email-sender (last commit April 12, 2025) did not.
+* **listmonk v7.0 is in beta.** [v7.0.0-beta.3](https://github.com/knadh/listmonk/releases/tag/v7.0.0-beta.3) shipped on November 28, 2026; v6.2.0 (June 26, 2026) was still the latest stable release on December 23, 2026.
+* **listmonk v6.2.0 has open security holes.** Six CVEs published between November 13 and December 11, 2026 affect it, and the fixes had only reached the v7 beta when we checked on December 23. Two of them weaken two-factor login ([CVE-2026-128332](https://nvd.nist.gov/vuln/detail/CVE-2026-128332), [CVE-2026-128333](https://nvd.nist.gov/vuln/detail/CVE-2026-128333)). Until a fixed stable release is out, keep `/admin` and `/api` behind a VPN or an IP allowlist.
+* **Latest releases:** Mautic [7.3.0](https://github.com/mautic/mautic/releases/tag/7.3.0) (December 10, 2026), Keila [0.40.2](https://github.com/pentacent/keila/releases/tag/0.40.2) (November 4, 2026), phpList [v3.7.0](https://github.com/phpList/phplist3/releases/tag/v3.7.0) (on GitHub since November 30, 2026) and Bulk-Email-Sender [v2.2.0](https://github.com/arafat-web/Bulk-Email-Sender/releases/tag/v2.2.0) (August 24, 2026). These four and listmonk all had commits in the two weeks before December 3, 2026. BillionMail and web-bulk-email-sender (last commit April 12, 2025) did not.
 * **AGPL vs GPL vs MIT** matters only if you offer a modified version to other people as a service. AGPL then requires you to publish your changes; MIT does not.
 * **Mailtrain** (Node.js, GPL-3.0, about 5,750 stars) still appears in older lists. Its last stable release is still the one from June 2021, so we left it out of the table. It isn't dead, though: a v3 release candidate, [v3.0.0-rc.2](https://github.com/Mailtrain-org/mailtrain/releases/tag/v3.0.0-rc.2), came out on November 25, 2026, so it's worth another look once v3 ships as a stable release.
 * **Sendy's price** was shown as $69 with a limited-time discount to $55 when checked. MailWizz doesn't show a fixed price in its page source, so check [its pricing page](https://www.mailwizz.com/pricing/) before buying.
@@ -127,7 +128,7 @@ Best for: a one-off campaign or a small list where standing up phpList or Billio
 
 ### listmonk
 
-listmonk is a self-hosted newsletter and transactional-email system written in Go with a Vue front end, distributed as a single binary for Linux, macOS, Windows, and BSD. It's AGPLv3-licensed, and the project has documented running lists with millions of subscribers and sending over 7 million emails while staying lightweight on resources, using message queues and configurable rate limiting to manage large sends safely. As of v6.2.0 (still its latest stable release on December 3, 2026, with v7.0 in beta), it also supports SMS and WhatsApp sending alongside plain email, plus SQL-based list segmentation and a full HTTP API.
+listmonk is a self-hosted newsletter and transactional-email system written in Go with a Vue front end, distributed as a single binary for Linux, macOS, Windows, and BSD. It's AGPLv3-licensed, and the project has documented running lists with millions of subscribers and sending over 7 million emails while staying lightweight on resources, using message queues and configurable rate limiting to manage large sends safely. It also has SQL-based list segmentation and a full HTTP API. It can send SMS or WhatsApp messages too, but only through a [separate gateway you connect as a "messenger"](https://listmonk.app/docs/messengers/). The latest stable release is v6.2.0, with v7.0 in beta; read the security note above before you put it online.
 
 Best for: anyone who needs both newsletters and transactional email, like signup confirmations or alerts, from one system, and doesn't mind that it's a single Go binary rather than a PHP app.
 

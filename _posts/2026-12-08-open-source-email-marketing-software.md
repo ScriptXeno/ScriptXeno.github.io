@@ -22,7 +22,7 @@ I pulled GitHub data for 15 repositories on 3 December 2026 with the `gh` CLI an
 - **listmonk**: one Go binary plus PostgreSQL 12+. Double opt-in, SQL segments, templates, analytics, transactional API. 24,553 stars. v7 is in beta.
 - **Mautic**: the full marketing automation suite. Heavy (PHP 8.2+, MySQL 8.4 or MariaDB 10.11), and the most open issues of any active project here.
 - **Keila**: small Elixir app in one Docker image, PostgreSQL 14+, three editors, double opt-in, sends through SMTP, SES, Sendgrid, Mailgun or Postmark.
-- **phpList**: the old reliable for PHP hosting. v3.7.0 shipped on 30 November 2026.
+- **phpList**: the old reliable for PHP hosting. v3.7.0 reached GitHub on 30 November 2026.
 - **Notifuse**: the most features per megabyte (automations, MJML, analytics), but versions from v40 on are under the Business Source License, not an open source license.
 - **Plunk** and **Dittofeed**: event-driven journeys for SaaS products more than newsletters.
 - **BillionMail**: campaign tool and mail server in one stack, but no commits since 11 June 2026.
@@ -39,7 +39,7 @@ Collected with the GitHub REST API through `gh` between 18:14 and 18:16 UTC on 3
 | [listmonk](https://github.com/knadh/listmonk) | 24,553 | 58 | 2026-12-01 | v6.2.0 (2026-06-26) | 6 + nightly | AGPL-3.0 | Go | 306 |
 | [Postal](https://github.com/postalserver/postal) | 17,003 | 52 | 2026-11-20 | 3.5.0 (2026-11-20) | 5 | MIT | Ruby | 56 |
 | [BillionMail](https://github.com/Billionmail/BillionMail) | 16,521 | 239 | 2026-06-11 | v4.9 (2025-12-11) | 1 | AGPL-3.0 | Go | 18 |
-| [Mautic](https://github.com/mautic/mautic) | 11,162 | 146 | 2026-12-03 | 7.2.3 (2026-11-25) | 20 | GPL-3.0 | PHP | 535 |
+| [Mautic](https://github.com/mautic/mautic) | 11,162 | 146 | 2026-12-03 | 7.3.0 (2026-12-10) | 20 | GPL-3.0 | PHP | 535 |
 | [Mailtrain](https://github.com/Mailtrain-org/mailtrain) | 5,747 | 12 | 2026-11-19 | v2.20210609.0 (2021-06-09) | 2 (v3 RCs) | GPL-3.0 | JavaScript | 109 |
 | [Plunk](https://github.com/useplunk/plunk) | 5,650 | 37 | 2026-12-03 | v0.18.0 (2026-11-01) | 20 | AGPL-3.0 | TypeScript | 66 |
 | [Dittofeed](https://github.com/dittofeed/dittofeed) | 3,096 | 37 | 2026-10-12 | v0.23.0 (2025-12-01) | 21 (mostly alphas) | MIT | TypeScript | 31 |
@@ -51,7 +51,7 @@ Collected with the GitHub REST API through `gh` between 18:14 and 18:16 UTC on 3
 | [phpList](https://github.com/phpList/phplist3) | 883 | 84 | 2026-11-30 | v3.7.0 (2026-11-30) | 5 | AGPL-3.0 | PHP | 100 |
 | [Mailman 3](https://gitlab.com/mailman/mailman) (GitLab) | 297 | 380 | 2026-12-03 | 3.3.10 (2024-10-02) | 0 | GPL-3.0 | Python | n/a |
 
-A few rows need context. listmonk's newest tagged builds are the v7.0.0 betas (beta.3 on 28 November 2026), so v6.2.0 is the last stable one. Mailtrain's last stable release is from 2021, but v3.0.0-rc.2 came out on 25 November 2026, so the project is alive again. Dittofeed's last stable tag is a year old and its recent releases are v0.24 alphas. MailCheap is two months old (created 10 October 2026) with one contributor and no releases, so it's one to watch, not one to bet a list on yet. GitHub reports Mautic's and Laudspeaker's licenses as "NOASSERTION", and I read the LICENSE files to fill those cells.
+A few rows need context. listmonk's newest tagged builds are the v7.0.0 betas (beta.3 on 28 November 2026), so v6.2.0 is the last stable one. Six CVEs published between 13 November and 11 December 2026 affect v6.2.0, and their fixes had only reached the beta on 23 December, so keep listmonk's `/admin` and `/api` off the public internet until a fixed stable release ships. Mailtrain's last stable release is from 2021, but v3.0.0-rc.2 came out on 25 November 2026, so the project is alive again. Dittofeed's last stable tag is a year old and its recent releases are v0.24 alphas. MailCheap is two months old (created 10 October 2026) with one contributor and no releases, so it's one to watch, not one to bet a list on yet. GitHub reports Mautic's and Laudspeaker's licenses as "NOASSERTION", and I read the LICENSE files to fill those cells.
 
 ## What each platform does and needs
 
@@ -209,4 +209,4 @@ About $10 through Amazon SES at $0.10 per 1,000, against $82 on Brevo Starter, $
 
 ## How I collected this data
 
-GitHub figures come from the GitHub REST API via `gh` on 3 December 2026 (18:14 to 18:16 UTC): repo stats, open issues from the search API with pull requests excluded, the latest commit on each default branch, non-draft releases since 3 December 2025, the latest non-prerelease, and contributors with `anon=1`. Mailman's row comes from the GitLab API and PyPI the same day. Licenses marked "NOASSERTION" by GitHub were read from each repo's LICENSE file. Requirements and features come from each project's README and official docs, linked above. Prices come from the providers' pricing pages on 3 and 4 December 2026, and Brevo's tier prices were read from the plan slider on its page. I didn't install or benchmark the tools for this post. Stars and prices change, so treat the tables as a snapshot.
+Mautic's latest release and the listmonk security note were updated on 23 December 2026. The other GitHub figures come from the GitHub REST API via `gh` on 3 December 2026 (18:14 to 18:16 UTC): repo stats, open issues from the search API with pull requests excluded, the latest commit on each default branch, non-draft releases since 3 December 2025, the latest non-prerelease, and contributors with `anon=1`. Mailman's row comes from the GitLab API and PyPI the same day. Licenses marked "NOASSERTION" by GitHub were read from each repo's LICENSE file. Requirements and features come from each project's README and official docs, linked above. Prices come from the providers' pricing pages on 3 and 4 December 2026, and Brevo's tier prices were read from the plan slider on its page. I didn't install or benchmark the tools for this post. Stars and prices change, so treat the tables as a snapshot.

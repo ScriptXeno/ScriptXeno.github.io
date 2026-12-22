@@ -1,266 +1,188 @@
 ---
-title: MailGrab – The Ultimate Email Scraper That Does It All
+title: "MailGrab: What Our Open-Source Python Email Scraper Does, and How to Run It"
 seo_title: "MailGrab: Open-Source Python Email Scraper on GitHub"
-description: "MailGrab is an open-source Python email scraper on GitHub: it finds URLs on its own, crawls them concurrently, extracts emails in bulk and saves them. Version 2.0.0 adds an MCP server for AI agents."
+description: "MailGrab is a free, MIT-licensed Python email scraper on GitHub. What it finds, what it misses, the install that works, the flags to use, and the legal limits."
 author: oceanofanything
 date: 2025-05-02
 categories: [automation, email-scraping]
-tags: [python, email-scraper, self-hosted email, automation]
+tags: [email-scraper, python, open-source, automation]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-02-mailgrab-the-ultimate-email-scraper-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-02-mailgrab-the-ultimate-email-scraper-images@main/cover-v2-800w.webp
   alt: "MailGrab, the email scraper that finds its own URLs: an @ sign drawn as a fishing hook, with the MailGrab logo"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: email-outreach
-last_modified_at: 2026-12-03 12:00:00 +0530
----
-## MailGrab: The Ultimate Email Scraper That Does It All
-
-> **Update:** MailGrab v2.0.0 (September 2026) adds concurrent crawling, robots.txt compliance by default and an MCP server for AI coding agents. Read [the MailGrab v2.0.0 post](/posts/mailgrab-v2-mcp-server-ai-coding-agents/) for what changed. MailGrab is built by the author of this blog.
-{: .prompt-info }
-
-## Table of Contents
-
-- [MailGrab: The Ultimate Email Scraper That Does It All](#mailgrab-the-ultimate-email-scraper-that-does-it-all)
-  - [Table of Contents](#table-of-contents)
-  - [What is MailGrab?](#what-is-mailgrab)
-  - [What's New in MailGrab v2.0.0](#whats-new-in-mailgrab-v200)
-  - [Why Email Scraping Matters Today](#why-email-scraping-matters-today)
-  - [Key Features of MailGrab](#key-features-of-mailgrab)
-    - [Auto URL Discovery](#auto-url-discovery)
-    - [Bulk Email Harvesting](#bulk-email-harvesting)
-    - [Automatic Data Storage](#automatic-data-storage)
-  - [Who Can Benefit from MailGrab?](#who-can-benefit-from-mailgrab)
-  - [Supported Platforms](#supported-platforms)
-  - [Requirements Before Installation](#requirements-before-installation)
-  - [How to Install MailGrab](#how-to-install-mailgrab)
-    - [Windows](#windows)
-    - [Linux](#linux)
-    - [macOS](#macos)
-  - [Step-by-Step Python 3.9 Setup for Beginners](#step-by-step-python-39-setup-for-beginners)
-    - [macOS](#macos)
-    - [Ubuntu/Linux](#ubuntulinux)
-  - [How MailGrab Works Behind the Scenes](#how-mailgrab-works-behind-the-scenes)
-  - [Best Practices for Email Scraping](#best-practices-for-email-scraping)
-  - [Is It Legal to Use MailGrab?](#is-it-legal-to-use-mailgrab)
-  - [Security and Privacy Considerations](#security-and-privacy-considerations)
-  - [Tips to Maximize Your Scraping Results](#tips-to-maximize-your-scraping-results)
-  - [MailGrab in Action: Real-World Use Cases](#mailgrab-in-action-real-world-use-cases)
-  - [MailGrab Alternatives](#mailgrab-alternatives)
-  - [Conclusion](#conclusion)
-  - [Frequently Asked Questions](#frequently-asked-questions)
-
+last_modified_at: 2026-12-23 12:00:00 +0530
 ---
 
-## What is MailGrab?
+[MailGrab](https://github.com/OCEANOFANYTHING/MailGrab) is a free, MIT-licensed Python email scraper. You give it a website address. It follows the links it finds, up to a page limit you set, and saves every email address it sees along with the page it was on. It runs from the command line on Windows, Linux and macOS, and it can also run as an MCP server so an AI agent can call it.
 
-Have you ever needed to collect a bunch of email addresses from websites but didn't want to manually copy and paste them one by one? Enter **MailGrab**, your new best friend in web scraping! Built using Python, MailGrab is a powerful, multi-platform tool that automatically finds and extracts email addresses from a list of URLs, and even digs into sub-URLs to make sure nothing's missed.
+It reads plain HTML only. It doesn't run JavaScript, open PDFs, log in to anything or search Google for you. If the addresses you want sit behind any of those, use a different tool.
 
----
+I wrote MailGrab, so this isn't an independent review. Everything below was checked against the current code, including the parts that don't work well.
 
-## What's New in MailGrab v2.0.0
+## Quick start
 
-I shipped MailGrab v2.0.0 on September 3, 2026, and it's a bigger update than a quick note here can do justice to: concurrent crawling, robots.txt compliance by default, email de-obfuscation, structured CSV/JSON output, and an MCP server that lets AI coding agents like Claude Code, Cursor, and GitHub Copilot crawl a site and pull emails directly instead of you shelling out to the CLI by hand.
-
-I wrote up the full technical rundown separately, including why the MCP server runs each call in its own isolated subprocess and what changed under the hood for crawling and correctness, in [a dedicated v2.0.0 post](/posts/mailgrab-v2-mcp-server-ai-coding-agents/). If you're adding MailGrab to Claude Code, our list of the [best MCP servers for Claude Code](/posts/best-mcp-servers-claude-code/) covers the other servers worth installing next to it.
-
----
-
-## Why Email Scraping Matters Today
-
-Emails are digital currency. Whether you're doing outreach, lead generation, market research, or building contact lists, having access to the right emails is crucial. **MailGrab** makes the process fast, automatic, and efficient.
-
----
-
-## Key Features of MailGrab
-
-### Auto URL Discovery
-
-MailGrab will crawl through sub-URLs too! If the main page links to blog posts or product pages, it digs in.
-
-### Bulk Email Harvesting
-
-Give it a huge list of URLs and it works through all of them, using the concurrency and rate-limit settings described above so a large list doesn't overwhelm a target site.
-
-### Automatic Data Storage
-
-Results are stored in:
-
-- `_emails.txt`: All collected email addresses
-- `_scrappedUrls.txt`: All scanned URLs
-
----
-
-## Who Can Benefit from MailGrab?
-
-- Digital marketers expanding email lists  
-- Researchers collecting contact info  
-- Developers learning or building scrapers  
-- Students practicing automation  
-- Startups doing outreach
-
----
-
-## Supported Platforms
-
-MailGrab runs on:
-
-- Windows  
-- Linux  
-- macOS
-
----
-
-## Requirements Before Installation
-
-- Python 3.9 or newer for the crawler (the [README](https://github.com/OCEANOFANYTHING/MailGrab#requirements) asks for 3.9+). The v2.0.0 MCP server needs Python 3.10 or newer, because the [`mcp` package](https://pypi.org/project/mcp/) it depends on requires 3.10+
-- Internet connection
-- pip3 installed
-
----
-
-## How to Install MailGrab
+You need Git and Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/oceanofanything/MailGrab
-cd MailGrab/install
+git clone https://github.com/OCEANOFANYTHING/MailGrab
+cd MailGrab
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r install/requirements.txt
 ```
 
-The installer scripts (`install.bat` and `install.py`) live in the repo's [`install/` folder](https://github.com/OCEANOFANYTHING/MailGrab/tree/main/install), not the root, so run the commands below from there. MailGrab itself (`MailGrab.py`) sits one level up, in the repo root.
-
-### Windows
+Then crawl up to 50 pages of one site, with at least a second between requests:
 
 ```bash
-install.bat
+python MailGrab.py --url https://example.com --depth 50 --same-domain --delay 1
 ```
 
-Or manually:
+Run `python MailGrab.py` with no flags and it asks for the URL and the page limit instead.
+
+### Install problems you may hit
+
+- **Skip `install.py` and `install.bat` for now.** The script sends pip's output to a `log` folder that isn't in the repository. The shell can't open that path, so pip never runs, yet the script still prints "Successfully installed". Use the `pip` command above.
+- **The README says Python 3.9. That's out of date for a full install.** The `mcp` package in the requirements needs 3.10. The pinned `requirements.txt` in the repo root needs 3.12, because of its NumPy version. The shorter list in `install/` is easier to satisfy.
+- **`python -m MailGrab.py` fails.** The README shows it, but `-m` takes a module name, not a file name. Use `python MailGrab.py`.
+- **"Internet Not Connected" when you are online.** MailGrab contacts `oceanofanything.github.io`, our GitHub Pages site, each time it starts. If your network blocks that host, or blocks ping on Windows, it stops. [No flag skips the check](https://github.com/OCEANOFANYTHING/MailGrab/wiki/FAQ-and-Troubleshooting).
+
+## What it finds
+
+For each page, MailGrab collects:
+
+- addresses written in the page source
+- addresses in `mailto:` links
+- addresses hidden by Cloudflare's email protection, which it decodes
+- addresses written like `name [at] company [dot] com`
+- links to LinkedIn, X, Facebook, Instagram and contact pages, saved separately
+
+Addresses are lowercased and de-duplicated. Obvious placeholders such as `you@example.com` are dropped.
+
+It writes these files to the folder you run it from:
+
+| File | What's in it |
+|---|---|
+| `_emails.csv` | One row per email and page, in the columns `email` and `found_on_url` |
+| `_results.json` | Emails, pages visited, sources, and social and contact links |
+| `_emails.txt` | A plain list with a short header |
+| `_scrappedUrls.txt` | The pages it visited |
+| `_MailGrabLog.txt` | A debug log of the run |
+
+**Each run overwrites the last one** unless you add `--append` or `--resume`. Use the CSV if you plan to contact anyone, because you may have to say where you got their address.
+
+## The flags that matter
+
+| Flag | Default | Why you'd use it |
+|---|---|---|
+| `--depth` | asks you | Total pages to fetch, not link levels. 1 to 500 for one site, 1 to 200 per site with a list |
+| `--same-domain` | off | Stay on one site. Without it, the crawl follows links to other sites |
+| `--max-hops` | no limit | How many clicks away from the first page to go |
+| `--delay` | 0 | Seconds between requests to the same domain |
+| `--concurrency` | 10 | Pages fetched at once |
+| `--use-sitemap` | off | Also start from the pages in `sitemap.xml` |
+| `--verify-mx` | off | Drop addresses whose domain has no mail server record |
+| `--resume` | off | Keep earlier results and skip pages already visited |
+
+The [CLI reference](https://github.com/OCEANOFANYTHING/MailGrab/wiki/CLI-Reference) lists the rest.
+
+Two settings catch people out:
+
+- **`--same-domain` compares the exact host name.** `example.com` and `www.example.com` count as different sites. Start from the address the site really uses, or its links may be skipped.
+- **The default speed is up to 10 pages at once with no delay.** That's a lot for a small site. Set `--delay 1` and a lower `--concurrency` on servers you don't own.
+
+### Crawl a list of websites
+
+Put one URL per line in a text file:
 
 ```bash
-python -u install.py
+python MailGrab.py --input my-seeds.txt --depth 100 --quiet
 ```
 
-### Linux
+`--quiet` prints a single JSON summary line at the end, which suits scripts.
+
+If you don't have a list yet, business listings are a common source. A Google Maps scraper returns each business's website. Doing that breaches Google's terms, as our [review of google-maps-scraper-kit](/posts/google-maps-scraper-kit-claude-code-review/) explains.
+
+## What it misses or gets wrong
+
+- **Pages built with JavaScript.** MailGrab downloads the HTML and never opens a browser. If an address only appears after scripts run, it won't be found.
+- **PDFs and other files.** Links to PDFs, images and archives are skipped.
+- **False matches.** An image name like `logo@2x.png` looks like an email address to the pattern. `--verify-mx` removes most of these, since the "domain" doesn't exist.
+- **Dead mailboxes.** `--verify-mx` checks that the domain can receive mail. It can't tell you whether that person's mailbox exists.
+- **Contact forms.** Many sites publish a form and no address. There's nothing there to scrape.
+
+SOCKS proxies need one more package: `pip install PySocks`. A proxy also doesn't cover everything. The startup check uses your normal connection.
+
+## robots.txt: on by default, with a gap
+
+MailGrab reads each site's `robots.txt` before fetching pages, skips what's disallowed, and follows whole-number `Crawl-delay` values. `--ignore-robots` turns that off. If the file can't be fetched, the site is treated as allowed.
+
+The gap is in the name matching. MailGrab's default user agent starts with `Mozilla/5.0`, and Python's robots.txt parser only compares the part before the first slash. So a rule for all crawlers (`User-agent: *`) works, but a rule that names MailGrab is missed. You can fix that and identify yourself at the same time:
 
 ```bash
-sudo python -u install.py
+python MailGrab.py --url https://example.com --depth 30 --same-domain --user-agent "MailGrab/2.0 (+https://yoursite.com/contact)"
 ```
 
-### macOS
+## Use it from Claude Code or another AI agent
 
-1. Download Python 3.9: [Python 3.9 Download](https://www.python.org/downloads/release/python-390/)
-2. Install it
-3. Run:
+The repo includes an MCP server with one tool, `crawl_website`. It stays on one domain and stops at 30 pages unless told otherwise, which is safer than the command-line defaults. To add it to Claude Code:
 
 ```bash
-sudo python -u install.py
+claude mcp add mailgrab --scope project -- python /absolute/path/to/mailgrab_mcp_server.py
 ```
 
----
+If you installed into a virtual environment, replace `python` with the full path to that environment's Python. The [wiki page](https://github.com/OCEANOFANYTHING/MailGrab/wiki/MCP-Server) covers Claude Desktop, Cursor, Copilot and Codex.
 
-## Step-by-Step Python 3.9 Setup for Beginners
+[The MailGrab v2.0.0 post](/posts/mailgrab-v2-mcp-server-ai-coding-agents/) explains how the server works, and our list of the [best MCP servers for Claude Code](/posts/best-mcp-servers-claude-code/) covers others worth adding.
 
-### macOS
+## Is it legal to scrape email addresses?
 
-- Download and run Python 3.9 `.pkg` installer
-- Add Python to PATH if needed
+It depends on where you and the people are, what the site's terms say, and what you do next. An address being public doesn't make it free to use. This is general information, not legal advice.
 
-### Ubuntu/Linux
+- **United States (CAN-SPAM).** Commercial email needs a real postal address and a working opt-out, honoured within 10 business days. Business-to-business mail isn't exempt. Penalties run up to $53,088 per email, according to the [FTC's guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). [The law also treats harvesting as an aggravating factor](https://www.law.cornell.edu/uscode/text/15/7704): sending unlawful mail to addresses collected automatically from a site that said it won't share them is a separate violation.
+- **European Union (GDPR).** An address that identifies a person is personal data, even on a public page. If you collect it from somewhere other than that person, [Article 14](https://gdpr-info.eu/art-14-gdpr/) says you must tell them who you are, why you have it and where you got it. The deadline is one month, or your first message if that's sooner, with limited exceptions. You also need a lawful basis to hold it.
+- **EU marketing email.** The [ePrivacy Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219) requires prior consent before you send marketing email to individuals, with a narrow exception for existing customers. Rules for company addresses vary by country.
+- **Site terms.** Many sites ban scraping in their terms. Breaking them can get you blocked or sued, whatever privacy law says.
+- **robots.txt.** It's a request to crawlers, and [the standard says](https://www.rfc-editor.org/rfc/rfc9309) its rules "are not a form of access authorization". Respect it, but don't read an open robots.txt as permission to use the data.
 
-```bash
-sudo apt install software-properties-common
-sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt update
-sudo apt install python3.9
-python3.9 --version
-```
+Safer uses are auditing which addresses your own site exposes, or finding the published contact address of a few organisations you'll write to one at a time. Scraping thousands of people into a newsletter is the use most likely to break the law, and to get your domain marked as spam.
 
----
+If you do have permission to email a list, our [comparison of bulk email senders](/posts/best-bulk-email-sender-free/) covers the sending side, and the [BillionMail guide](/posts/self-host-billionmail-bulk-email-guide/) explains SPF, DKIM, DMARC and warm-up.
 
-## How MailGrab Works Behind the Scenes
+## Should you use MailGrab or something else?
 
-MailGrab:
+| You want to | Use |
+|---|---|
+| Collect addresses from websites you can name | MailGrab |
+| Let an AI agent look up a site's contact address | MailGrab's MCP server |
+| Research a domain from public sources, including subdomains and hosts | theHarvester |
+| Scrape pages that need JavaScript | A browser automation tool such as Playwright |
 
-1. Accepts a list of URLs
-2. Parses HTML and finds email patterns
-3. Recursively visits sub-links
-4. Stores data into simple `.txt` files
+MailGrab is a small project, with 11 GitHub stars as of 23 December 2026. Its latest release is v2.0.0, from September 2026, and commits since then have mostly been dependency updates. Our [roundup of email scraper projects on GitHub](/posts/best-email-scraper-projects-github/) compares it with six others.
 
-If you don't have a URL list yet, local business listings are a common source. A Google Maps scraper returns each business's website, which you can then feed to MailGrab to find addresses the listing doesn't show. Our [review of google-maps-scraper-kit](/posts/google-maps-scraper-kit-claude-code-review/) covers one such setup and the Terms of Service risk that comes with it.
+## FAQ
 
----
+### Is there a free email scraper on GitHub?
 
-## Best Practices for Email Scraping
+Yes, several. MailGrab is free under the MIT licence and crawls websites you choose. theHarvester is much better known and gathers addresses from public sources for security research.
 
-- Scrape only public pages
-- Avoid login-required areas
-- Respect `robots.txt`
-- Use throttling to avoid getting blocked
+### How do I scrape emails from a website with Python?
 
----
+Install MailGrab with the steps above and run `python MailGrab.py --url https://example.com --depth 50 --same-domain --delay 1`. The results are in `_emails.csv`.
 
-## Is It Legal to Use MailGrab?
+### Can MailGrab scrape emails from LinkedIn, Facebook or Instagram?
 
-Scraping public data is legal in most cases, but **how you use** that data must comply with laws like **GDPR** and **CAN-SPAM**.
+No. It has no login support. It only records links to those sites when it sees them on a page.
 
----
+### Does MailGrab send my data anywhere?
 
-## Security and Privacy Considerations
+Your results stay in local files. MailGrab does contact our GitHub Pages site at startup to check your connection, without sending it your target URLs or results. The sites you crawl see your IP address unless you use a proxy.
 
-MailGrab is open-source and runs locally. No data is sent anywhere. You're in control.
+### How many websites can it crawl at once?
 
----
+There's no limit on the number of URLs in the list. It works through them one site at a time, up to 200 pages each, and fetches up to 10 pages at once by default.
 
-## Tips to Maximize Your Scraping Results
+### Where can I report a bug or see releases?
 
-- Use proxies if needed
-- Focus on high-content domains
-- Validate emails after scraping (v2.0.0 adds `--verify-mx` for this)
-- Filter duplicates with Python (v2.0.0 does case-insensitive dedup for you)
-
-Once you have a clean list, the next step is sending. Our [comparison of open-source bulk email senders](/posts/best-bulk-email-sender-free/) covers the self-hosted options, and the [BillionMail setup guide](/posts/self-host-billionmail-bulk-email-guide/) explains the SPF, DKIM, DMARC and warm-up work you need before sending at any volume. Both are part of our [open-source email outreach hub](/email-outreach/).
-
----
-
-## MailGrab in Action: Real-World Use Cases
-
-- Marketers scraping leads
-- Students extracting faculty contacts
-- Researchers building databases
-- Startups building contact networks
-
----
-
-## MailGrab Alternatives
-
-MailGrab isn't the only open-source email scraper worth knowing about. theHarvester is a longer-established OSINT tool that pulls emails alongside subdomains and hostnames from public sources, with a much bigger security-community track record behind it. EmailHarvester takes a narrower, search-engine-only approach to one domain at a time. GHunt is a different tool altogether, built for OSINT on Google accounts rather than general web crawling.
-
-For a fuller comparison, including how each one stacks up and who it actually fits, see [our roundup of the best email scraper projects on GitHub](/posts/best-email-scraper-projects-github/).
-
----
-
-## Conclusion
-
-If you're tired of the manual grind of email collection, MailGrab is your shortcut to automation. Whether you're doing research, marketing, or development, MailGrab's ease of use and power make it a must-have.
-
----
-
-## Frequently Asked Questions
-
-**Q1: Can MailGrab extract emails from PDFs or docs?**
-No. It's only for web pages.
-
-**Q2: What's the max number of URLs?**
-No fixed limit. Break large lists into chunks for best results.
-
-**Q3: Is MailGrab safe?**
-Yes. It runs locally and doesn't share your data.
-
-**Q4: Mobile support?**
-Not at this time.
-
-**Q5: Can I contribute to MailGrab?**
-Yes! Fork it on GitHub and submit your pull requests.
-
-**Q6: Where can I see every version and release?**
-On the [MailGrab project page](https://ndcompany.in/open-source/mailgrab), which lists every release with its notes and explains how to use the tool responsibly.
+Report bugs in [GitHub issues](https://github.com/OCEANOFANYTHING/MailGrab/issues). Releases are listed there and on the [MailGrab project page](https://ndcompany.in/open-source/mailgrab). More guides like this are in our [email outreach hub](/email-outreach/).

@@ -1,419 +1,166 @@
 ---
-title: "How to Achieve the Pull Shark and Pair Extraordinaire Badge on GitHub with Ease"
-description: "Learn how to automate GitHub pull request workflows to effortlessly earn the Pull Shark and Pair Extraordinaire badges with a lightweight, customizable open-source tool."
+title: "GitHub Achievements: How to Earn Pull Shark, Pair Extraordinaire and the Rest"
+description: "Every GitHub achievement you can earn now, with tiers, what doesn't count, and how to show or hide badges. Plus the exact co-author trailer for Pair Extraordinaire, and why automating pull requests puts your account at risk."
 author: oceanofanything
 date: 2025-05-04 10:00:00
-categories: [automation, github]
-tags: [github, ai coding tools, automation, open-source]
+categories: [github]
+tags: [github, open-source]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-04-achieve-github-badge-with-ease-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-04-achieve-github-badge-with-ease-images@main/cover-v2-800w.webp
   alt: "Two embroidered merit patches for the GitHub Pull Shark and Pair Extraordinaire badges"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
+last_modified_at: 2026-12-23 12:00:00 +0530
 ---
+**Pull Shark** comes from opening pull requests that get merged. The first tier takes two. **Pair Extraordinaire** comes from co-authored commits in a merged pull request. The first tier takes one. Ordinary work on a shared project earns both.
 
-## Achieve Pull Shark and Pair Extraordinaire Badge with Ease
+One thing most guides leave out: these numbers aren't official. GitHub's docs say it ["intentionally does not publish specific eligibility criteria"](https://docs.github.com/en/account-and-profile/reference/profile-reference#earning-achievements) for achievements. The tiers below come from people comparing profiles, and GitHub can change them.
 
-If you've ever scrolled through someone's profile and seen those cool little badges like “Pull Shark” or “Pair Extraordinaire,” you’ve probably wondered: How do I get those?
-Well, you're in luck. Today, we’re diving deep into a smart automation tool that helps you earn these GitHub badges without breaking a sweat.
+> **We changed this post.** It used to recommend a script that opened and merged pull requests to collect these badges. We no longer recommend it. [The reason is below](#dont-automate-it).
+{: .prompt-warning }
 
-## Table of Contents
+## All GitHub achievements you can earn
 
-- [Achieve Pull Shark and Pair Extraordinaire Badge with Ease](#achieve-pull-shark-and-pair-extraordinaire-badge-with-ease)
-  - [Table of Contents](#table-of-contents)
-  - [**💡 Introduction to GitHub Badges**](#-introduction-to-github-badges)
-    - [**What Are GitHub Badges?**](#what-are-github-badges)
-    - [**The Significance of Pull Shark and Pair Extraordinaire**](#the-significance-of-pull-shark-and-pair-extraordinaire)
-  - [**💼 Why Should You Care About These Badges?**](#-why-should-you-care-about-these-badges)
-    - [**Developer Reputation \& Credibility**](#developer-reputation--credibility)
-    - [**Career Opportunities \& Recognition**](#career-opportunities--recognition)
-  - [**🛠️ Meet the Automation Tool Built for Badge Hunters**](#️-meet-the-automation-tool-built-for-badge-hunters)
-    - [**Overview of the Project**](#overview-of-the-project)
-    - [**Designed for Simplicity and Productivity**](#designed-for-simplicity-and-productivity)
-  - [**🚀 Key Features of the Badge Automation Script**](#-key-features-of-the-badge-automation-script)
-    - [**Smart Branch Naming with gen\_branch\_name()**](#smart-branch-naming-with-gen_branch_name)
-    - [**Git Commands Managed Seamlessly**](#git-commands-managed-seamlessly)
-    - [**Full Pull Request Cycle with GitHub CLI**](#full-pull-request-cycle-with-github-cli)
-    - [**Custom Iteration \& Timing Control**](#custom-iteration--timing-control)
-  - [**📥 Getting Started with Setup**](#-getting-started-with-setup)
-    - [**System Requirements**](#system-requirements)
-    - [**Repository Preparation**](#repository-preparation)
-  - [**🎮 Step-by-Step Usage Guide**](#-step-by-step-usage-guide)
-    - [**Initializing the Script**](#initializing-the-script)
-    - [**Providing Inputs and Monitoring Progress**](#providing-inputs-and-monitoring-progress)
-    - [**Reviewing Pull Requests Created**](#reviewing-pull-requests-created)
-  - [**🔍 Behind the Code: Functions Explained**](#-behind-the-code-functions-explained)
-    - [**Branch Generator: gen\_branch\_name()**](#branch-generator-gen_branch_name)
-    - [**Git Branch Creation**](#git-branch-creation)
-    - [**Editing `text.txt` for Contribution Validity**](#editing-texttxt-for-contribution-validity)
-    - [**Command Execution and Error Handling**](#command-execution-and-error-handling)
-    - [**The `main()` Flow Controller**](#the-main-flow-controller)
-  - [**⚙️ Customization Options**](#️-customization-options)
-    - [**Personalized Commit Messages**](#personalized-commit-messages)
-    - [**Collaborator Support for Pair Extraordinaire**](#collaborator-support-for-pair-extraordinaire)
-    - [**Tailoring the Branch Names**](#tailoring-the-branch-names)
-  - [**📊 Example Session Output**](#-example-session-output)
-  - [**👍 Use Cases and Best Practices**](#-use-cases-and-best-practices)
-    - [**Ethical Contribution Automation**](#ethical-contribution-automation)
-    - [**Avoiding GitHub Rate Limits and Spam**](#avoiding-github-rate-limits-and-spam)
-  - [**📁 Project File Structure Overview**](#-project-file-structure-overview)
-  - [**🤝 How to Contribute and Improve This Tool**](#-how-to-contribute-and-improve-this-tool)
-  - [**⚠️ Disclaimer: Ethical Use Matters**](#️-disclaimer-ethical-use-matters)
-  - [**💖 Support and Stay Connected**](#-support-and-stay-connected)
-  - [**🔚 Conclusion**](#-conclusion)
-  - [**❓ FAQs**](#-faqs)
+| Achievement | How you earn it | Tiers |
+|---|---|---|
+| **Pull Shark** | Open pull requests that get merged | 2, 16, 128, 1,024 |
+| **Pair Extraordinaire** | Co-author commits in merged pull requests | 1, 10, 24, 48 |
+| **Galaxy Brain** | Have your answers accepted in Discussions | 2, 8, 16, 32 |
+| **Starstruck** | Own a repository that gets stars | 16, 128, 512, 4,096 |
+| **Quickdraw** | Close an issue or pull request within 5 minutes of opening it | One tier |
+| **YOLO** | Merge your own pull request without a review | One tier |
+| **Public Sponsor** | Sponsor someone through GitHub Sponsors | One tier |
 
-## **💡 Introduction to GitHub Badges**
+**Source for this table: community tracking**, not GitHub's docs. We compared a [guide in GitHub's Community forum](https://github.com/orgs/community/discussions/176080) with an [independent catalog](https://github.com/christianalberto/github-profile-achievements), and their tiers match. Higher tiers show as x2, x3 and x4 on the badge.
 
-### **What Are GitHub Badges?**
+### Achievements you can't earn
 
-Think of GitHub badges as digital trophies. They're like those shiny medals gamers earn, except these recognize your real-life development achievements. Badges like **Pull Shark** and **Pair Extraordinaire** celebrate consistent collaboration and impactful code contributions on GitHub.
+- **Mars 2020 Contributor:** for commits to code used by NASA's Ingenuity helicopter. GitHub's docs confirm it has ended.
+- **Arctic Code Vault Contributor:** for code in the 2020 archive snapshot. Retired.
+- **Heart On Your Sleeve and Open Sourcerer:** an experiment. GitHub [switched them on by mistake](https://github.com/orgs/community/discussions/190842) in March 2026, then removed them.
+- **Finishing Touch:** the catalog above lists it for improvements to GitHub's own interface. We found no GitHub page about it, so don't plan around it.
 
-### **The Significance of Pull Shark and Pair Extraordinaire**
+Pro, Developer Program Member, Campus Expert, Security Bug Bounty Hunter and Security advisory credit are **program badges**, not achievements. GitHub [documents those](https://docs.github.com/en/account-and-profile/reference/profile-reference#displaying-badges-on-your-profile) separately.
 
-- **Pull Shark**: Awarded for pull requests you open that get merged, with tiers at 2, 16, 128 and 1,024 merged PRs ([GitHub Community achievements guide](https://github.com/orgs/community/discussions/176080), checked December 7, 2026).
-- **Pair Extraordinaire**: Earned by co-authored commits on pull requests that get merged, an indicator of teamwork. Its tiers sit at 1, 10, 24 and 48 (same guide).
+## What GitHub confirms and what it doesn't
 
-> These badges don’t just look cool—they show you're a team player and an active contributor.
-{:.prompt-tip }
+| Claim | Where it comes from |
+|---|---|
+| Badges are awarded automatically, and Support can't add or fix one | GitHub Docs |
+| Achievements are in public preview and can change | GitHub Docs |
+| You can hide one badge or all of them | GitHub Docs |
+| You can stop private contributions from counting | GitHub Docs |
+| Galaxy Brain rewards helpful answers in Discussions | [GitHub's 2022 announcement](https://github.blog/news-insights/product-news/introducing-achievements-recognizing-the-many-stages-of-a-developers-coding-journey/) |
+| Answers in GitHub's own Community forum don't count | [GitHub staff, 2024](https://github.com/orgs/community/discussions/106536) |
+| All tier numbers | Community tracking |
+| The 5-minute Quickdraw limit and the YOLO rule | Community tracking |
+| Pull requests must reach the default branch | Community tracking |
 
----
+## How to earn Pull Shark honestly
 
-## **💼 Why Should You Care About These Badges?**
+You need two merged pull requests. Commits don't matter: a pull request with 50 commits counts once.
 
-### **Developer Reputation & Credibility**
+1. **Pick a project you use.** You already know what's confusing or broken in it.
+2. **Read `CONTRIBUTING.md`** and look for issues labelled `good first issue` or `help wanted`.
+3. **Comment before you start** if the change is bigger than a typo, so you don't duplicate someone's work.
+4. **Fix one thing per pull request.** A broken link, a missing setup step or a failing test is enough. Small changes are easier to review.
+5. **Answer the review.** Push the changes you're asked for, or explain why not.
 
-These badges enhance your credibility in the open-source space. It’s proof that you're not just lurking—you’re **actively building and collaborating.**
+If you need a project, start with our [trending GitHub repositories](/posts/trending-github-repos-fall-2026/) or the other [GitHub projects we've covered](/github-projects/).
 
-### **Career Opportunities & Recognition**
+Working through pull requests in your own project is fine too, when the changes are real. Community reports disagree on whether merging your own pull requests counts towards the badge.
 
-Companies LOVE contributors. These badges can give you an edge in job interviews or when pitching your dev skills to clients.
-
----
-
-## **🛠️ Meet the Automation Tool Built for Badge Hunters**
-
-### **Overview of the Project**
-
-Our project—**Achieve Pull Shark and Pair Extraordinaire Badge with Ease**—is a Python-based automation tool built to handle all the **repetitive GitHub workflows** that help you earn these badges.
-
-### **Designed for Simplicity and Productivity**
-
-You don’t have to be a Git wizard. This script handles **branching**, **file editing**, **commits**, and **pull requests**, while you sit back and sip your coffee.
-
----
-
-## **🚀 Key Features of the Badge Automation Script**
-
-### **Smart Branch Naming with gen\_branch\_name()**
-
-No more boring `branch-1`, `branch-2` nonsense. This function generates names like:
-
-```bash
-feature-fox-129  
-bugfix-moon-830  
-hotfix-blaze-999
-```
-
-It's smart, catchy, and clean—perfect for maintaining a tidy Git history.
-
-### **Git Commands Managed Seamlessly**
-
-No need to memorize git syntax. The `run_command()` function does it all:
-
-- `git checkout -b`
-- `git add`
-- `git commit`
-- `git push`
-
-> And yes, it logs everything so you know what happened and when.
-{:.prompt-info }
-
-### **Full Pull Request Cycle with GitHub CLI**
-
-Using the GitHub CLI (`gh`), the script even:
-
-- Creates PRs
-- Merges them
-
-It’s like having a mini CI/CD pipeline for your contribution badges.
-
-### **Custom Iteration & Timing Control**
-
-You get to define:
-
-- How many PRs to make
-- Delay between actions (so you don’t get flagged for spam)
-
----
-
-## **📥 Getting Started with Setup**
-
-### **System Requirements**
-
-Make sure you’ve got these installed:
-
-- **Python 3.x**
-- **Git**
-- **GitHub CLI (gh)**
-
-Authenticate with:
-
-```bash
-gh auth login
-```
-
-### **Repository Preparation**
-
-Clone the automation project:
-
-```bash
-git clone https://github.com/OCEANOFANYTHING/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease.git
-cd achieve-pull-shark-and-pair-extraordinaire-badge-with-ease
-```
-
-Then, clone your working repo:
-
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
-cd YOUR-REPO-NAME
-```
-
-Place `main.py`{: .filepath} here.
-
----
-
-## **🎮 Step-by-Step Usage Guide**
-
-### **Initializing the Script**
-
-Make sure you’re on the main branch:
-
-```bash
-git checkout main
-```
-
-Run the script:
-
-```bash
-python main.py
-```
-
-### **Providing Inputs and Monitoring Progress**
-
-The script will prompt:
-
-- Number of iterations? e.g., `5`
-- Delay between runs? e.g., `100` (max) seconds
-
-Each iteration will:
-
-- Create a **new branch**
-- Modify `text.txt`{: .filepath}
-- Push changes
-- Create + merge a PR
-
-### **Reviewing Pull Requests Created**
-
-Hop over to your GitHub repo and watch the PRs flow like magic. Each one has:
-
-- Clean commit messages
-- Actual content changes
-- Co-author credits (if configured)
-
----
-
-## **🔍 Behind the Code: Functions Explained**
-
-### **Branch Generator: gen\_branch\_name()**
-
-Randomly chooses from:
-
-```python
-["feature", "bugfix", "hotfix"]
-```
-
-and:
-
-```python
-["spark", "hawk", "nova"]
-```
-
-Plus a number for uniqueness—like `feature-nova-284`.
-
-### **Git Branch Creation**
-
-`create_branch(branch_name)` uses:
-
-```bash
-git checkout -b branch_name
-```
-
-Straight from main.
-
-### **Editing `text.txt` for Contribution Validity**
-
-`add_change_to_text_file("text.txt")` appends timestamped text like:
-
-```txt
-Updated on 2025-05-04 at 04:00 PM
-```
-
-### **Command Execution and Error Handling**
-
-`run_command(cmd)` runs shell commands and prints output. If something fails? You’ll see it.
-
-### **The `main()` Flow Controller**
-
-Handles:
-
-- Iteration loops
-- Delays between PRs
-- Cleanup of branches
-
-All neatly packaged.
-
----
-
-## **⚙️ Customization Options**
-
-### **Personalized Commit Messages**
-
-Edit this in `main.py`{: .filepath}:
-
-```python
-COMMIT_MESSAGE = "Minor update to text file"
-```
-
-### **Collaborator Support for Pair Extraordinaire**
-
-Add your teammate’s GitHub handle here:
-
-```python
-COAUTHOR_1 = "Co-Author Name <email@example.com>"
-```
-
-The script will tag them as co-authors on commits.
-
-### **Tailoring the Branch Names**
-
-Modify `words1` and `words2` in `gen_branch_name()` to suit your project’s vibe.
-
----
-
-## **📊 Example Session Output**
-
-**Console Input:**
+To see your merged total, search GitHub for this, with your username:
 
 ```text
-How many times do you want to run the script? 3
-How long do you want to wait between runs? 100
+is:pr is:merged author:YOUR-USERNAME
 ```
+{: .nolineno }
 
-**Console Output:**
+## How to earn Pair Extraordinaire honestly
 
-```bash
-How many times do you want to run the script? 1
-How long do you want to wait between runs? (in seconds) 1
-Switched to a new branch 'technology-traveling-investigator-4434'
-Branch technology-traveling-investigator-4434 created
-File text.txt already exists
-Small change added to text.txt
+You need a commit that two people worked on, inside a pull request that gets merged. Pair on a bug, finish a teammate's branch, or commit a fix a reviewer wrote for you. Then credit them with a trailer.
 
-[technology-traveling-investigator-4434 *******] Added a small change to text.txt
- 1 file changed, 1 insertion(+)
+GitHub's [documented format](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors) is one line per co-author, after an empty line:
 
-https://github.com/your-username/your-repo-name/pull/25
+```sh
+git commit -m "Fix login redirect on expired sessions
 
-Your branch is up to date with 'origin/main'.
-
-Finished run 1 of 1
+Co-authored-by: NAME <NAME@EXAMPLE.COM>
+Co-authored-by: ANOTHER-NAME <ANOTHER-NAME@EXAMPLE.COM>"
 ```
+{: .nolineno }
 
-And then it repeats if you set more iterations.
+Get these details right:
 
----
+- **Leave one empty line** between your message and the first trailer, and none between trailers.
+- **Use an email linked to their GitHub account.** Otherwise the commit won't be credited to them.
+- **If their email is private, ask for their no-reply address.** For most accounts it looks like `ID+USERNAME@users.noreply.github.com` ([format](https://docs.github.com/en/account-and-profile/reference/email-addresses-reference)).
+- **Check the message on a squash merge.** GitHub writes a new commit message and lets you edit it. Make sure the trailers are still there.
 
-## **👍 Use Cases and Best Practices**
+On github.com, click **Commit changes...** and put the same lines in the larger text box under the commit message.
 
-### **Ethical Contribution Automation**
+Only add people who did the work, and ask them first. The trailer puts their name in public history.
 
-Use this for:
+## What doesn't count
 
-- Keeping documentation fresh
-- Incremental code refactors
-- Learning Git/GitHub workflows
+Going by the community guide and user reports:
 
-### **Avoiding GitHub Rate Limits and Spam**
+- Pull requests that were closed without merging.
+- Work that stays in a fork and never reaches the parent repository.
+- Commits made with an email that isn't verified on your account.
+- Commits merged into a branch other than the default one.
+- Private work, if private contributions are turned off in your settings.
 
-Respect delays. Set the interval to **100 seconds** per run.
+### You qualify, but the badge is missing
 
----
+Wait first. The community guide says up to 24 hours, but GitHub has [acknowledged longer delays](https://github.com/orgs/community/discussions/203416). In September 2026 it said some had lasted several days and gave no date for a fix. Users were still reporting missing badges in December.
 
-## **📁 Project File Structure Overview**
+Check that achievements are switched on in your settings. Support can't grant a badge by hand, so don't open extra pull requests to force it. Wait for GitHub to catch up.
 
-```bash
-📦 achieve-pull-shark-and-pair-extraordinaire-badge-with-ease  
-┣ 📜 main.py  
-┣ 📜 .gitignore  
-┣ 📜 README.md  
-┣ 📜 LICENSE  
-```
+## Show or hide achievements
 
----
+These steps are from [GitHub's docs](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/manage-visibility-settings-for-private-contributions-and-achievements).
 
-## **🤝 How to Contribute and Improve This Tool**
+**All of them:**
 
-Fork it. Use it. Improve it.
+1. Click your profile picture, then **Settings**.
+2. Under "Profile settings", select or clear **Show Achievements on my profile**.
+3. Click **Update preferences**.
 
-PRs are welcome—just follow the [`CONTRIBUTING.md`](https://github.com/OCEANOFANYTHING/achieve-pull-shark-and-pair-extraordinaire-badge-with-ease/blob/main/CONTRIBUTING.MD) guide.
+**Just one:** open your profile, click the badge under "Achievements", then click the eye icon. You'll still see it, but nobody else will.
 
----
+**Private work:** on your profile, click **Contribution settings** above the calendar, then **Private contributions**. People without access see daily counts, not repository details.
 
-## **⚠️ Disclaimer: Ethical Use Matters**
+## Don't automate it
 
-This script is NOT for spamming. Use it:
+A script that opens and merges empty pull requests can cost you the account. GitHub's [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) ban:
 
-✅ On personal repos
-✅ On consented team projects
-❌ NOT on random repos without permission
+- "automated excessive bulk activity and coordinated inauthentic activity"
+- "inauthentic interactions, such as fake accounts and automated inauthentic activity"
+- "rank abuse, such as automated starring or following"
 
-Follow GitHub’s [Community Guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines).
+GitHub can remove content, suspend the account or close it. The policy doesn't mention achievements by name, and we found no public count of accounts suspended for farming them. GitHub has linked the two before, though. In 2024 it [turned off achievements in its Community forum](https://github.com/orgs/community/discussions/106536) because of spam, and warned that people posting junk to earn them could be suspended or terminated.
 
----
+The following put you at risk:
 
-## **💖 Support and Stay Connected**
+- Scripts that create, merge and repeat pull requests, with or without a delay between them.
+- Second accounts used as fake co-authors. GitHub's terms allow one free personal account per person.
+- Star exchanges and bought stars.
 
-If this helped you, buy us a coffee!
+If you want to learn how pull request automation works, test it a few times in a private repository you own, turn off private contributions, and delete the repository afterwards. The same policies apply to private repositories, so keep it to a test.
 
-[**☕ Support on Ko-fi**](https://ko-fi.com/)
+There's a practical reason as well. Anyone can click a badge and see the events behind it, if they have access to the repository. Two hundred pull requests that each add a line to `text.txt` look worse than no badge.
 
-You keep the open-source magic alive.
+## FAQ
 
----
+**How many pull requests do I need for Pull Shark?** Two merged ones for the first badge, then 16, 128 and 1,024. These are community figures.
 
-## **🔚 Conclusion**
+**Do GitHub achievements help you get a job?** We have no evidence that they do. The work behind them is what's worth showing, so pin your best repositories and link to pull requests you're proud of.
 
-GitHub badges like Pull Shark and Pair Extraordinaire aren’t just decorations—they’re proof of your growth as a dev. With this automation tool, you’ll streamline your path toward both badges **without burning out or gaming the system**.
+**Can I lose an achievement?** GitHub's docs don't say. Badges have vanished during display faults, such as one in [March 2026](https://github.com/orgs/community/discussions/190842) that GitHub fixed the same day.
 
-Use it wisely, stay active, and let your contributions shine. Need a real project to contribute to? Browse our [picks of trending GitHub repositories](/posts/trending-github-repos-fall-2026/) or the rest of our [GitHub project write-ups](/github-projects/).
+**Can GitHub Support add a missing badge?** No. The docs say Support can't grant or adjust achievements.
 
----
-
-## **❓ FAQs**
-
-**Q1: Can I use this on private repos?**
-Absolutely! As long as you have access and it follows GitHub’s terms.
-
-**Q2: Will GitHub ban me if I automate PRs?**
-Not if used responsibly and with ethical delays. Avoid spam behavior.
-
-**Q3: What if the `gh` CLI isn’t installed?**
-Install it from GitHub’s official CLI page: [cli.github.com](https://cli.github.com)
-
-**Q4: Does the script work on Windows, macOS, and Linux?**
-Yes! Just make sure Python, Git, and `gh` are installed.
-
-**Q5: Can I schedule this script to run daily?**
-Yes. Use cron (Linux/macOS) or Task Scheduler (Windows) for automation.
+**Are achievements available on every GitHub plan?** GitHub's docs say they aren't available on enterprise accounts with data residency (`ghe.com` subdomains).
