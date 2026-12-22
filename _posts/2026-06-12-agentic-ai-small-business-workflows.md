@@ -20,7 +20,7 @@ In 2026, businesses are increasingly adopting **Agentic AI**—autonomous AI sys
 
 While chatbots answer questions, Agentic AI can actually complete work.
 
-For small businesses, this shift represents one of the biggest productivity opportunities of the decade. Tasks that once required multiple employees, software tools, and manual coordination can now be handled by [AI agents working independently across your business systems](/posts/claude-cowork-vs-openclaw-small-business/).
+For small businesses, this shift represents one of the biggest productivity opportunities of the decade. Tasks that once required multiple employees, software tools, and manual coordination can now be handled by [AI agents working independently across your business systems](/posts/microsoft-copilot-cowork-vs-claude-cowork/).
 
 If you've been exploring AI but feel that ChatGPT-style conversations only scratch the surface, Agentic AI is the next evolution you need to understand.
 

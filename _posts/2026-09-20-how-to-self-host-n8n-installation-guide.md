@@ -106,7 +106,7 @@ services:
       - n8n
 ```
 
-That `n8n-runner` container is the real 2026 change: code execution (Code nodes, expressions) now runs in a **separate task-runner container** over a broker on port 5679, authenticated with a shared `N8N_RUNNERS_AUTH_TOKEN`, instead of in-process inside the main n8n container. If you've been following n8n's node-level changes too, it's worth pairing this with [n8n's August AI Agent Update: What's Actually Worth Turning On](/posts/n8n-ai-agent-node-rebuild-august-2026/). They're separately scoped changes, but both are examples of n8n's architecture moving faster than the tutorials written about it.
+That `n8n-runner` container is the real 2026 change: code execution (Code nodes, expressions) now runs in a **separate task-runner container** over a broker on port 5679, authenticated with a shared `N8N_RUNNERS_AUTH_TOKEN`, instead of in-process inside the main n8n container. If you plan to run AI agents on this install, see [which n8n agent settings to switch on first](/posts/n8n-vs-openclaw-vs-custom-agent/#if-you-pick-n8n-what-to-switch-on).
 
 If you don't want to hand-write compose files at all, n8n also documents a [one-line setup](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup): `curl -fsSL https://get.n8n.io | sh`. It builds the bundled SQLite stack described above, and the docs say its sandbox is for development and testing, not production. And if you just want to kick the tires with SQLite and no Postgres, there's the minimal path from [Install with Docker](https://docs.n8n.io/deploy/host-n8n/install-options/install-with-docker):
 

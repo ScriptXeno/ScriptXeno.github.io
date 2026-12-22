@@ -16,7 +16,6 @@ This hub covers self-hosted automation: installing and running n8n, how it compa
 - [How to Self-Host n8n](/posts/how-to-self-host-n8n-installation-guide/): the current three-container Docker Compose setup, hardware sizing, HTTPS, and the encryption key mistake that breaks every saved credential.
 - [n8n vs Zapier vs Make](/posts/n8n-vs-zapier-vs-make-comparison/): pricing, billing units, self-hosting, integration counts and AI agent features, compared as of September 2026.
 - [n8n vs OpenClaw vs a Custom Agent](/posts/n8n-vs-openclaw-vs-custom-agent/): when a visual workflow tool, a self-hosted autonomous agent, or a custom build is the right backbone for a small business.
-- [n8n's August AI Agent Update](/posts/n8n-ai-agent-node-rebuild-august-2026/): what actually shipped in versions 2.32 to 2.36, and why human-in-the-loop approval is the first thing to turn on.
 - [What It Costs to Run OpenClaw](/posts/openclaw-small-business-cost-breakdown/): a monthly budget built from vendor pricing, showing that LLM tokens, not hosting, decide the bill.
 
 ## How to choose

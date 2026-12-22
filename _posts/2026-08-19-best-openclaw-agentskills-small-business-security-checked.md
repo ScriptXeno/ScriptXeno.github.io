@@ -76,7 +76,7 @@ Only the ones tied to its stated job. An email-drafting skill needs email read a
 Popularity and safety aren't the same thing, which is exactly why the vetting checklist matters even for well-known skills. Both show up repeatedly in independent coverage of the ClawHub ecosystem, which is a reasonable starting signal, not a substitute for checking the repo and permissions yourself.
 
 **Should a small business run OpenClaw skills without any IT support?**
-It's workable if you follow the checklist above and start with narrow, single-purpose skills rather than one skill with access to everything. The broader security practices in our OpenClaw risk guide (isolating the agent, limiting scopes, disabling auto-install of unreviewed skills) apply just as much to a two-person shop as to a large company, just with less formal process around them. If that upkeep sounds like more than you want to take on, our [Claude Cowork vs OpenClaw comparison](/posts/claude-cowork-vs-openclaw-small-business/) looks at a hosted alternative where the vendor reviews the plugin marketplace.
+It's workable if you follow the checklist above and start with narrow, single-purpose skills rather than one skill with access to everything. The broader security practices in our OpenClaw risk guide (isolating the agent, limiting scopes, disabling auto-install of unreviewed skills) apply just as much to a two-person shop as to a large company, just with less formal process around them. If that upkeep sounds like more than you want to take on, our [comparison of Copilot Cowork, Claude Cowork and OpenClaw](/posts/microsoft-copilot-cowork-vs-claude-cowork/) looks at hosted alternatives where the vendor maintains the environment.
 
 ### Sources
 

@@ -1,11 +1,11 @@
 ---
 title: "GitHub Copilot vs Claude Code vs OpenCode for Small Teams: Which Is Worth Paying For?"
-description: "GitHub Copilot, Claude Code, and OpenCode compared on real 2026 pricing for small teams: what each seat actually costs, where the credit and vendor lock-in catches hide, and which tool is actually worth paying for on a budget."
+description: "GitHub Copilot, Claude Code and OpenCode compared for small teams: what each seat costs, a five-person bill, the catch in each one, and why OpenClaw does a different job."
 author: oceanofanything
 date: 2026-08-19
-last_modified_at: 2026-12-03 12:00:00 +0530
+last_modified_at: 2026-12-23 12:00:00 +0530
 categories: [AI Agents, AI, Developer Platforms]
-tags: [OpenCode, GitHub Copilot, ai coding tools, pricing]
+tags: [OpenCode, GitHub Copilot, Claude Code, pricing]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-vs-claude-code-vs-opencode-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-vs-claude-code-vs-opencode-images@main/cover-v2-800w.webp
@@ -13,85 +13,139 @@ image:
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: claude-code
 ---
-## GitHub Copilot vs Claude Code vs OpenCode for Small Teams: Which Is Worth Paying For?
+This is a budget comparison for teams of two to fifteen people who need to pick a coding agent and explain the cost to whoever signs off on software. It covers what each tool is, what five seats cost, and the catch in each one. It also covers OpenClaw, because people often line it up against these three and it does a different job.
 
-GitHub Copilot is one of the most widely used AI coding tools in the world, and this blog has never once written about it directly. That is not because it seemed unimportant. It is closer to the opposite problem: Copilot is so embedded in GitHub's own workflow that it rarely gets discussed on its own terms, the way Claude Code or OpenCode do here. We have covered [running Claude Code through Opencode Zen for free](/posts/claude-code-unlimited-opencode-zen/) and given [OpenCode](/posts/opencode-open-source-ai-agent/) a full rundown of its own. Copilot deserves the same treatment, especially for the audience that actually reads a blog like this one: small teams trying to figure out which coding tool is worth an actual line item in the budget, not which one wins a benchmark chart built for enterprise procurement.
+The numbers come from the vendors' own pages, checked on December 23, 2026.
 
-This isn't a feature-by-feature enterprise comparison. It's a budget comparison for teams of two to fifteen people who need to pick one, maybe two, of these three tools and justify the cost to whoever signs off on software spend.
+## Quick answer
 
-### Quick answer
+- **GitHub Copilot Business, $19 per seat:** the safe default if your team already works in GitHub pull requests.
+- **Claude Code, from $20 a month with Claude Pro:** worth it when the work is heavy refactoring and multi-file changes.
+- **OpenCode, free software:** best when you want to choose the model, control the cost, or run local models.
+- **OpenClaw:** not a coding agent. Look at it only if you want an always-on assistant for messages, calendars and browser tasks.
 
-For most small teams, GitHub Copilot Business, at $19 per seat a month, is the safest default if the team already lives inside GitHub pull requests and wants inline completions plus a lightweight agent with minimal setup. Claude Code is worth paying more for, through a $20 Claude Pro seat or a shared Max plan, when the work is heavier autonomous refactoring and multi-file changes where output quality matters more than the cheapest seat price. OpenCode is worth it specifically when the team wants to control cost directly (down to $0 with free or local models) or wants the freedom to run Claude, GPT, Gemini, or open-weight models through the same terminal workflow. None of the three is a wrong choice. They're built for different tradeoffs, and small teams often end up leaning on more than one.
+## The three coding agents
 
-### What each tool actually is
+**GitHub Copilot** does inline completions, chat and agent work in the editor, plus a [command-line tool](https://docs.github.com/en/copilot/get-started/plans) on every plan. Its cloud agent works on GitHub itself: you give it a task and it opens [one branch and one pull request](https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent). That link to issues and pull requests is its biggest advantage.
 
-**GitHub Copilot** started as inline autocomplete inside VS Code and has grown considerably since. It still does completions, but it now includes an Agent Mode inside IDEs that can edit multiple files, run terminal commands, and iterate on its own, a standalone Copilot coding agent that can be assigned a GitHub issue and open a draft pull request without a human driving each step, and a Copilot CLI that reached general availability in February 2026 for developers who want an agent in the terminal instead of the editor. Its biggest structural advantage is that it never leaves GitHub's own surface: issues, pull requests, code review, and Actions are all one product.
+**Claude Code** is Anthropic's coding agent. It started in the terminal and now [also runs in VS Code, JetBrains IDEs, a desktop app and the browser](https://code.claude.com/docs/en/overview). It reads your repository, edits files and runs commands. You get Claude models only.
 
-**Claude Code** is Anthropic's own command-line agent. It's terminal-first by design rather than by afterthought, built around reading and editing real repositories, running shell commands, and handling multi-step engineering tasks end to end. Unlike Copilot or OpenCode, it's single-vendor: you get Anthropic's Claude models and nothing else, in exchange for a workflow that many engineers rate highly for repository-wide understanding and multi-file editing.
+**OpenCode** is [open source under the MIT licence](https://github.com/anomalyco/opencode). It runs on your machine as a desktop app or in the terminal, and connects to [more than 200 model providers](https://opencode.ai/), including local models. You can also sign in with a GitHub Copilot or ChatGPT subscription you already pay for. Our [OpenCode guide](/posts/opencode-open-source-ai-agent/) covers the setup.
 
-**OpenCode** is the open-source alternative we've already covered in detail on this blog. It's also terminal-first, but it's model-agnostic: it connects to more than 75 model providers, including Anthropic, OpenAI, Google, Bedrock, and local models through Ollama. The tradeoff for that flexibility is more setup. Provider configuration and picking the right model for a given task fall on the team instead of a vendor.
+## Claude Code vs OpenCode, head to head
 
-### What each one actually costs a small team
+| | Claude Code | OpenCode |
+|---|---|---|
+| Licence | Proprietary | Open source (MIT) |
+| Models | Claude only | 200+ providers, including local models |
+| What you pay | Claude plan ($20 to $200 a month) or API rates | The model you choose, from $0 |
+| Where it runs | Terminal, IDE, desktop, web | Desktop, terminal, mobile |
+| Setup | Install and sign in | Free models work straight away; other providers need setting up |
+| If the vendor has an outage | You wait | You switch models |
 
-GitHub Copilot's pricing changed structurally on June 1, 2026. Every plan moved from counting "premium requests" to [a shared pool of GitHub AI Credits](/posts/github-copilot-promo-credits-drop-september-1/), spent per token rather than per request. Inline completions and next-edit suggestions stay free and unlimited on every paid plan. It's chat, agent mode, code review, and the CLI that draw from the credit pool. Current plans, per [GitHub's plan docs](https://docs.github.com/en/copilot/get-started/plans):
+Claude Code is less to manage. OpenCode is more to manage and harder to get stuck with. For a team that can't send code to a third party, OpenCode with a local model is the option here that fits.
 
-- Copilot Free: $0, 2,000 completions a month plus a limited AI Credits allowance for chat and agent mode (no code review or cloud coding agent)
-- Copilot Pro: $10/month, 1,500 AI Credits
-- Copilot Pro+: $39/month, 7,000 AI Credits
-- Copilot Max: $100/month, 20,000 AI Credits (an individual plan, not to be confused with Claude's Max tier)
-- Copilot Business: $19/user/month, roughly 1,900 AI Credits per seat
-- Copilot Enterprise: $39/user/month, and it requires GitHub Enterprise Cloud, which adds roughly $21 per user a month on top
+There used to be a popular middle path: Claude Code's interface with free models behind it, through OpenCode's Zen gateway. The [Zen docs](https://opencode.ai/docs/zen/) now say: "Free-tier chat models require OpenCode; use paid models or Go from other clients." It still works with paid models, and our [Opencode Zen setup guide](/posts/claude-code-unlimited-opencode-zen/) has the steps, but Anthropic [doesn't support](https://code.claude.com/docs/en/llm-gateway) pointing Claude Code at non-Claude models. If free models are the goal, use OpenCode itself.
 
-That last line matters more for this article than any other single fact. Copilot Enterprise isn't really built for small teams. The licensing prerequisite alone pushes the real cost closer to $60 a seat, a different budget conversation than the one most small teams are having. Business, at $19 a seat, is the tier that actually applies here.
+## What each one costs
 
-Claude Code has no standalone price of its own. It rides on top of a Claude subscription: Pro at $20 a month, Max at $100 a month (5x Pro usage), or Ultra at $200 a month (10x Pro's weekly usage, with no 5-hour limit), shared across Claude Code and Anthropic's other Claude apps ([Claude pricing](https://claude.com/pricing)). There is no meaningful free tier for regular Claude Code use, and unlike Copilot's credit system, exact usage caps on these plans aren't published as hard numbers.
+### GitHub Copilot
 
-OpenCode itself costs nothing to install or run, since it's open source. What a team actually pays is whatever the connected model provider charges, which can range from genuinely $0 (local models through Ollama, or free models through a gateway like Opencode Zen) up to full API rates for frontier models. We worked out the actual math for that scenario in our [Claude Code and Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/): light, occasional use lands around $3 to $20 a month per developer, while constant, heavy daily use can climb past $150.
+Copilot plans come with a monthly pool of [AI Credits](/posts/github-copilot-promo-credits-drop-september-1/). Chat, agent work and the command line spend credits. Completions and next edit suggestions are unlimited on paid plans.
 
-### A five-person team, three different monthly bills
+| Plan | Price per month | AI Credits |
+|---|---|---|
+| Free | $0 | Small allowance, 2,000 completions |
+| Pro | $10 | 1,500 |
+| Pro+ | $39 | 7,000 |
+| Max | $100 | 20,000 |
+| Business | $19 per seat | 1,900 per seat |
+| Enterprise | $39 per seat | 3,900 per seat |
 
-Put real numbers against a five-person team and the differences stop being abstract.
+Enterprise needs GitHub Enterprise Cloud, which is [$21 per user](https://github.com/pricing). That makes it about $60 a seat, so for most small teams the choice is Business.
 
-All-Copilot Business: 5 seats x $19 comes to $95 a month, credits included, no separate API bill to track.
+### Claude Code
 
-All-Claude Pro: 5 seats x $20 comes to $100 a month, roughly the same headline cost. But usage caps aren't published in hard numbers, so a team doing heavy daily agentic work may need to upgrade some or all seats to Max or Ultra, at which point the bill jumps to $500 (all Max) or $1,000 (all Ultra) a month.
+Claude Code comes with a [paid Claude plan](https://claude.com/pricing). There's no free tier for it.
 
-OpenCode on a shared API budget: $0 in license fees, plus whatever the team spends on model tokens. A team that leans on cheaper or local models for routine work, and only reaches for a frontier model on hard problems, can plausibly land under $50 a month total. A team that runs frontier models constantly can also end up spending more than either of the other two options. The number moves with usage in a way a flat seat price doesn't.
+- **Pro:** $20 a month, or $17 billed annually
+- **Max:** $100 a month, with 5x Pro usage
+- **Ultra:** $200 a month, with 10x Pro's weekly usage
+- **Team:** $25 per standard seat, or $20 billed annually
 
-### The catch each one doesn't put on the pricing page
+You can also skip the subscription and pay per token with an API key. The allowance is shared with Claude's other apps, and it's described in multiples of Pro rather than as a token count, so you can't work out in advance how many tasks a seat covers.
 
-GitHub Copilot's credit system is new enough that nobody has a full year of real usage data on it yet. A small team doing heavy agentic work through Copilot's agent mode or coding agent could burn through a seat's monthly credit allowance faster than expected, at which point additional usage bills at $0.01 per credit. That isn't a hidden fee exactly, since GitHub documents it, but it is a variable cost sitting inside what looks like a flat $19 seat price.
+### OpenCode
 
-Claude Code's catch is vendor concentration. Paying for Claude Pro or Max buys access to Anthropic's models only. If Claude has an outage, hits a rate limit, or simply isn't the strongest model for a given task, there's no fallback inside the same subscription. Cost can also climb quickly for teams running frequent, long agentic sessions, which is exactly what our cost calculator post works through in more detail.
+The software is free and comes with a set of free models that need no account. After that you pay your model provider's rates, or $10 a month and up for OpenCode Go, its own bundle of models. Local models cost nothing but your hardware.
 
-OpenCode's catch is the one the earlier OpenCode post on this blog already flagged: it shifts the cost from a subscription line item to setup time and ongoing provider management. Someone on the team needs to own model selection, API keys, and rate limits across however many providers get connected. For a small team without anyone who wants that job, the "free" tool has a real, if less visible, cost in hours.
+Our [cost calculator](/posts/claude-code-opencode-zen-cost-calculator/) works out paid usage from published token rates. Light use lands around $3 to $20 a month per developer. Constant daily use can pass $150.
 
-### Which one is actually worth paying for
+## A five-person team, three bills
 
-If the team's daily work already happens inside GitHub pull requests, and the goal is inline help plus a low-friction agent that opens draft PRs against real issues, Copilot Business at $19 a seat is the easiest yes. It's the cheapest of the three paid options here, and it adds nothing to the toolchain a GitHub-based team doesn't already have open.
+| Setup | Monthly bill |
+|---|---|
+| Copilot Business, 5 seats | $95, plus any extra credits |
+| Claude Pro, 5 seats | $100 |
+| Claude Max, 5 seats | $500 |
+| Claude Ultra, 5 seats | $1,000 |
+| OpenCode, light paid use | about $15 to $100 |
+| OpenCode, free or local models | $0 |
 
-If the work is genuinely heavy, large multi-file refactors, deep debugging sessions, repository-wide changes where output quality is worth paying up for, Claude Code earns its higher price. A $20 Pro seat is a reasonable place to start. Teams that outgrow it will know, because they'll hit the caps.
+Copilot Business and Claude Pro cost nearly the same. What separates them is what happens when someone uses a lot. Copilot charges for extra credits, Claude makes you wait or upgrade, and OpenCode's bill simply follows the tokens.
 
-If the constraint is the budget itself, or the team wants the flexibility to run different models for different jobs without switching tools, OpenCode is worth the extra setup time. It's also the only one of the three that can genuinely run at $0 in both license and model cost, for teams willing to lean on free or local models for routine work.
+## The catch in each one
 
-Plenty of small teams land on more than one of these at once: Copilot for the GitHub-native day-to-day, and Claude Code or OpenCode kept around for the harder jobs. Nothing here requires picking exactly one and living with it forever. (For a different kind of comparison entirely, one covering autonomous background agents rather than IDE-integrated assistants, see our look at [OpenClaw against Claude Code and OpenCode](/posts/openclaw-vs-claude-code-vs-opencode/).)
+**Copilot: the bill can go past $19.** Extra credits cost $0.01 each, and [additional usage is on by default](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-organizations-and-enterprises) for organisations. Credits are pooled across the team and don't carry over, so one heavy user can drain everyone's share. Set a budget on day one.
 
-### Frequently asked questions
+**Claude Code: one vendor.** If Claude is down or you hit a limit, the subscription gives you nothing to fall back on.
 
-**Is GitHub Copilot still worth paying for in 2026, given how much Claude Code and OpenCode get talked about?**
-Yes, for teams that live inside GitHub's own workflow. Copilot's coding agent and code review features are tied directly into pull requests and issues in a way the other two tools don't replicate, and Business is the cheapest paid seat of the three tools compared here.
+**OpenCode: someone has to own it.** Keys, model choice and rate limits are your job. Read the terms on free models too. Some keep your data and use it to improve the model, so don't point them at client code.
 
-**Can a small team realistically use GitHub Copilot and Claude Code together?**
-Yes, and it's common. Nothing stops a developer from using Copilot's inline completions and coding agent for routine GitHub work while reaching for Claude Code on a terminal for a harder refactor. The cost is additive rather than exclusive, so it comes down to whether the extra seat is worth it for the team's mix of work.
+Whichever you choose, put a spending cap in place before you leave an agent running alone. Our [runaway cost checklist](/posts/ai-agent-runaway-cost-controls-checklist/) goes through the settings.
 
-**Is OpenCode actually free, or is that misleading?**
-The software is free and open source. What isn't necessarily free is the model it talks to. Running frontier models through OpenCode costs the same API rates as running them anywhere else. The savings come from being able to choose cheaper or local models instead of being locked into one vendor's pricing.
+## Where OpenClaw fits, and where it doesn't
 
-**Does GitHub Copilot support Claude models?**
-Yes. Claude Sonnet 5 reached general availability inside GitHub Copilot on June 30, 2026, available through the model picker on Pro, Pro+, Max, Business, and Enterprise plans. Model availability has shifted before and will likely shift again, so check Copilot's own model picker for what's currently offered rather than assuming a fixed list.
+The three tools above work on a codebase, on a task you give them. They can run scheduled or in the cloud now, but the job is still code, and the result is a diff or a pull request you review.
 
-**What's the cheapest way for a small team to get agentic coding help?**
-OpenCode connected to free or local models is the closest to $0. Among the paid options, Copilot Business at $19 a seat is cheaper than a Claude Pro seat at $20, though the two aren't doing identical jobs, so "cheapest" and "best value" aren't the same question.
+[OpenClaw](/posts/openclaw-ai-agent-automates-everything-for-free/) is a general assistant that stays running. You message it on WhatsApp, Telegram, Discord or Signal, and it handles things like inbox triage, reminders and browser tasks.
 
-**Is GitHub Copilot Enterprise worth it for a small team?**
-Almost never. It's priced at $39 a seat but requires GitHub Enterprise Cloud, which adds its own per-seat cost on top, pushing the real price well past what Business already covers. Enterprise is built for organizations with compliance and governance needs that most small teams don't have yet.
+| | Coding agents | OpenClaw |
+|---|---|---|
+| Starts when | You give it a task | It's always on |
+| Has access to | A repository | Your chats, files, browser and accounts |
+| You review | A diff or pull request | Whatever it already did |
+| Worst realistic day | A bad commit you revert | Messages sent or credentials leaked |
+
+That last row is why it needs more care. CrowdStrike warns that prompt injection in an email or web page can steer OpenClaw, and that the ["blast radius extends to every system and tool the agent can reach."](https://www.crowdstrike.com/en-us/blog/what-security-teams-need-to-know-about-openclaw-ai-super-agent/) Coding agents read untrusted text too, but they usually aren't holding your inbox.
+
+If you want OpenClaw, run it in a sandbox, give it accounts of its own, and read our [OpenClaw security guide](/posts/why-openclaw-is-dengerous/) first. It can sit alongside a coding agent. It doesn't replace one.
+
+## Which one is worth paying for?
+
+- **Your day happens in pull requests:** Copilot Business. It's the cheapest paid seat here and adds no new tool to learn.
+- **You do large refactors and long debugging sessions:** Claude Code. Start on Pro and upgrade only the people who hit the limit.
+- **You need to control cost or keep code local:** OpenCode.
+- **You're a solo developer on a small budget:** OpenCode with free models, unless you already pay for Claude, in which case you already have Claude Code. More options are in our list of [free AI coding tools](/posts/best-free-ai-coding-tools-2026-solo-developers/).
+
+You can mix them. Copilot for everyday completions with one or two Claude seats for the hard jobs is a reasonable setup, and it costs less than putting everyone on Max.
+
+## Frequently asked questions
+
+**Does GitHub Copilot include Claude models?**
+Yes. Several Claude models are [available in Copilot](https://docs.github.com/en/copilot/reference/ai-models/supported-models). Which ones you can pick depends on your plan, and the Free plan chooses for you.
+
+**Is OpenCode really free?**
+The software is. Free models are included, usually for a limited time. Paid models cost the same as they would anywhere else.
+
+**Which is cheaper, Claude Code or OpenCode?**
+OpenCode for light use, because you can pay nothing. For heavy daily use on frontier models, a flat Claude plan can work out cheaper than paying per token.
+
+**Can I use Claude Code with other companies' models?**
+Only through a third-party gateway, which Anthropic doesn't support. If you want to choose models, OpenCode is built for it.
+
+**Is Copilot Enterprise worth it for a small team?**
+Rarely. With GitHub Enterprise Cloud it comes to about $60 a seat, and Business covers what most small teams need.
+
+**Can OpenClaw replace Claude Code or OpenCode?**
+No. It's made for messages, scheduling and browser tasks. For work in a repository, use a coding agent.

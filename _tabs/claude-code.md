@@ -21,8 +21,8 @@ This hub collects ScriptXeno's guides to AI coding agents: Claude Code, OpenCode
 
 ## Common questions
 
-- **Is Claude Code free?** No. It needs a paid Claude plan. The closest free route is pointing Claude Code or OpenCode at Opencode Zen's free models, which come with fair-use limits and may use your interactions for product improvement and research.
-- **Claude Code or OpenCode?** Claude Code is the least setup between you and a working agent if you are happy paying Anthropic. OpenCode is open source, supports more than 75 model providers, and can run at $0 on free or local models. OpenClaw does a different job (unattended email, messaging and browser automation), as the [three-way comparison](/posts/openclaw-vs-claude-code-vs-opencode/) explains.
+- **Is Claude Code free?** No. It needs a paid Claude plan. The closest free route is OpenCode with its own free models. Those models [no longer work from Claude Code](https://opencode.ai/docs/console/harnesses/), have usage limits, and in some cases use what you send to improve the model.
+- **Claude Code or OpenCode?** Claude Code is the least setup between you and a working agent if you are happy paying Anthropic. OpenCode is open source, connects to more than 200 model providers, and can run at $0 on free or local models. OpenClaw does a different job (unattended email, messaging and browser automation), as [this comparison](/posts/github-copilot-vs-claude-code-vs-opencode/#where-openclaw-fits-and-where-it-doesnt) explains.
 - **What should a small team buy?** If the team already works in GitHub pull requests, Copilot Business at $19 a seat is the safest default. Claude Code earns its higher price on heavy multi-file refactoring. See [Copilot vs Claude Code vs OpenCode](/posts/github-copilot-vs-claude-code-vs-opencode/).
 - **What do I set up first?** A hard spend limit at the account or API key level, before the first unattended run. Then vet every agent skill before installing it; the [skills.sh credential theft checklist](/posts/skills-sh-credential-theft-campaign-checklist/) shows what to look for.
 
