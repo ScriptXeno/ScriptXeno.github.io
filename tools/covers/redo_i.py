@@ -199,7 +199,7 @@ text{font-family:"Grandstander";font-weight:700;fill:var(--ink)}
             g += f'<path d="M{cx-R} 502V{top}A{R} {R} 0 0 1 {cx+R} {top}V502z" fill="var(--{c})"/>'
         g += f'<circle cx="{cx+14}" cy="370" r="15" fill="#fff6cf"/><path d="M{cx-49} 502V466Q{cx-20} 440 {cx+4} 462T{cx+49} 452V502z" fill="var(--fl)"/>'
         g += f'<rect x="{cx-74}" y="514" width="148" height="52" rx="26" fill="var(--ink)"/><text x="{cx}" y="551" font-size="34" text-anchor="middle" style="fill:var(--fl2)">{n}</text>'
-    g += '<text x="600" y="112" font-size="88" text-anchor="middle" style="font-weight:800;letter-spacing:-2px">Build the portal yourself</text><text x="600" y="176" font-size="42" text-anchor="middle">Internal tools with low-code, in days or weeks</text>'
+    g += '<text x="600" y="112" font-size="88" text-anchor="middle" style="font-weight:800;letter-spacing:-2px">Build the portal yourself</text><text x="600" y="176" font-size="42" text-anchor="middle">What low-code costs for staff and for clients</text>'
     return page(fonts('family=Grandstander:wght@700;800'), css, canvas(g))
 
 
@@ -214,10 +214,10 @@ text{font-family:"Mukta";font-weight:700;fill:var(--k)}
     for i, (n, c, w) in enumerate(rows):
         y = 64 + i*74
         g += f'<path d="M548 {y}H{548+w}L{548+w+32} {y+30}L{548+w} {y+60}H548z" fill="var(--{c})"/>' + T(566, y+41, 32, n)
-    g += '<path d="M548 446H1136" stroke="var(--k)" stroke-width="3"/>' + T(548, 556, 108, '10–30%', 'style="font-weight:800;letter-spacing:-4px"') + T(912, 506, 31, 'lower running') + T(912, 544, 31, 'costs reported')
-    g += '<path d="M1136 138V198H1040L1008 168L1040 138z" fill="var(--k)"/><text x="1084" y="179" font-size="30" text-anchor="middle" style="fill:#fff">15–30%</text>'
+    g += '<path d="M548 446H1136" stroke="var(--k)" stroke-width="3"/>' + T(548, 556, 108, '8%', 'style="font-weight:800;letter-spacing:-4px"') + T(726, 506, 31, 'off heating and cooling bills') + T(726, 544, 31, 'in US homes (ENERGY STAR)')
+    g += '<path d="M1136 138V198H1040L1008 168L1040 138z" fill="var(--k)"/><text x="1084" y="179" font-size="30" text-anchor="middle" style="fill:#fff">start</text>'
     g += ''.join(T(48, 150+i*104, 104, t, 'style="fill:#fff;font-weight:800;letter-spacing:-3px"') for i, t in enumerate(('Smart kit,', 'smaller', 'bills')))
-    g += ''.join(T(50, 496+i*42, 34, t, 'style="fill:#fff"') for i, t in enumerate(('What small businesses', 'can save in 2026')))
+    g += ''.join(T(50, 496+i*42, 34, t, 'style="fill:#fff"') for i, t in enumerate(('What small businesses', 'can really save')))
     return page(fonts('family=Mukta:wght@700;800'), css, canvas(g))
 
 

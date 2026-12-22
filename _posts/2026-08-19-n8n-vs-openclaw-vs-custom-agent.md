@@ -71,7 +71,7 @@ It's worth the money when:
 - you need promises about data handling that a shared tool can't give
 - the process is important enough that you want to own the code
 
-If a workflow tool gets you 90% of the way, the last 10% rarely justifies months of engineering. We made the same argument about [custom portals and low-code](/posts/building-custom-portals-with-low-code/).
+If a workflow tool gets you 90% of the way, the last 10% rarely justifies months of engineering. If what you need is somewhere for clients to log in, compare [what a low-code portal costs](/posts/building-custom-portals-with-low-code/) first.
 
 ## How to decide
 

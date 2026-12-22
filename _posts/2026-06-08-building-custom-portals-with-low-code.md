@@ -1,478 +1,109 @@
 ---
-title: "Building Custom Portals with Low-Code: Launch Internal Tools 10x Faster"
-description: Learn how non-technical founders can build custom business portals and internal tools using low-code platforms, reducing development time, costs, and operational bottlenecks.
+title: "What a Low-Code Client Portal Costs: Five Builders Priced for 10 Staff and 200 Clients"
+seo_title: "Low-Code Client Portal Cost: 5 Builders Compared"
+description: "Retool, Softr, Budibase, Power Apps and Appsmith priced for the same small business: staff only, 40 clients and 200 clients. The cheapest changes once clients log in."
 author: oceanofanything
 date: 2026-06-08
+last_modified_at: 2026-12-23 12:00:00 +0530
+hub: self-hosted-automation
 categories: [Vibe Coding, Developer Platforms, news]
-tags: [automation]
+tags: [pricing, self-hosted, automation]
 image:
-  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-building-custom-portals-with-low-code@main/cover-v2.webp
-  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-building-custom-portals-with-low-code@main/cover-v2-800w.webp
-  alt: "Four painted arched doorways for staff, clients, vendors and stock: build the portal yourself with low-code"
+  path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-building-custom-portals-with-low-code@main/cover-v3.webp
+  path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-08-building-custom-portals-with-low-code@main/cover-v3-800w.webp
+  alt: "Four painted arched doorways for staff, clients, vendors and stock: what a low-code portal costs"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-noindex: true
-sitemap: false
 ---
+A low-code portal is a private website you build by dragging parts onto a page: clients log in to see their files, or staff log in to update an order. The builders all look alike in a demo. They differ in who they charge for, and that decides your bill.
 
-### Introduction
+So I priced the same small business on each of them, using the figures on their own pricing pages on 23 December 2026.
 
-> For a fuller, more practical walkthrough, see our main guide: [Implementing Agentic AI in Your Small Business Workflow](/posts/agentic-ai-small-business-workflows/).
+> **In short:** for a staff tool, Retool's Team plan was the cheapest hosted option at $60 a month. Once clients log in, Softr was cheapest: $99 a month with 40 clients and about $249 with 200. Budibase costs nothing in licences if you host it yourself. Count the outsiders who will log in before you choose.
+{: .prompt-tip }
 
-Every growing business eventually hits the same wall.
+## The same business on five builders
 
-Spreadsheets become unmanageable. Teams start duplicating work. Customer information lives across multiple tools. Critical processes rely on manual updates, endless email threads, and scattered documents.
+One person builds, 10 staff use it, and then clients get logins. Monthly cost, with yearly billing where the company offers it:
 
-The traditional solution has always been custom software development. Unfortunately, custom development often requires months of planning, large engineering teams, and budgets that many startups simply cannot afford.
+| Builder | Staff only | Plus 40 clients | Plus 200 clients |
+|---|---|---|---|
+| [Softr](https://www.softr.io/pricing) | $99 | **$99** | **$249** |
+| [Retool](https://retool.com/pricing) | **$60** | $200 | $1,400 |
+| [Microsoft Power Apps](https://www.microsoft.com/en-us/power-platform/products/power-apps/pricing) with [Power Pages](https://www.microsoft.com/en-us/power-platform/products/power-pages/pricing) | $220 | $420 | $620 |
+| [Budibase](https://budibase.com/pricing/) cloud | $299 | $449 | $1,249 |
+| [Appsmith](https://www.appsmith.com/pricing) Business | $165 | Price for clients not listed | Price for clients not listed |
 
-Today, a new approach is changing that reality.
+These are my sums, not quotes. Tax, AI credits and extra storage aren't in them. Here's how each one works out.
 
-Low-code development platforms allow founders to build custom portals, internal dashboards, workflow systems, and business applications without writing thousands of lines of code.
+- **Softr** needs the Pro plan ($99 a month billed yearly), because Basic stops at 5 team users and 5 clients. Pro includes 10 team users and 50 clients. More clients start at $1 each a month.
+- **Retool** charges $10 for a builder and $5 for each staff user on Team. Team doesn't allow outside users at all, so the first client moves you to Business: $50 for the builder and $15 for each staff user. The first 50 outside users are free there, then $8 each up to 250. I've assumed you pay only for the ones above 50.
+- **Microsoft** charges $20 per person, the builder included, then sells client logins in packs of 100 for $200 a month, so 40 clients cost the same as 100.
+- **Budibase** cloud starts at $299 a month with 2 builders and 20 users. Every extra user is $5 a month with yearly billing, and clients count as users.
+- **Appsmith** is $15 per user. Its pricing page doesn't say what an outside client costs, so ask before you plan around it.
 
-In many cases, businesses can launch internal tools in days rather than months.
+Two others didn't fit the table. [Airtable](https://airtable.com/pricing) charges $20 per editor a month on Team, and people who only read or fill in a form are free. [Glide](https://www.glideapps.com/pricing) has flat plans from $25 a month with "unlimited guests", but its page doesn't say who counts as a guest.
 
-In this guide, you'll learn how low-code development works, when custom portals make sense, the best use cases for internal business applications, and how non-technical founders can deploy solutions significantly faster than traditional software development.
+## Free plans, and where they stop
 
----
+| Builder | Free for | What's missing |
+|---|---|---|
+| Retool | 5 users | No outside users |
+| Softr | 3 builders, 5 users, 5,000 records | No own domain |
+| Appsmith | 5 users on its cloud | Git limited to 3 repos |
+| Glide | 2 team members | No published apps |
+| Budibase, self-hosted | Unlimited users | Branding, user groups, audit logs, enforced single sign-on |
 
-## What Is a Low-Code Custom Portal?
+They're enough to build the thing and show it to people. Only the last one will carry a real client portal for nothing.
 
-#### Quick Answer
+## Hosting it yourself
 
-A low-code custom portal is a business application built using visual development tools instead of traditional coding. It enables organizations to create internal systems, dashboards, databases, workflows, and employee portals quickly while requiring minimal technical expertise.
+Budibase's Community edition is free with [unlimited users](https://budibase.com/pricing/), and [runs in Docker](https://docs.budibase.com/docs/hosting-methods). Appsmith also has a free open-source edition under the [Apache 2.0 licence](https://github.com/appsmithorg/appsmith). With 200 clients, Budibase's own cloud would cost about $1,249 a month, so hosting it yourself is a real saving.
 
-Unlike off-the-shelf software, custom portals are designed around your exact business processes.
+You pay in work instead: a server, updates, backups, and someone to call when it's down. If you already [run something like n8n on your own server](/posts/how-to-self-host-n8n-installation-guide/), one more container is a small step. If you don't, Softr's $99 is probably cheaper than your evenings.
 
-For example:
+## Security comes first for clients
 
-* Employee management portals
-* CRM dashboards
-* Project management systems
-* Client onboarding portals
-* Vendor management platforms
-* Internal knowledge bases
-* Inventory tracking systems
+A staff tool that shows the wrong row is annoying. A client portal that shows one client another client's invoice is a data breach. Before anyone outside logs in:
 
-Rather than adapting your workflow to software limitations, the software adapts to your workflow.
+1. Create two test clients and log in as each one. Try to open the other's records, including by changing the ID in the address bar.
+2. Check that the rule is enforced on the data itself. Hiding a button doesn't protect anything.
+3. Check which plan has permissions. On Retool, the detailed ones start at Business.
+4. Remove a test user, then see whether their old link still works.
 
----
+The [security checklist for AI-built apps](/posts/indie-hacker-vibe-coding-security-checklist/) covers the rest, and most of it applies here too.
 
-## Why Off-the-Shelf Software Eventually Becomes a Bottleneck
+## Do you need a portal?
 
-Most startups begin with popular SaaS tools.
+Often you don't. A shared folder per client, a form and a monthly email do the same job for a handful of clients. A portal starts to earn its price when the same question ("where's my order?") arrives every day, or when several people keep copying the same details between systems.
 
-The problem appears when operations become more complex.
+If the real problem is moving data between apps, a [workflow tool](/posts/n8n-vs-zapier-vs-make-comparison/) is simpler and cheaper. If you'd rather describe the app to an AI than build it by hand, see [what vibe coding costs a small team](/posts/vibe-coding-small-teams-custom-apps-2026/).
 
-You may use one platform for CRM, another for project management, another for invoicing, and several spreadsheets to fill the gaps.
+## How to build the first version
 
-Common challenges include:
+1. Pick one question clients ask you all the time, and build the page that answers it.
+2. Use made-up data until it works.
+3. Give it to two friendly clients for two weeks.
+4. Look at who logged in. If nobody did, stop there and cancel.
+5. Only then connect real data and invite everyone.
 
-* Duplicate data entry
-* Lack of automation
-* Information silos
-* Poor reporting capabilities
-* Expensive software subscriptions
-* Workflow limitations
-* Team productivity loss
+## FAQ
 
-As businesses scale, these inefficiencies become increasingly costly.
+### How much does a low-code client portal cost?
 
-This is where custom internal portals provide a competitive advantage.
+For one builder, 10 staff and 40 clients, between $99 and $449 a month on the hosted builders I could price in December 2026. Self-hosted Budibase has no licence fee.
 
----
+### What is the cheapest way to build a client portal?
 
-## How Low-Code Development Changes the Game
+Hosted, Softr came out cheapest with both 40 and 200 clients. If you can run a server, Budibase Community is free for any number of users.
 
-Traditional development often follows this path:
+### What is the difference between low-code and no-code?
 
-#### Traditional Software Development
+No-code tools let you build only from ready-made parts. Low-code tools let you add your own code or database queries when the parts run out. Softr and Glide are closer to the first, and Retool, Budibase and Appsmith to the second.
 
-1. Requirements gathering
-2. UI/UX design
-3. Front-end development
-4. Back-end development
-5. Database architecture
-6. Testing
-7. Deployment
-8. Maintenance
+### Can I put client data in a low-code app?
 
-Timeline: 3–12 months
+Yes, if each client can see only their own records and you've tested that. For health or payment data, get advice first and check what the provider will sign.
 
-Low-code platforms simplify much of this process.
+### Can I move my portal to another builder later?
 
-#### Low-Code Development
-
-1. Define workflow
-2. Build visually
-3. Connect data sources
-4. Configure automation
-5. Deploy
-
-Timeline: Days or weeks
-
-This acceleration happens because most technical components are already built into the platform.
-
-Developers and founders focus on business logic rather than infrastructure.
-
----
-
-## Best Internal Tools Non-Technical Founders Can Build
-
-### Employee Management Portal
-
-A centralized workspace for:
-
-* Attendance tracking
-* Leave requests
-* Performance reviews
-* Team directories
-* Document management
-
-Benefits:
-
-* Reduced HR workload
-* Faster approvals
-* Better employee experience
-
----
-
-### Client Onboarding Portal
-
-Many agencies and service businesses lose time collecting information from new clients.
-
-A custom portal can automate:
-
-* Document collection
-* Contract signing
-* Intake forms
-* Project kickoffs
-* Status updates
-
-The result is a smoother onboarding experience and reduced administrative effort.
-
----
-
-### Internal CRM Dashboard
-
-Most CRM systems contain features businesses never use.
-
-A custom low-code CRM focuses only on the data your team actually needs.
-
-This improves:
-
-* Adoption rates
-* Productivity
-* Reporting accuracy
-* Customer visibility
-
----
-
-### Project Management Portal
-
-Instead of forcing teams into generic project management software, companies can build workflows tailored to their processes.
-
-Features may include:
-
-* Task tracking
-* Approval workflows
-* Resource allocation
-* Client visibility
-* Progress reporting
-
----
-
-### Operations Dashboard
-
-Operations teams often spend hours gathering information from multiple systems.
-
-A custom dashboard can consolidate:
-
-* Sales metrics
-* Marketing performance
-* Team productivity
-* Financial reports
-* Customer data
-
-Into one unified view.
-
----
-
-## Low-Code vs No-Code: What's the Difference?
-
-#### Quick Answer
-
-No-code platforms are designed for users with no programming knowledge, while low-code platforms provide additional flexibility through custom scripting, integrations, and advanced workflows.
-
-#### No-Code Is Best For
-
-* Simple websites
-* Landing pages
-* Basic workflows
-* MVPs
-
-#### Low-Code Is Best For
-
-* Internal business applications
-* Complex workflows
-* Custom portals
-* Enterprise integrations
-* Scalable systems
-
-For growing businesses, low-code often provides the ideal balance between speed and flexibility.
-
----
-
-## Key Benefits of Building Custom Portals with Low-Code
-
-### Faster Time to Market
-
-Businesses can deploy solutions in days rather than months.
-
-This enables rapid experimentation and continuous improvement.
-
----
-
-### Lower Development Costs
-
-Traditional software projects frequently require:
-
-* Front-end developers
-* Back-end developers
-* QA engineers
-* DevOps specialists
-
-Low-code significantly reduces these requirements.
-
----
-
-### Better Process Alignment
-
-Generic software forces businesses to adapt.
-
-Custom portals are built around existing workflows.
-
-This leads to higher team adoption and fewer operational compromises.
-
----
-
-### Easier Iteration
-
-Business requirements change constantly.
-
-Low-code platforms allow teams to modify workflows without rebuilding entire systems.
-
----
-
-### Reduced Technical Debt
-
-Many low-code platforms handle:
-
-* Hosting
-* Security
-* Updates
-* Infrastructure
-* Backups
-
-This allows businesses to focus on growth rather than maintenance.
-
----
-
-## Common Mistakes Founders Should Avoid
-
-### Trying to Replicate Enterprise Software
-
-Many founders attempt to build the next Salesforce or SAP.
-
-Instead, focus on solving a specific operational problem.
-
-Start small.
-
-Expand gradually.
-
----
-
-### Ignoring User Experience
-
-Internal tools are still products.
-
-Poor usability leads to low adoption.
-
-Always design around user workflows.
-
----
-
-### Over-Automating Too Early
-
-Automation should support processes that already work.
-
-Automating broken workflows simply accelerates inefficiency.
-
----
-
-### Choosing Platforms Without Scalability
-
-Evaluate:
-
-* API capabilities
-* Integration support
-* Security features
-* User limits
-* Performance at scale
-
-Before committing to a platform.
-
----
-
-## A Simple Framework for Launching Your First Internal Portal
-
-### Step 1: Identify Your Biggest Operational Bottleneck
-
-Ask:
-
-"What process wastes the most time every week?"
-
-Start there.
-
----
-
-### Step 2: Map the Workflow
-
-Document:
-
-* Inputs
-* Outputs
-* Approvals
-* Users
-* Dependencies
-
----
-
-### Step 3: Build the Minimum Viable Portal
-
-Focus only on essential features.
-
-Avoid feature creep.
-
----
-
-### Step 4: Test With Real Users
-
-Gather feedback from employees.
-
-Observe actual usage patterns.
-
-Iterate quickly.
-
----
-
-### Step 5: Expand Gradually
-
-Once adoption is successful:
-
-* Add automations
-* Create dashboards
-* Integrate external tools
-* Build advanced workflows
-
----
-
-## The Future of Business Software Is Custom
-
-For decades, businesses accepted the limitations of off-the-shelf software because custom development was too expensive and too slow.
-
-That trade-off is disappearing.
-
-Low-code platforms now allow founders, operators, and business leaders to create software tailored to their unique workflows without assembling large engineering teams.
-
-Organizations that embrace custom internal tools gain a significant operational advantage:
-
-* Faster execution
-* Better visibility
-* Lower costs
-* Higher productivity
-* Improved scalability
-
-The question is no longer whether custom software is accessible.
-
-The question is how quickly your business can leverage it.
-
-### Final Thoughts
-
-Building custom portals with low-code is one of the fastest ways for non-technical founders to eliminate operational bottlenecks and improve business efficiency.
-
-Instead of forcing your team to adapt to generic software, you can create systems designed specifically for your workflows, processes, and goals.
-
-The companies that move fastest today are often not the ones with the largest engineering teams—they are the ones using modern development approaches to solve business problems faster.
-
-If you're still managing critical operations through disconnected tools and spreadsheets, now is the perfect time to explore low-code development and launch your first internal portal.
-
-### Frequently Asked Questions (FAQs)
-
-#### What is a low-code portal?
-
-A low-code portal is a custom business application built using visual development tools instead of traditional coding. It enables organizations to create internal dashboards, workflow systems, employee portals, customer portals, and business applications much faster while reducing development complexity and costs.
-
----
-
-#### Can non-technical founders build internal tools with low-code?
-
-Yes. Modern low-code platforms are specifically designed for business users, founders, and operations teams. Most features can be built using drag-and-drop interfaces, pre-built components, and workflow automation tools. While advanced customizations may require developer assistance, many internal tools can be created without extensive programming knowledge.
-
----
-
-#### How much does it cost to build a custom portal with low-code?
-
-The cost varies depending on complexity, integrations, and platform choice. However, low-code development is typically significantly more affordable than traditional custom software development because it reduces engineering hours, infrastructure requirements, and maintenance costs. Small internal portals can often be launched at a fraction of the cost of fully custom-built applications.
-
----
-
-#### What types of internal tools can be built with low-code platforms?
-
-Low-code platforms can be used to build a wide range of business applications, including employee management systems, CRM dashboards, project management portals, inventory tracking systems, customer onboarding portals, approval workflows, reporting dashboards, knowledge bases, and operational management tools.
-
----
-
-#### How long does it take to build an internal portal using low-code?
-
-Many internal tools can be built and deployed within a few days or weeks, depending on the project's complexity. Traditional software development projects often require several months, making low-code development an attractive option for businesses that need rapid implementation.
-
----
-
-#### What is the difference between low-code and no-code development?
-
-No-code platforms are designed for users with little or no technical experience and typically rely entirely on visual interfaces. Low-code platforms also provide visual development tools but allow developers to add custom code, advanced integrations, and more sophisticated functionality when needed. This makes low-code more flexible and scalable for growing businesses.
-
----
-
-#### Are low-code applications secure?
-
-Most modern low-code platforms include enterprise-grade security features such as role-based access control, data encryption, audit logs, authentication systems, and compliance certifications. Security levels ultimately depend on the platform chosen and how the application is configured.
-
----
-
-#### Can low-code portals integrate with existing business software?
-
-Yes. Most low-code platforms offer built-in integrations and APIs that connect with popular business tools such as CRM systems, accounting software, databases, communication platforms, cloud storage solutions, and marketing tools. This helps businesses centralize data and automate workflows across multiple systems.
-
----
-
-#### When should a business choose a custom portal instead of off-the-shelf software?
-
-A business should consider a custom portal when existing software forces teams to adapt their workflows, creates operational bottlenecks, requires excessive manual work, or lacks essential functionality. Custom portals are especially valuable when unique business processes provide a competitive advantage.
-
----
-
-#### Can low-code applications scale as a company grows?
-
-Yes. Many modern low-code platforms are designed to support growing organizations. They can handle larger user bases, increased data volumes, advanced workflows, and enterprise integrations. Choosing a scalable platform from the beginning helps ensure long-term flexibility and growth.
-
----
-
-#### What are the biggest benefits of low-code development for startups?
-
-Low-code development helps startups launch faster, reduce development costs, validate ideas quickly, automate manual processes, improve operational efficiency, and adapt to changing business requirements without needing a large engineering team.
-
----
-
-#### Which industries benefit most from custom low-code portals?
-
-Industries such as SaaS, marketing agencies, healthcare, education, logistics, manufacturing, finance, e-commerce, consulting, and professional services often benefit significantly from low-code portals because they rely on complex workflows, approvals, reporting, and internal collaboration.
+Your data can usually be exported. The pages and rules can't, so you'd rebuild those. Keep the data in a database you control if you think you might switch.
