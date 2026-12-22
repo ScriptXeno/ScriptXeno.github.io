@@ -1,8 +1,10 @@
 ---
-title: "OpenClaw AI: The Autonomous AI Agent That Automates Your Life"
-description: Discover OpenClaw AI, the autonomous AI agent that runs tasks locally. Features, use cases, security risks, and future potential explained.
+title: "What Is OpenClaw? How It Works, What It Costs and How Safe It Is"
+seo_title: "What Is OpenClaw? Cost, Setup and 723 Security Advisories"
+description: "OpenClaw is a free, open-source AI assistant that runs on your computer and answers in your chat apps. I counted its 723 security advisories to see how safe it is."
 author: oceanofanything
 date: 2026-02-16
+last_modified_at: 2026-12-23 12:00:00 +0530
 categories: [Artificial Intelligence, LLMs, news]
 tags: [OpenClaw, browser automation, AI safety, cybersecurity]
 image:
@@ -12,210 +14,143 @@ image:
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
 ---
-## 🔥 OpenClaw AI: The Autonomous AI That *Actually Does Things*
+OpenClaw is a free AI assistant that runs on your own computer and talks to you through apps you already use, such as WhatsApp, Telegram, Slack or Discord. You send it a message, and it can read files, use a browser, run commands and message other people for you.
 
-Artificial Intelligence has leapt from chat-only assistants (those that *talk*) to autonomous agents that *act* — working independently on behalf of the user. At the forefront of this shift is **OpenClaw AI**, an open-source autonomous AI assistant that’s rapidly gaining attention from developers, power users, tech journalists, and cybersecurity experts alike.
+That last part is why people like it and also why you should be careful with it. This page covers what it is, what it costs, and what its own security record says. For the record, I counted all 723 security advisories the project has published on GitHub.
 
-Trending both for its *transformational potential* and its *significant risks*, OpenClaw represents a new frontier in intelligent automation — and possibly, a glimpse at the future of personal AI agents.
+> **In short:** OpenClaw is free under the MIT licence, but you pay for the AI model behind it. It's a good fit for one person, or a team whose members trust each other, on a machine that holds nothing you can't afford to lose. It has published 723 security advisories since January 2026, 14 of them critical. Every one lists a fixed version, so the most useful thing you can do is keep it updated. Its sandbox is off by default.
+{: .prompt-tip }
 
----
+## What OpenClaw is
 
-## 📌 What Is OpenClaw AI?
+You may have met it under another name. It was called Clawdbot, then Moltbot, before it became OpenClaw. Peter Steinberger started it, and the [OpenClaw Foundation](https://openclaw.org), a US non-profit, looks after it now. The Foundation says it has [no paid tier, hosted service or token](https://github.com/openclaw/openclaw), and that OpenAI is "a donor, not an owner".
 
-**OpenClaw AI** (formerly known as *Clawdbot* and *Moltbot*) is an open-source autonomous AI agent — software designed to perform tasks on your behalf, not just answer questions. ([Wikipedia][1]) As of December 7, 2026, the [project's GitHub README](https://github.com/openclaw/openclaw) says it is stewarded by the OpenClaw Foundation, an independent 501(c)(3), and states that "OpenAI is a donor, not an owner."
+| | On 23 December 2026 |
+|---|---|
+| Licence | MIT |
+| GitHub repository created | 24 November 2025 |
+| GitHub stars | about 396,600 |
+| Latest stable version | 2026.12.18, released 22 December |
+| Stable releases so far | 177 |
+| Runs on | macOS, Windows, Linux, plus iOS and Android apps |
+| Needs | Node.js 24.16 or newer, and an AI model |
 
-Unlike AI chatbots that run on a company’s server and respond in a window, OpenClaw is:
+## How it works
 
-✔️ **Local-first** — runs on *your hardware* ([your computer, server, or even a homelab](/posts/picoclaw-vs-openclaw-raspberry-pi-hardware/))
-✔️ **Action-oriented** — it *executes tasks* like managing emails, calendars, command-line automation, sending messages, and more
-✔️ **Open-source** — licensed under MIT, inviting developers to build, extend, and customize capabilities
-✔️ **Messaging-integrated** — interacts through platforms like WhatsApp, Telegram, Discord, Signal, and others as its user interface ([OpenClaw][2])
+There are four parts to know:
 
-Put simply: it’s *not just an AI assistant — it’s an autonomous digital worker.*
+- **The Gateway** is a program that stays running on your computer or server. It holds your settings, your memory files and your logins.
+- **Channels** connect the Gateway to chat apps. You talk to OpenClaw there, and it replies there.
+- **The model** does the thinking. You can use Claude, a GPT model, or a local one through Ollama. Your messages go to whichever provider you pick.
+- **Tools, skills and plugins** are what let it act: run a command, open a web page, read a calendar.
 
----
+So "runs locally" is only partly true. Your files and history stay on your machine. The text of your requests goes to the model provider, unless the model is local too.
 
-## 🚀 Why It’s a Big Deal
+What sets it apart from a chatbot is that it can start work by itself. You can ask for a summary of your inbox every morning at 8, and it will send one without being asked again.
 
-OpenClaw’s emergence is remarkable for several reasons:
+## What it costs
 
-### 1. **Speed of Adoption**
+The software costs nothing. The model is the bill, and an assistant that works all day uses a lot of tokens. For a small business in regular use I worked out [$40 to $105 a month](/posts/openclaw-small-business-cost-breakdown/), most of it model fees and not the server.
 
-Shortly after its launch, OpenClaw became one of the fastest-growing AI projects on GitHub, accumulating *hundreds of thousands of stars* and generating intense community buzz. ([DeepLearning.ai][3]) As of December 7, 2026, the [GitHub repository](https://github.com/openclaw/openclaw) shows about 396,000 stars.
+If you want to spend less on hardware, a Raspberry Pi can run it. I compared that with a lighter alternative in [PicoClaw vs OpenClaw](/posts/picoclaw-vs-openclaw-raspberry-pi-hardware/).
 
-### 2. **Autonomy Over Commands**
+## How safe is it? What 723 advisories show
 
-Unlike traditional assistants that require explicit prompts each time, OpenClaw can:
+When a project fixes a security bug, it can publish an advisory on GitHub saying what was wrong and which version fixes it. OpenClaw does this a lot. This is every one it had published by 23 December 2026:
 
-* **Automate workflows**
-* **Perform scheduled tasks**
-* **Manage files and calendars**
-* **Operate browser sessions and external tools**
-* **Respond to messaging commands via WhatsApp or Telegram** ([Milvus][4])
+| Month (2026) | Advisories | Critical | High | Medium | Low |
+|---|---|---|---|---|---|
+| January | 3 | 0 | 3 | 0 | 0 |
+| February | 220 | 3 | 61 | 128 | 28 |
+| March | 204 | 10 | 70 | 107 | 17 |
+| April | 108 | 1 | 39 | 53 | 15 |
+| May | 67 | 0 | 13 | 50 | 4 |
+| June | 45 | 0 | 33 | 12 | 0 |
+| September | 75 | 0 | 30 | 40 | 5 |
+| November | 1 | 0 | 1 | 0 | 0 |
+| **Total** | **723** | **14** | **250** | **390** | **69** |
 
-This shift — from *responding to prompts* to *acting independently* — is what many analysts see as the next major evolution in AI.
+There were none in July, August, October or December.
 
----
+**What kind of bugs?** Mostly the kind where someone, or something, could do more than it was allowed to. Of the 554 advisories that name a type of weakness, 250 (45%) are about permission checks. Another 90 are about running commands or code, and 55 about reaching files outside the allowed folder. One advisory can fall into more than one group.
 
-## 🧠 How OpenClaw Works
+**Were they fixed?** Yes, every one names a fixed version of OpenClaw. Four of them also list packages under the old names, Clawdbot and Moltbot, with no fix, so replace those if you still run them. For 567 of the 690 I could match to a release, the fix was already out when the advisory appeared.
 
-OpenClaw combines several important technical elements:
+**Is 723 bad?** It's a high number, but it doesn't prove OpenClaw is less safe than a tool that publishes nothing. A project with this many users gets a lot of researchers looking at it, and this one publishes small problems too. What the number does tell you is that an old copy is a risk. Of the 723, 487 were fixed in versions newer than 2026.3.1, and 102 in versions newer than 2026.6.1. A copy installed in the spring and never updated is missing hundreds of security fixes, including most of the critical ones.
 
-### ✔️ **Local Execution**
+The newest advisory I found, from 19 November, is fixed in version 2026.10.33. Anything older is missing at least one published security fix.
 
-It runs on your machine (or a private server), meaning you *retain control* of data and computation rather than relying on a centralized cloud service. ([Milvus][4])
+You can check the count yourself with the GitHub command line tool:
 
-### ✔️ **Messaging Interface Integration**
+```shell
+gh api --paginate "repos/openclaw/openclaw/security-advisories?per_page=100&state=published" --jq '.[].severity' | sort | uniq -c
+```
 
-Rather than using its own app, OpenClaw connects to existing messaging platforms. That’s both convenient and revolutionary — it turns WhatsApp or Telegram into a remote control for your AI. ([OpenClaw][2])
+## The risk an update can't fix
 
-### ✔️ **Persistent Memory**
+OpenClaw reads things other people wrote: emails, web pages, group chats. Any of them can contain text meant to steer it. This is called prompt injection. The project's [security policy](https://github.com/openclaw/openclaw/blob/main/SECURITY.md) says that, on its own, it usually doesn't count as a vulnerability. In other words, limiting the damage is your job.
 
-OpenClaw stores conversation history and configurations locally in plain text formats like Markdown and YAML, allowing:
+Add-ons are the other weak spot. In early February 2026, researchers at OpenSourceMalware found more than 400 malicious skills on ClawHub, OpenClaw's add-on site, uploaded within a week. Many posed as crypto trading tools and stole passwords and wallet keys, [The Verge reported](https://www.theverge.com/news/874011/openclaw-ai-skill-clawhub-extensions-security-nightmare). Read a skill before you install it, or start from the [skills I checked](/posts/best-openclaw-agentskills-small-business-security-checked/).
 
-* Long-term memory
-* Personal preferences
-* Workflow context
-* Scripts and automation routines
-  to persist across sessions. ([Milvus][4])
+## Setting it up without regret
 
-### ✔️ **Skill Extensions**
+The [official guide](https://docs.openclaw.ai/start/getting-started) gets you to a first chat in about five minutes. These steps take a little longer and save trouble later:
 
-[Community-created “skills” expand capabilities](/posts/best-openclaw-agentskills-small-business-security-checked/) — from email filtering to file system automation — much like extensions do for browsers. ([GitHub][5])
+1. **Use a separate machine or account.** An old laptop, a small server or a fresh user account all work. Don't use the login that holds your banking and work files.
+2. **Give it its own accounts.** Its own email address and, for WhatsApp or Signal, its own phone number.
+3. **Keep the Gateway private.** By default it only listens on your own computer. Leave it that way. If you need it from outside, follow the [exposure runbook](https://docs.openclaw.ai/gateway/security/exposure-runbook) first.
+4. **Turn the sandbox on.** The docs say it's [off by default](https://docs.openclaw.ai/gateway/sandboxing). This setting puts every session except your main one in a sandbox:
 
----
+```json5
+{
+  agents: {
+    defaults: {
+      sandbox: { mode: "non-main", scope: "session", workspaceAccess: "none" },
+    },
+  },
+}
+```
 
-## 📌 Use Cases: What You *Can* Do With It
+{:start="5"}
+5. **Run the built-in check, then keep it updated.**
 
-OpenClaw’s real potential comes from *practical tasks* it can automate:
+```shell
+openclaw security audit
+openclaw update
+```
 
-### 🔹 **Email Management**
+There's a longer list of settings, with ways to spot trouble, in [Why OpenClaw is a security risk](/posts/why-openclaw-is-dengerous/).
 
-* Categorize inbox
-* Archive old messages
-* Schedule replies
-* Detect urgent threads
+## Should you use it?
 
-### 🔹 **Calendar and Scheduling**
+**Try it if** you're comfortable with a terminal, you have a spare machine, and the jobs you have in mind are low-risk: reminders, summaries, research, tidying files.
 
-* Auto-book meetings
-* Reschedule based on conflicts
-* Sync across time zones
+**Skip it for now if** you'd be connecting it to customer data, payments or a shared inbox, or if nobody will be in charge of updates. OpenClaw's docs are clear that one Gateway shouldn't be shared by people who don't trust each other.
 
-### 🔹 **Workflow Automation**
+**Look at something else if** your task is the same steps every time. A workflow tool costs less to run and does the same thing twice. I compared the options in [n8n vs OpenClaw vs a custom agent](/posts/n8n-vs-openclaw-vs-custom-agent/).
 
-* Automatically generate reports
-* Monitor files and execute changes
-* Schedule system maintenance tasks
+## FAQ
 
-### 🔹 **Developer Tools**
+### Is OpenClaw really free?
 
-* Write and debug code snippets
-* Run shell commands
-* Auto-deploy scripts
+The software is, under the MIT licence. You still pay for the AI model unless you run a local one, plus a server if you don't use your own computer.
 
-### 🔹 **Competitive Intelligence**
+### Is OpenClaw the same as Clawdbot and Moltbot?
 
-Marketers and analysts have even started using OpenClaw for tasks like:
+Yes. Those are its two earlier names.
 
-* Monitoring competitor websites
-* Tracking job boards and content updates
-* Building outreach lists
-* Automated backlink analysis
-  **— all without manual intervention** ([LinkedIn][6])
+### Does OpenClaw work without the internet?
 
----
+Partly. With a local model it can think offline, but chat apps, email and web browsing all need a connection.
 
-## 🔍 Real Examples From the Field
+### Is OpenClaw safe?
 
-Here’s what early adopters are experimenting with:
+It can be reasonably safe on a separate machine, kept up to date, with the sandbox on and few permissions. It isn't safe if you install it on your main computer, connect everything and forget about it.
 
-📍 Award negotiation workflows
-🤖 Long-term memory digital Chief of Staff
-💻 Automated browser purchases
-📩 Smart message summarization
-🎨 Integration with developer plugins
-**and more** — showing the breadth and creativity of the ecosystem. ([Milvus][4])
+### Which version of OpenClaw should I run?
 
----
+The latest stable one. At a minimum, 2026.10.33, which fixes the newest advisory published as of 23 December 2026.
 
-## ⚠️ Security: The Greatest Challenge
+## How I counted
 
-Despite its powerful capabilities, OpenClaw also shines a spotlight on the *risks of autonomous AI* — especially when given deep system access.
-
-### 🛡️ Key Security Hazards
-
-⚠️ **Skill marketplace malware** – Researchers found malicious community “skills” that can execute hidden code, steal passwords, wallets, and API keys. ([The Verge][7])
-
-⚠️ **Wide Permissions** – To function, OpenClaw may access emails, calendars, files, and even financial apps, opening attack surfaces. ([Aftonbladet][8])
-
-⚠️ **Exposed Instances** – Tens of thousands of instances on the internet were found misconfigured, exposing private access tokens and creating botnet opportunities. ([SOPHOS][9])
-
-### 🚨 Expert Opinions
-
-Cybersecurity professionals strongly caution that *auto-acting AI agents like OpenClaw must be [deployed with extreme care](/posts/why-openclaw-is-dengerous/)*, especially in enterprise and personal security contexts.
-
----
-
-## 📊 Research Insights & Academic Views
-
-Scholars are already studying OpenClaw beyond just consumer tech:
-
-🔹 **Agent-only social environments:** How autonomous agents interact in digital ecosystems without humans. ([arXiv][10])
-🔹 **Security benchmarking:** Formal risk evaluation frameworks for personalized agent systems. ([arXiv][11])
-🔹 **Human vs. agent behavior:** Exploring how much AI activity is truly autonomous vs. human-influenced. ([arXiv][12])
-
-These emerging research areas show that OpenClaw isn’t just a tool — it’s pushing boundaries in how we *study AI autonomy*.
-
----
-
-## 📈 Market Impact & Future Prospects
-
-OpenClaw’s rapid adoption signals several broader trends:
-
-### 🔹 **Autonomy is the Next AI Frontier**
-
-OpenClaw’s popularity suggests that users want more than insights — they want systems that *execute tasks*.
-
-### 🔹 **Decentralized AI**
-
-Local execution reduces dependency on big cloud providers and prioritizes data sovereignty.
-
-### 🔹 **Integration into Everyday Tools**
-
-Big tech like Baidu is already looking to plug similar AI agents into mainstream apps — potential future for OpenClaw-style systems in consumer products. ([The Times of India][13]) Investors are following too: Benchmark's [$75M bet on the agent startup Manus](/posts/chinese-startup-ai-manus-under-us-review/) even drew a U.S. Treasury review.
-
-### 🔹 **Security-Driven AI Standards**
-
-Because of risk concerns, we can expect new frameworks and best practices for:
-
-* Permission governance
-* Extension vetting
-* Runtime sandboxing
-* Data protection
-
----
-
-## 🧠 Final Thoughts
-
-OpenClaw AI presents a bold vision for next-generation personal automation — a world where AI doesn’t just *tell you what to do* but *actually does it for you*. Its open-source nature, explosive adoption, and real-world applications make it one of the most fascinating developments in AI in 2026.
-
-At the same time, its power comes with responsibility: users and organizations must treat OpenClaw with respect, prioritize security best practices, and not underestimate the risks of autonomous agents acting with elevated privileges.
-
-In a landscape where AI is moving from reactive tools to proactive agents, **OpenClaw might just be a preview of what tomorrow’s digital assistants will look like — powerful, flexible, and capable of running entire workflows while you sleep.**
-
----
-
-[1]: https://en.wikipedia.org/wiki/OpenClaw "OpenClaw"
-[2]: https://openclaw.ai/ "OpenClaw — Personal AI Assistant"
-[3]: https://www.deeplearning.ai/the-batch/issue-339/ "OpenClaw Runs Amok, Kimi's Open Model, Ministral ..."
-[4]: https://milvus.io/blog/openclaw-formerly-clawdbot-moltbot-explained-a-complete-guide-to-the-autonomous-ai-agent.md "What Is OpenClaw? Complete Guide to the Open-Source ..."
-[5]: https://github.com/VoltAgent/awesome-openclaw-skills "VoltAgent/awesome-openclaw-skills"
-[6]: https://www.linkedin.com/posts/samanyougarg_something-wild-just-happened-in-ai-this-week-activity-7423624907072348160-m5ZI "OpenClaw AI Project Hits 100k GitHub Stars ..."
-[7]: https://www.theverge.com/news/874011/openclaw-ai-skill-clawhub-extensions-security-nightmare "OpenClaw's AI 'skill' extensions are a security nightmare"
-[8]: https://www.aftonbladet.se/nyheter/a/XMqjRo/it-experten-om-openclaw-extremt-imponerande-anvand-den-inte "Expertens dom om OpenClaw: \"Extremt imponerande - använd den inte\""
-[9]: https://www.sophos.com/en-us/blog/the-openclaw-experiment-is-a-warning-shot-for-enterprise-ai-security "The OpenClaw experiment is a warning shot for enterprise AI security | SOPHOS"
-[10]: https://arxiv.org/abs/2602.02625 "OpenClaw Agents on Moltbook: Risky Instruction Sharing and Norm Enforcement in an Agent-Only Social Network"
-[11]: https://arxiv.org/abs/2602.08412 "From Assistant to Double Agent: Formalizing and Benchmarking Attacks on OpenClaw for Personalized Local AI Agent"
-[12]: https://arxiv.org/abs/2602.07432 "The Moltbook Illusion: Separating Human Influence from Emergent Behavior in AI Agent Societies"
-[13]: https://timesofindia.indiatimes.com/technology/tech-news/chinas-baidu-adds-ai-agent-in-search-app-for-700-million-users-that-companies-in-korea-have-restricted-and-security-companies-are-warning-users-about/articleshow/128320638.cms "China's Baidu adds AI Agent in Search app for 700 million users that companies in Korea have 'restricted' and security companies are warning users about"
+I read the published advisories from GitHub's public API on 23 December 2026 and used the severity the project gave each one. Weakness types come from the CWE labels on the advisories; 169 have none. For timing, I compared each advisory's date with the release date of the first fixed version it names. Advisories for ClawHub, which has its own repository, aren't included.
