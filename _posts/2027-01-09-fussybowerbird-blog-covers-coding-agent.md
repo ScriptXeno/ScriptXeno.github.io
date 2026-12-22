@@ -66,7 +66,6 @@ Softer problems only warn: type under about 20 px, words too close to the edge, 
 fussybowerbird: 2 to fix, 11 to look at
   FAIL covered: "station barrier" something drawn later hides about 35% of it (+1 more)
   WARN small: "Open source, MIT" 17px type will be unreadable on a card (+9 more)
-  WARN words: 91 words; a cover is read in a second
 ```
 {: .nolineno }
 
