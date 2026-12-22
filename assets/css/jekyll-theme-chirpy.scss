@@ -29,3 +29,15 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/* Print and PDF: drop the line-number column and wrap long code lines so nothing is cut off. */
+@media print {
+  .highlight .rouge-gutter,
+  .highlight .lineno {
+    display: none;
+  }
+  .highlight pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
