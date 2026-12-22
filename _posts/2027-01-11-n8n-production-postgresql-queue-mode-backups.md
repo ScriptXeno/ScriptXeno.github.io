@@ -6,7 +6,7 @@ author: dragoi
 guest: true
 date: 2027-01-11 09:00:00 +0530
 categories: [Self-Hosting, automation]
-tags: [n8n, self-hosted, docker-compose, postgresql, redis, queue mode, caddy, backups, workflow automation, linux server]
+tags: [n8n, docker, self-hosted, automation]
 hub: self-hosted-automation
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-11-n8n-production-postgresql-queue-mode-backups-images@main/2027-01-11-n8n-production-postgresql-queue-mode-backups.webp

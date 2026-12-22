@@ -4,7 +4,7 @@ description: "Learn how to automate GitHub pull request workflows to effortlessl
 author: oceanofanything
 date: 2025-05-04 10:00:00
 categories: [automation, github]
-tags: [github-badges, open-source, automation, pull-request, pull-shark, pair-extraordinaire, github-actions, productivity, developer-tools]
+tags: [github, ai coding tools, automation, open-source]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-04-achieve-github-badge-with-ease-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-04-achieve-github-badge-with-ease-images@main/cover-v2-800w.webp

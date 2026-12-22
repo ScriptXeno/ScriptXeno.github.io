@@ -4,7 +4,7 @@ description: "A practical, no-budget security checklist for indie hackers about 
 author: oceanofanything
 date: 2026-08-19
 categories: [Vibe Coding, AI, cybersecurity]
-tags: [vibe coding, AI safety, Vibe Coding Tools, AI risk, startups, Claude Code for Indie Hackers, AI code generation, app development]
+tags: [Claude Code, AI safety, vibe coding, ai coding tools]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-indie-hacker-vibe-coding-security-checklist-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-indie-hacker-vibe-coding-security-checklist-images@main/cover-v2-800w.webp

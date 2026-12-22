@@ -4,7 +4,7 @@ description: Gartner forecasts 40% of agentic AI projects will be cancelled by 2
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, AI Tools, Vibe Coding]
-tags: [ai agents, agentic ai, AI Coding Agent, Claude Code Guide, GitHub Copilot, OpenCode, ai-cost-reduction, Cost-Saving Tech for SMBs]
+tags: [OpenCode, GitHub Copilot, Claude Code, ai coding tools]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-agent-runaway-cost-controls-checklist-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-agent-runaway-cost-controls-checklist-images@main/cover-v2-800w.webp

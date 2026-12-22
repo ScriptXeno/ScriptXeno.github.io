@@ -4,7 +4,7 @@ description: "The best trending GitHub repositories in 2026: 15 open-source AI a
 author: oceanofanything
 date: 2026-06-07
 categories: [AI Tools, Developer Platforms, news]
-tags: [best trending github repositories, ai coding tools, developer productivity, software engineering, ai agents, code understanding, automation tools, developer education, ai engineering, code visualization, persistent memory for ai agents, ai research workflows, video generation with ai, browser automation tools, financial services with ai, content creation with ai, ai infrastructure tools]
+tags: [github, open-source, ai coding tools, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-best-trending-github-repositories-2026@main/cover-v2-800w.webp

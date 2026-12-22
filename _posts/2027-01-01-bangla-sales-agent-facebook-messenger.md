@@ -6,7 +6,7 @@ author: tarek
 guest: true
 date: 2027-01-01 09:00:00 +0530
 categories: [AI Agents, automation]
-tags: [chatbot, ai agents, automation, facebook messenger, messenger platform, webhooks, node.js, f-commerce, bangla nlp, courier api]
+tags: [npm, ai agents, automation, AI news]
 hub: self-hosted-automation
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-01-bangla-sales-agent-facebook-messenger-images@main/2027-01-01-bangla-sales-agent-facebook-messenger.webp

@@ -6,7 +6,7 @@ author: henry
 guest: true
 date: 2027-01-17 09:00:00 +0530
 categories: [Developer Platforms, tools]
-tags: [indie development, browser tools, local-first, pdf to word, ocr, open-source, developer productivity, side projects]
+tags: [browser automation, ai coding tools, open-source, developer productivity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-17-building-133-browser-tools-solo-developer-images@main/2027-01-17-building-133-browser-tools-solo-developer.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-17-building-133-browser-tools-solo-developer-images@main/thumb-800w.webp

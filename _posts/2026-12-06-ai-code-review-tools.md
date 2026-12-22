@@ -4,7 +4,7 @@ description: "AI code review tools compared for November 2026: free tiers, GitHu
 author: oceanofanything
 date: 2026-12-06 09:00:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [ai code review, code review, ai coding tools, GitHub Copilot, Claude, CodeRabbit, open-source, self-hosted, github, developer-tools]
+tags: [GitHub Copilot, Claude Code, github, ai coding tools]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-06-ai-code-review-tools-images@main/2026-12-06-ai-code-review-tools.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-06-ai-code-review-tools-images@main/thumb-800w.webp

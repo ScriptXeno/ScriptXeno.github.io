@@ -4,7 +4,7 @@ description: "OpenAI's free 12-month ChatGPT Go offer for India (launched Nov 4,
 author: oceanofanything
 date: 2025-11-15
 categories: [chatgpt, india, AI]
-tags: [ChatGPT Go Free India, ChatGPT Go Pricing India, ChatGPT Go Features, GPT-5 India Access, AI Tools India, Free AI Tools 2025, OpenAI India Promotion, AI Content Creation India, AI for Entrepreneurs, Freelancer Tech Tools, AI for Small Business, Productivity Tools India, Ai-powered Content Creation, ChatGPT for Students, ChatGPT for Freelancers]
+tags: [pricing, developer productivity, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-15-chatgpt-go-free-in-india@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-15-chatgpt-go-free-in-india@main/cover-v2-800w.webp

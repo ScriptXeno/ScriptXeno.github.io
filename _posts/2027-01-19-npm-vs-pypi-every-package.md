@@ -5,7 +5,7 @@ description: "A census of all 4.7 million live npm packages and 930,747 PyPI pro
 author: oceanofanything
 date: 2027-01-19 09:00:00 +0530
 categories: [Developer Platforms]
-tags: [npm, PyPI, python, node.js, open-source, supply chain security, original research]
+tags: [npm, python, cybersecurity, original research]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-19-npm-vs-pypi-every-package-images@main/2027-01-19-npm-vs-pypi-every-package.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-19-npm-vs-pypi-every-package-images@main/thumb-800w.webp

@@ -4,7 +4,7 @@ description: Claude Cowork just expanded from desktop-only to web and mobile, an
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, automation, AI]
-tags: [Claude, Claude Cowork, Anthropic, OpenClaw, agentic ai for small business]
+tags: [OpenClaw, Claude Code, ai agents, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-claude-cowork-vs-openclaw-small-business-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-claude-cowork-vs-openclaw-small-business-images@main/cover-v2-800w.webp

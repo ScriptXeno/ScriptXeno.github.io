@@ -4,7 +4,7 @@ description: "Discover how vibe coding and no-code platforms are helping small b
 author: oceanofanything
 date: 2026-06-07
 categories: [Vibe Coding, Developer Platforms, news]
-tags: [AI-powered development, workflow automation, internal tools, business automation, app development costs, rapid prototyping]
+tags: [automation, pricing, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-vibe-coding-small-teams-custom-apps-2026@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-07-vibe-coding-small-teams-custom-apps-2026@main/cover-v2-800w.webp

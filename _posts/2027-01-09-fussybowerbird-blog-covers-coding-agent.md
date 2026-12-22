@@ -5,7 +5,7 @@ description: "An open-source agent skill and Rust CLI for blog covers and share 
 author: oceanofanything
 date: 2027-01-09 09:00:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [Claude Code Skills, ai agents, OpenAI Codex, skills.sh, open-source, playwright, rust]
+tags: [Claude Code, ai coding tools, ai agents, open-source]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-09-fussybowerbird-blog-covers-coding-agent-images@main/2027-01-09-fussybowerbird-blog-covers-coding-agent.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-09-fussybowerbird-blog-covers-coding-agent-images@main/thumb-800w.webp

@@ -4,7 +4,7 @@ description: "Openvibe expands its open-social experience by adding RSS support,
 author: oceanofanything
 date: 2025-11-27
 categories: [Technology, news, AI]
-tags: [Openvibe, RSS, Social Media, Mastodon, Bluesky, Threads, Open Web, News, Aggregators, ai ]
+tags: [vibe coding, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-27-openvibe-combines-news-and-social-media-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-27-openvibe-combines-news-and-social-media-images@main/cover-v2-800w.webp

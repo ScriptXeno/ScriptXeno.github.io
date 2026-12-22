@@ -4,7 +4,7 @@ description: PicoClaw is built for sub-$20 SG2002 boards while OpenClaw is built
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, AI, Self-Hosting]
-tags: [PicoClaw, OpenClaw, hardware upgrade, Energy-Efficient Hardware, ai agents, Open Source AI Agent, agentic ai, linux server]
+tags: [OpenClaw, ai agents, self-hosted, open-source]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-picoclaw-vs-openclaw-raspberry-pi-hardware-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-picoclaw-vs-openclaw-raspberry-pi-hardware-images@main/cover-v2-800w.webp

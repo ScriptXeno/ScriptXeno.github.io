@@ -4,7 +4,7 @@ description: "Full overview of India's Operation Abhyaas, the nationwide civil d
 author: oceanofanything
 date: 2025-05-08 10:00:00
 categories: [news, national-security]
-tags: [india, pakistan, operation-sindoor, military-strikes, terrorism, national-security, precision-strikes, kashmir, counterterrorism, operation-abhyaas, civil-defence, mock-drill, may-7-2025, maharashtra, delhi, blackout-drill, air-raid-sirens, emergency-preparedness, mha, ndma, pahalgam-attack, india-pakistan-tensions, evacuation-drill, public-safety, disaster-management, home-guards, ncc, nss, nyks, school-drills, urban-safety, rural-preparedness, communication-systems, control-rooms, shadow-control-rooms, air-force-coordination, blackout-measures, camouflaging-installations, evacuation-plans, civil-defence-districts, day-2]
+tags: [news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-08-mock-drill-in-india-on-7th-may-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-08-mock-drill-in-india-on-7th-may-images@main/cover-v2-800w.webp

@@ -5,7 +5,7 @@ description: "The best free bulk email sender software is open source. Compare l
 author: oceanofanything
 date: 2025-11-30
 categories: [Technology, news, Email Marketing]
-tags: [open-source, bulk email, github, self-hosted email, email marketing, newsletter tools, smtp, list management]
+tags: [bulk email, self-hosted email, github, self-hosted]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-best-bulk-email-sender-free-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-best-bulk-email-sender-free-images@main/cover-v2-800w.webp

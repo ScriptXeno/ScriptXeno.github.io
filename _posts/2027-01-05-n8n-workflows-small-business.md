@@ -6,7 +6,7 @@ author: sohel
 guest: true
 date: 2027-01-05 09:00:00 +0530
 categories: [Self-Hosting, automation]
-tags: [n8n, workflow automation, small business automation, n8n templates, google sheets, gmail, telegram bot, whatsapp cloud api, error handling, automation tools]
+tags: [n8n, automation, AI news]
 hub: self-hosted-automation
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-05-n8n-workflows-small-business-images@main/2027-01-05-n8n-workflows-small-business.webp

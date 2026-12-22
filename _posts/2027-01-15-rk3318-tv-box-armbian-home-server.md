@@ -4,7 +4,7 @@ description: "I turned an H96 Max RK3318 TV box into a Debian server with Armbia
 author: oceanofanything
 date: 2027-01-15 09:00:00 +0530
 categories: [Self-Hosting, Linux]
-tags: [armbian, rk3318, android tv box, linux server, debian, arm64, homelab, self-hosted, single board computer, h96 max]
+tags: [self-hosted, docker, open-source]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-15-rk3318-tv-box-armbian-home-server-images@main/2027-01-15-rk3318-tv-box-armbian-home-server.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-15-rk3318-tv-box-armbian-home-server-images@main/thumb-800w.webp

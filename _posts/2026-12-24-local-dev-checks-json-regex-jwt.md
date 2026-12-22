@@ -6,7 +6,7 @@ author: yasir
 guest: true
 date: 2026-12-24 09:00:00 +0530
 categories: [Developer Platforms]
-tags: [developer productivity, developer-tools, python, cybersecurity, json, regex, jwt, command line]
+tags: [python, cybersecurity, ai coding tools, developer productivity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-24-local-dev-checks-json-regex-jwt-images@main/2026-12-24-local-dev-checks-json-regex-jwt.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-24-local-dev-checks-json-regex-jwt-images@main/thumb-800w.webp

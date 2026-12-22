@@ -4,7 +4,7 @@ date: 2025-05-08 11:00:00
 categories: [news, military]
 author: oceanofanything
 permalink: /operation-sindoor-day-2-8th-may/
-tags: [india, pakistan, operation-sindoor, military-strikes, terrorism, national-security, precision-strikes, kashmir, india-pakistan-relations, counterterrorism, day-2]
+tags: [news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-day-2-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-day-2-images@main/cover-v2-800w.webp

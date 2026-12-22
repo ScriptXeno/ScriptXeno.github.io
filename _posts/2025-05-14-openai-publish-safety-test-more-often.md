@@ -4,7 +4,7 @@ description: "Discover how OpenAI enhances AI transparency by publishing frequen
 author: oceanofanything
 date: 2025-05-14
 categories: [AI, OpenAI, news, Technology]
-tags: [OpenAI, AI safety, transparency, model evaluation, chatbot, GPT-4o, harmful content, hallucination, jailbreak, AI governance, AI transparency, model updates, AI policy, ethics, AI news, Sam Altman, ChatGPT, AI reliability, AI risk, technology, machine learning, responsible AI, evaluation hub, AI testing, AI incidents, user feedback, alpha phase, ethical AI, technical reports]
+tags: [AI safety, developer productivity, AI news]
 twitter_embed: true
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-14-openai-publish-safety-test-more-often-images@main/cover-v2.webp

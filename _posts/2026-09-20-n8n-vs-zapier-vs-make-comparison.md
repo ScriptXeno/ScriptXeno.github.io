@@ -4,7 +4,7 @@ description: n8n, Zapier, and Make compared on 2026 pricing, billing units, self
 author: oceanofanything
 date: 2026-09-20 06:15:00 +0530
 categories: [automation, AI, Self-Hosting]
-tags: [n8n, Zapier, Make, workflow automation, automation tools, self-hosted, pricing]
+tags: [n8n, self-hosted, automation, pricing]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-n8n-vs-zapier-vs-make-comparison-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-n8n-vs-zapier-vs-make-comparison-images@main/cover-v2-800w.webp

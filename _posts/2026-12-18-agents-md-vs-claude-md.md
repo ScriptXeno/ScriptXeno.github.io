@@ -4,7 +4,7 @@ description: "AGENTS.md vs CLAUDE.md: keep AGENTS.md as the real file and import
 author: oceanofanything
 date: 2026-12-18 09:00:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [Claude Code Guide, Claude Code Configuration, AGENTS.md, CLAUDE.md, ai coding tools, AI coding workflow, GitHub Copilot, OpenAI Codex, Claude Code Tutorial, developer productivity]
+tags: [GitHub Copilot, Claude Code, ai coding tools, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-17-agents-md-vs-claude-md-images@main/2026-12-17-agents-md-vs-claude-md.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-17-agents-md-vs-claude-md-images@main/thumb-800w.webp

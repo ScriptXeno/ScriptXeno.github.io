@@ -4,7 +4,7 @@ description: "Microsoft's new Copilot Cowork and Anthropic's own Claude Cowork s
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, AI, news]
-tags: [Microsoft Copilot Cowork, Claude Cowork, Anthropic, Claude, Microsoft 365 E7, pricing, AI news, ai agents for business, subscription model]
+tags: [GitHub Copilot, Claude Code, ai agents, pricing]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-microsoft-copilot-cowork-vs-claude-cowork-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-microsoft-copilot-cowork-vs-claude-cowork-images@main/cover-v2-800w.webp

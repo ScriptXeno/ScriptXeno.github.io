@@ -4,7 +4,7 @@ description: "The best MCP servers for Claude Code in December 2026: 14 checked 
 author: oceanofanything
 date: 2026-12-12 09:00:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [Claude Code Guide, Claude Code Configuration, MCP, Claude Code Tutorial, Claude Code for Developers, ai coding tools, AI coding workflow, github, GitHub Copilot, AI supply chain security, developer productivity]
+tags: [MCP, GitHub Copilot, Claude Code, cybersecurity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-12-best-mcp-servers-claude-code-images@main/2026-12-12-best-mcp-servers-claude-code.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-12-best-mcp-servers-claude-code-images@main/thumb-800w.webp

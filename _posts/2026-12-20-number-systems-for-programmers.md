@@ -5,7 +5,7 @@ author: aligohar
 guest: true
 date: 2026-12-20 09:00:00 +0530
 categories: [Developer Platforms, Technology]
-tags: [developer education, developer productivity, number systems, binary, hexadecimal, debugging]
+tags: [developer productivity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-20-number-systems-for-programmers-images@main/2026-12-20-number-systems-for-programmers.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-20-number-systems-for-programmers-images@main/thumb-800w.webp

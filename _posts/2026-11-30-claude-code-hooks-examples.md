@@ -4,7 +4,7 @@ description: "Claude Code hooks explained with 12 working examples: every event,
 author: oceanofanything
 date: 2026-11-30 23:10:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [Claude Code Guide, Claude Code Configuration, ai coding tools, Claude Code Hooks, Claude Code settings.json, Claude Code Tutorial, AI coding workflow, developer productivity, automation]
+tags: [Claude Code, ai coding tools, automation, developer productivity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-claude-code-hooks-examples-images@main/2026-11-30-claude-code-hooks-examples.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-claude-code-hooks-examples-images@main/thumb-800w.webp

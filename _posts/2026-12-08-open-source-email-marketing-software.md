@@ -4,7 +4,7 @@ description: "I compared 13 open-source email marketing and newsletter platforms
 author: oceanofanything
 date: 2026-12-08 09:00:00 +0530
 categories: [Self-Hosting, Email Marketing]
-tags: [email marketing, newsletter tools, list management, open-source, self-hosted, self-hosted email, bulk email, docker, smtp, dkim, spf, dmarc]
+tags: [email security, bulk email, self-hosted email, docker]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-08-open-source-email-marketing-software-images@main/2026-12-08-open-source-email-marketing-software.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-08-open-source-email-marketing-software-images@main/thumb-800w.webp

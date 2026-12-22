@@ -5,7 +5,7 @@ description: "MailGrab is an open-source Python email scraper on GitHub: it find
 author: oceanofanything
 date: 2025-05-02
 categories: [automation, email-scraping]
-tags: [email-scraper, automation, python, web-crawler, marketing, data-collection, lead-generation, mailgrab, email-harvesting, contact-extraction]
+tags: [python, email-scraper, self-hosted email, automation]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-02-mailgrab-the-ultimate-email-scraper-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-02-mailgrab-the-ultimate-email-scraper-images@main/cover-v2-800w.webp

@@ -4,7 +4,7 @@ description: "Zstd vs Brotli vs gzip on 2,000 small-business homepages: Zstandar
 author: oceanofanything
 date: 2027-01-13 09:00:00 +0530
 categories: [Self-Hosting, Developer Platforms]
-tags: [zstd, brotli, gzip, http compression, web performance, nginx, caddy, benchmark, self-hosted, devops, linux server]
+tags: [original research, self-hosted]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-13-zstd-vs-brotli-vs-gzip-images@main/2027-01-13-zstd-vs-brotli-vs-gzip.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-13-zstd-vs-brotli-vs-gzip-images@main/thumb-800w.webp

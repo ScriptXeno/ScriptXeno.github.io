@@ -4,7 +4,7 @@ description: Copilot's promo AI Credits ended September 1, 2026. Business seats 
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, AI, Developer Platforms]
-tags: [GitHub Copilot, AI Credits, usage-based billing, pricing, developer productivity, AI Coding Agent, budget management, ai coding tools]
+tags: [GitHub Copilot, ai coding tools, ai agents, pricing]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-promo-credits-drop-september-1-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-promo-credits-drop-september-1-images@main/cover-v2-800w.webp

@@ -6,7 +6,7 @@ author: quietforge
 guest: true
 date: 2027-01-27 09:00:00 +0530
 categories: [Developer Platforms]
-tags: [node.js, csv, data validation, javascript, testing, regression testing, json]
+tags: [npm, developer productivity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-27-catch-bad-csv-rows-nodejs-import-images@main/2027-01-27-catch-bad-csv-rows-nodejs-import.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-27-catch-bad-csv-rows-nodejs-import-images@main/thumb-800w.webp

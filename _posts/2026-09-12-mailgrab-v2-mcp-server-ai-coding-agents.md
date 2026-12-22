@@ -4,7 +4,7 @@ description: MailGrab v2.0.0 adds concurrent crawling, default robots.txt compli
 author: oceanofanything
 date: 2026-09-12
 categories: [AI Tools, email-scraping]
-tags: [mailgrab, MCP, ai coding tools, email-scraper, email-harvesting, web-crawler, python, automation, open-source]
+tags: [MCP, python, email-scraper, self-hosted email]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/mailgrab-v2-mcp-server-ai-coding-agents-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/mailgrab-v2-mcp-server-ai-coding-agents-images@main/cover-v2-800w.webp

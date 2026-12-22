@@ -4,7 +4,7 @@ description: "India's Parliament approved major tobacco tax reforms in late 2025
 author: oceanofanything
 date: 2026-01-10
 categories: [Policy, Economics, Health]
-tags: [india, cigarette tax, tobacco control, public health, excise duty, GST, WHO guidelines, smoking cessation, government revenue, health economics, tobacco taxation, fiscal policy]
+tags: [news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-01-10-ricing-prices-of-cigarettes-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-01-10-ricing-prices-of-cigarettes-images@main/cover-v2-800w.webp

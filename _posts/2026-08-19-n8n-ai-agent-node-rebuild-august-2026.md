@@ -4,7 +4,7 @@ description: n8n's AI Agent node didn't get one dramatic rebuild in August 2026,
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, automation]
-tags: [n8n, MCP, automation, persistent memory for ai agents, Claude]
+tags: [MCP, n8n, Claude Code, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-n8n-ai-agent-node-rebuild-august-2026-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-n8n-ai-agent-node-rebuild-august-2026-images@main/cover-v2-800w.webp

@@ -4,7 +4,7 @@ description: "Apple may raise iPhone prices this fall, linking the hike to new f
 author: oceanofanything
 date: 2025-05-12 12:00:00
 categories: [Tech News, Smartphones, news]
-tags: [Apple, iPhone 2025, iPhone price increase, Apple tariffs, iPhone ultra-thin, iPhone redesign, iPhone glass body, U.S.-China trade war, iPhone X successor, Apple India production, Apple 20th anniversary iPhone, new iPhone features, smartphone industry, Apple supply chain, Apple iPhone price hike, technology news, gadget updates, Apple rumors, curved iPhone, future iPhones, tech tariffs, smartphone manufacturing, Apple innovations]
+tags: [news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-12-upcoming-iphones-may-get-price-hike-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-12-upcoming-iphones-may-get-price-hike-images@main/cover-v2-800w.webp

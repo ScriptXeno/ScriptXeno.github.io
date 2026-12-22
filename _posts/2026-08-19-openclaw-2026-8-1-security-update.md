@@ -4,7 +4,7 @@ description: OpenClaw's 2026.8.1 beta locks down secret egress and browser exten
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, Artificial Intelligence, cybersecurity]
-tags: [OpenClaw, cybersecurity, AI safety, AI risk, ai agents, agentic ai, AI incidents]
+tags: [OpenClaw, AI safety, cybersecurity, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-2026-8-1-security-update-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-2026-8-1-security-update-images@main/cover-v2-800w.webp

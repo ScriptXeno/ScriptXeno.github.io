@@ -4,7 +4,7 @@ description: "Explore docker-mailserver, a production-ready, secure, and flexibl
 author: oceanofanything
 date: 2025-05-13
 categories: [GitHub Projects, Self-Hosting, Email Server]
-tags: [docker, docker-mailserver, self-hosted email, mail server, smtp, imap, email security, linux server, email hosting, dkim, spf, dmarc, postfix, dovecot, opensource, docker-compose, mailserver setup, email privacy, sysadmin, devops, system administration, email configuration, tls ssl, ldap integration, spam filtering]
+tags: [email security, self-hosted email, cybersecurity, docker]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-13-docker-mailserver-self-hosted-mail-server-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-13-docker-mailserver-self-hosted-mail-server-images@main/cover-v2-800w.webp

@@ -4,7 +4,7 @@ description: "The open-source AI coding agents worth using in December 2026: Ope
 author: oceanofanything
 date: 2026-12-28 09:00:00 +0530
 categories: [AI Agents, Developer Platforms]
-tags: [AI Coding Agent, Open Source AI Coding Tools, Open Source AI Agent, Claude Code alternative, OpenCode, Cline, Ollama, MCP, local llm, ai coding tools, open-source, Free AI Coding Tools]
+tags: [MCP, OpenCode, Claude Code, local llm]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-28-best-open-source-ai-coding-agents-images@main/2026-12-28-best-open-source-ai-coding-agents.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-28-best-open-source-ai-coding-agents-images@main/thumb-800w.webp

@@ -5,7 +5,7 @@ author: oceanofanything
 date: 2026-08-19
 last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [AI Tools, AI, Developer Platforms]
-tags: [Kimi K3, Kimi Code CLI, Moonshot AI, Claude Code alternative, OpenCode, AI Coding Agent, china, benchmark, pricing, Open source AI coding tool]
+tags: [OpenCode, Claude Code, original research, ai coding tools]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-kimi-k3-kimi-code-cli-vs-claude-code-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-kimi-k3-kimi-code-cli-vs-claude-code-images@main/cover-v2-800w.webp

@@ -5,7 +5,7 @@ author: oceanofanything
 date: 2026-09-20 06:20:00 +0530
 last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [Cursor, Claude, GitHub Copilot, AI coding assistant, ai coding tools, developer productivity, VS Code fork, Cursor security vulnerability]
+tags: [GitHub Copilot, Claude Code, cybersecurity, ai coding tools]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-cursor-vs-claude-code-comparison-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-cursor-vs-claude-code-comparison-images@main/cover-v2-800w.webp

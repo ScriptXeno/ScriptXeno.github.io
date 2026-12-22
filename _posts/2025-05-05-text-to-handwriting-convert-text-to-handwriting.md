@@ -4,7 +4,7 @@ description: "Turn your typed text into realistic handwriting with the free Text
 author: moon
 date: 2025-05-05 10:00:00
 categories: [tools, productivity]
-tags: [text-to-handwriting, handwriting-generator, handwriting-pdf, assignment-helper, study-tools, student-productivity, writing-simulation, online-tools]
+tags: [original research, developer productivity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-05-text-to-handwriting-convert-text-to-handwriting-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-05-text-to-handwriting-convert-text-to-handwriting-images@main/cover-v2-800w.webp

@@ -4,7 +4,7 @@ description: Zenity Labs disclosed a typosquatting campaign on Vercel's skills.s
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, cybersecurity, AI]
-tags: [cybersecurity, ai agents, agentic ai, AI safety, AI risk, Vercel, skills.sh, AI supply chain security]
+tags: [Claude Code, AI safety, cybersecurity, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-skills-sh-credential-theft-campaign-checklist-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-skills-sh-credential-theft-campaign-checklist-images@main/cover-v2-800w.webp

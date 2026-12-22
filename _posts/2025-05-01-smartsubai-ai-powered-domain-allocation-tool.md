@@ -5,7 +5,7 @@ author: oceanofanything
 date: 2025-05-01 10:00:00
 parmalink: /smartsubai-ai-powered-domain-allocation-tool/
 categories: [cybersecurity, subdomain-enumeration]
-tags: [subdomain, enumeration, recon, dns, ai, cohere, risk-assessment, penetration-testing, bug-bounty, cybersecurity, hacking, ethical-hacking, reconnaissance, automation, dns-records]
+tags: [AI safety, cybersecurity, automation, developer productivity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-01-smartsubai-ai-powered-domain-allocation-tool-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-01-smartsubai-ai-powered-domain-allocation-tool-images@main/cover-v2-800w.webp

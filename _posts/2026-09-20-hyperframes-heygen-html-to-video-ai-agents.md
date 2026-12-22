@@ -4,7 +4,7 @@ description: HyperFrames turns HTML into video with AI agents writing the code. 
 author: oceanofanything
 date: 2026-09-20 16:59:00 +0530
 categories: [AI Agents, Generative Video, GitHub Projects]
-tags: [ai, agentic ai, ai agents, AI video, video generation with ai, MCP, open-source, github, generative-ai]
+tags: [MCP, github, ai agents, open-source]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-hyperframes-heygen-html-to-video-ai-agents-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-hyperframes-heygen-html-to-video-ai-agents-images@main/cover-v2-800w.webp

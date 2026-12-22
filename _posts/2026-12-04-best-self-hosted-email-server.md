@@ -4,7 +4,7 @@ description: "I compared 12 self-hosted email servers, including mailcow, Stalwa
 author: oceanofanything
 date: 2026-12-04 09:00:00 +0530
 categories: [Self-Hosting, Email Server]
-tags: [self-hosted email, self-hosted, mail server, email hosting, open-source, docker, docker-compose, smtp, imap, postfix, dovecot, dkim, spf, dmarc, dns, linux server]
+tags: [email security, self-hosted email, docker, self-hosted]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-04-best-self-hosted-email-server-images@main/2026-12-04-best-self-hosted-email-server.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-04-best-self-hosted-email-server-images@main/thumb-800w.webp

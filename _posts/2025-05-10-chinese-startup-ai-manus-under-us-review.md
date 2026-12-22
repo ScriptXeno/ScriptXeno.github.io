@@ -3,7 +3,7 @@ title: Benchmark's $75M Manus AI Bet Faces U.S. Treasury Review
 description: Benchmark's $75M bet on Manus AI, a Cayman-incorporated China-linked startup, faces a U.S. Treasury review over 2023 China-tech investment rules.
 author: oceanofanything
 date: 2025-05-10
-tags: [ai, china, benchmark, startups, national-security, investment, venture-capital]
+tags: [ai agents, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-chinese-startup-ai-manus-under-us-review-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-chinese-startup-ai-manus-under-us-review-images@main/cover-v2-800w.webp

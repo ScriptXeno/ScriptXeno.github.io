@@ -4,7 +4,7 @@ description: A Claude Code skill that writes your launch video's brief and hands
 author: oceanofanything
 date: 2026-09-20 17:42:00 +0530
 categories: [AI Agents, Developer Platforms, Generative Video, GitHub Projects, Vibe Coding]
-tags: [ai, ai agents, agentic ai, vibe coding, Claude, Claude Code Guide, developer-tools, open-source, github, video generation with ai, generative-ai, creative-ai, AI video, skills.sh]
+tags: [Claude Code, github, vibe coding, ai coding tools]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-brag-claude-code-launch-video-skill-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-brag-claude-code-launch-video-skill-images@main/cover-v2-800w.webp

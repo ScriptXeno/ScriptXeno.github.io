@@ -4,7 +4,7 @@ description: "Discover how Recraft, an AI startup with a unique image generator,
 author: [oceanofanything, moon]
 date: 2025-05-06 10:00:00
 categories: [news, AI]
-tags: [ai, ai-startups, creative-ai, tech-news, image-generation, startup-funding, generative-ai, branding, ai-models, recraft, dall·e, midjourney]
+tags: [AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-06-secret-ai-model-crushed-dall-e-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-06-secret-ai-model-crushed-dall-e-images@main/cover-v2-800w.webp

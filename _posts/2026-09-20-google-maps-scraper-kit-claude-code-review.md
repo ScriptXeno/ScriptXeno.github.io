@@ -4,7 +4,7 @@ description: "A GitHub deep-dive on Mahanaicoach/google-maps-scraper-kit: its re
 author: oceanofanything
 date: 2026-09-20 18:58:00 +0530
 categories: [GitHub Projects, AI Tools, Developer Platforms]
-tags: [github, opensource, docker, docker-compose, python, self-hosted, lead-generation, web-crawler, contact-extraction, data-collection, AI Coding Agent]
+tags: [python, email-scraper, github, ai coding tools]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-google-maps-scraper-kit-claude-code-review-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-20-google-maps-scraper-kit-claude-code-review-images@main/cover-v2-800w.webp

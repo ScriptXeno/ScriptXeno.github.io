@@ -5,7 +5,7 @@ author: oceanofanything
 date: 2026-09-19
 last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [GitHub Copilot, Claude, Cursor, ai coding tools, developer productivity, self-hosted, pricing]
+tags: [GitHub Copilot, Claude Code, ai coding tools, self-hosted]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-19-best-ai-coding-assistants-2026-tested-and-ranked-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-09-19-best-ai-coding-assistants-2026-tested-and-ranked-images@main/cover-v2-800w.webp

@@ -4,7 +4,7 @@ description: OpenClaw and similar autonomous AI agents can expose credentials, l
 author: oceanofanything
 date: 2026-02-19
 categories: [Artificial Intelligence, LLMs, news]
-tags: [OpenClaw, agentic ai, ai agents, cybersecurity, AI safety, AI risk, AI governance]
+tags: [OpenClaw, AI safety, cybersecurity, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-02-19-why-openclaw-is-dengerous-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-02-19-why-openclaw-is-dengerous-images@main/cover-v2-800w.webp

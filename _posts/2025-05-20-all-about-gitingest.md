@@ -4,7 +4,7 @@ description: Gitingest turns a GitHub repo or local directory into a single LLM-
 author: oceanofanything
 date: 2025-05-20
 categories: [AI, tools, news, github]
-tags: [ai tools, developer-tools, github, python, open-source, GitIngest, LLM Integration, codebase analysis, code summarization, Git workflow, GitHub integration, docker, Python CLI tools, prompt engineering]
+tags: [python, github, ai coding tools, docker]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-20-all-about-gitingest-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-20-all-about-gitingest-images@main/cover-v2-800w.webp

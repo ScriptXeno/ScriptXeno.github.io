@@ -5,7 +5,7 @@ description: "We pulled every Packagist package for mail, email, mailer, SMTP an
 author: oceanofanything
 date: 2027-01-25 09:00:00 +0530
 categories: [Developer Platforms]
-tags: [php, smtp, open-source, original research, email marketing]
+tags: [original research, self-hosted email, open-source]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-25-best-php-email-library-images@main/2027-01-25-best-php-email-library.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-25-best-php-email-library-images@main/thumb-800w.webp

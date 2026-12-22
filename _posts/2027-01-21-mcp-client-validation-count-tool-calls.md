@@ -6,7 +6,7 @@ author: viorel
 guest: true
 date: 2027-01-21 09:00:00 +0530
 categories: [AI Agents, Developer Platforms]
-tags: [MCP, model context protocol, python, testing, json, json schema, ai agents, regression testing]
+tags: [MCP, python, ai agents, developer productivity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-21-mcp-client-validation-count-tool-calls-images@main/2027-01-21-mcp-client-validation-count-tool-calls.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-21-mcp-client-validation-count-tool-calls-images@main/thumb-800w.webp

@@ -4,7 +4,7 @@ description: System prompts from popular AI platforms like Claude and ChatGPT ha
 author: moon
 date: 2025-05-17
 categories: [Artificial Intelligence, LLMs, news]
-tags: [leaked prompts, llm system prompt, Claude 3.5 Sonnet, OpenAI, ChatGPT system prompt, AI prompt injection, ethical AI, Claude prompt leak, system prompt structure, generative-ai, whisper leaks, anthropic ai, whisper ai, llm jailbreak, prompt engineering, prompt leak, AI behavior rules, ethical alignment, AI hallucination, Claude Haiku, AI transparency, whisper ai whistleblower, ChatGPT4o prompt leak, Claude Opus, prompt transparency, prompt formatting, AI safety, AI alignment, AI ethics, AI behavior modification, AI system prompts, AI prompt engineering, AI prompt design, ai, Claude, Anthropic]
+tags: [Claude Code, AI safety, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-17-leaked-llm-system-prompts-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-17-leaked-llm-system-prompts-images@main/cover-v2-800w.webp

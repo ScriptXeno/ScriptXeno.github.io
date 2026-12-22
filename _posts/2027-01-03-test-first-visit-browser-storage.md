@@ -6,7 +6,7 @@ author: zuchhuang
 guest: true
 date: 2027-01-03 09:00:00 +0530
 categories: [AI Agents, Developer Platforms]
-tags: [ai agents, browser automation, developer-tools, debugging, playwright, testing, localstorage]
+tags: [browser automation, ai coding tools, ai agents, automation]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-03-test-first-visit-browser-storage-images@main/2027-01-03-test-first-visit-browser-storage.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-03-test-first-visit-browser-storage-images@main/thumb-800w.webp

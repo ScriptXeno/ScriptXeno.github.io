@@ -5,7 +5,7 @@ author: oceanofanything
 date: 2026-08-19
 last_modified_at: 2026-12-03 12:00:00 +0530
 categories: [AI Agents, AI, Developer Platforms]
-tags: [GitHub Copilot, OpenCode AI, AI coding assistant, developer productivity, ai coding tools, OpenCode vs GitHub Copilot, pricing]
+tags: [OpenCode, GitHub Copilot, ai coding tools, pricing]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-vs-claude-code-vs-opencode-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-github-copilot-vs-claude-code-vs-opencode-images@main/cover-v2-800w.webp

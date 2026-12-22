@@ -4,7 +4,7 @@ description: Why SEO, display advertising, and a real online presence matter for
 author: oceanofanything
 date: 2025-05-22
 categories: [N&D Co., Digital Marketing]
-tags: [N&D Co., digital marketing, SEO advertising, digital display advertising]
+tags: [AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-09-19-why-you-need-digital-marketing-in-2025-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-09-19-why-you-need-digital-marketing-in-2025-images@main/cover-v2-800w.webp

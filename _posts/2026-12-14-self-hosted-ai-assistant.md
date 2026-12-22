@@ -4,7 +4,7 @@ description: "The best self-hosted AI assistant for most people is Open WebUI on
 author: oceanofanything
 date: 2026-12-14 09:00:00 +0530
 categories: [Self-Hosting, AI Tools]
-tags: [self-hosted, local llm, Ollama, ChatGPT, open-source, docker, docker-compose, n8n, ai tools, cybersecurity, LLM Integration]
+tags: [n8n, local llm, cybersecurity, docker]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-14-self-hosted-ai-assistant-images@main/2026-12-14-self-hosted-ai-assistant.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-14-self-hosted-ai-assistant-images@main/thumb-800w.webp

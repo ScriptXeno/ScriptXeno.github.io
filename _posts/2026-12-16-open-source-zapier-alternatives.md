@@ -4,7 +4,7 @@ description: "The best open-source Zapier alternatives in December 2026: n8n, Ac
 author: oceanofanything
 date: 2026-12-16 09:00:00 +0530
 categories: [Self-Hosting, automation]
-tags: [n8n, Zapier, workflow automation, automation tools, self-hosted, open-source, docker, pricing, ai agents, MCP, automation]
+tags: [MCP, n8n, ai agents, docker]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-16-open-source-zapier-alternatives-images@main/2026-12-16-open-source-zapier-alternatives.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-16-open-source-zapier-alternatives-images@main/thumb-800w.webp

@@ -4,7 +4,7 @@ description: "Claude Code skills explained: the SKILL.md format, where skills li
 author: oceanofanything
 date: 2026-12-10 09:00:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [Claude Code Guide, Claude Code Configuration, Claude Code Skills, Claude Code Tutorial, ai coding tools, AI coding workflow, Claude Code for Developers, ai agents, Anthropic, skills.sh, MCP, developer productivity]
+tags: [MCP, Claude Code, ai coding tools, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-10-claude-code-skills-guide-images@main/2026-12-10-claude-code-skills-guide.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-10-claude-code-skills-guide-images@main/thumb-800w.webp

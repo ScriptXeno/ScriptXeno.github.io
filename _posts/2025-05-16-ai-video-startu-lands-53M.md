@@ -4,7 +4,7 @@ description: "Discover how Moonvalley is reshaping the AI video creation landsca
 author: oceanofanything
 date: 2025-05-16 
 categories: [AI, Generative Video, Technology, Startups, news]
-tags: [AI video, Moonvalley, generative media, video creation, VC funding, Marey model, Asteria, creative technology, copyright, data ethics, video generators, startup-funding, OpenAI, Lightricks, Runway, Genmo, Pika, DeepMind, Adobe Stock, creator rights, storyboard tools, media tech, safeguarding AI, AI filmmaking, content licensing, NSFW filtering, copyright indemnity, film industry disruption, AI regulation, professional production, animation jobs]
+tags: [AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-16-ai-video-startu-lands-53M-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-16-ai-video-startu-lands-53M-images@main/cover-v2-800w.webp

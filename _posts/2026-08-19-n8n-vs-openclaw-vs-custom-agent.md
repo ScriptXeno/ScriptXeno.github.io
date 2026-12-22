@@ -4,7 +4,7 @@ description: n8n's visual workflow builder, OpenClaw's self-hosted autonomous ag
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, automation, AI]
-tags: [OpenClaw, n8n, automation, business process automation]
+tags: [n8n, OpenClaw, automation]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-n8n-vs-openclaw-vs-custom-agent-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-n8n-vs-openclaw-vs-custom-agent-images@main/cover-v2-800w.webp

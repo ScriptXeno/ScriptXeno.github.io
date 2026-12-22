@@ -4,7 +4,7 @@ description: "Browser automation tools for AI agents in Dec 2026: Playwright MCP
 author: oceanofanything
 date: 2026-12-30 09:00:00 +0530
 categories: [AI Agents, Developer Platforms]
-tags: [browser automation tools, browser automation, ai agents, MCP, AI prompt injection, Claude Code Guide, open-source, agentic ai, Claude, cybersecurity, python]
+tags: [MCP, Claude Code, python, browser automation]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-18-browser-automation-ai-agents-images@main/2026-12-18-browser-automation-ai-agents.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-18-browser-automation-ai-agents-images@main/thumb-800w.webp

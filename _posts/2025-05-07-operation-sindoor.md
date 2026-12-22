@@ -4,7 +4,7 @@ description: India's military operation Sindoor targets terror camps in Pakistan
 author: oceanofanything
 date: 2025-05-07
 categories: [news, military]
-tags: [india, pakistan, operation-sindoor, military-strikes, terrorism, national-security, precision-strikes, kashmir, india-pakistan-relations, counterterrorism]
+tags: [news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-07-operation-sindoor-images@main/cover-v2-800w.webp

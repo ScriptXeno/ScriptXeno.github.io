@@ -3,7 +3,7 @@ title: "Gemini Prompt Caching: Implicit vs Explicit, Cached Input Prices"
 description: "Gemini prompt caching explained: implicit caching is on by default (95% off on Gemini 4), explicit caches cost storage per hour. Prices, minimums, code."
 author: oceanofanything
 date: 2025-05-09
-tags: [gemini-api, implicit-caching, google-ai, token-savings, ai-cost-reduction]
+tags: [pricing, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-Implicit-caching-in-gemini-api-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-09-Implicit-caching-in-gemini-api-images@main/cover-v2-800w.webp

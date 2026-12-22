@@ -5,7 +5,7 @@ description: "Yes, Google Antigravity's IDE is a VS Code fork built on licensed 
 author: oceanofanything
 date: 2025-11-30
 categories: [Technology, news, AI]
-tags: [Antigravity, Google, AI IDE, Gemini 3 Pro, Claude Sonnet 4.5, GPT-OSS, VS Code fork, vibe coding, browser automation, frontend development ]
+tags: [Claude Code, browser automation, vibe coding, ai coding tools]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-google-antigravity-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-30-google-antigravity-images@main/cover-v2-800w.webp

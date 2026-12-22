@@ -64,9 +64,12 @@ are two different pages, not the same tag. This means:
   grep -hoE 'tags: \[[^]]*\]' _posts/*.md | sed 's/tags: \[//;s/\]//' | tr ',' '\n' | sed 's/^ *//;s/ *$//' | sort -u
   grep -hoE 'categories: \[[^]]*\]' _posts/*.md | sed 's/categories: \[//;s/\]//' | tr ',' '\n' | sed 's/^ *//;s/ *$//' | sort -u
   ```
-- As of this writing there are ~737 unique tags and ~38 unique categories across 41 posts with no
-  existing case collisions (e.g. `AI` and `Vibe Coding` are established Title Case; `news` and
-  `automation` are established lowercase) — keep it that way when writing or editing posts.
+- **Tags are a fixed list (since 2026-12-23): use only these 29, at most 4 per post, most specific first.**
+  MCP, n8n, OpenClaw, OpenCode, GitHub Copilot, Claude Code, npm, python, email security, email-scraper,
+  bulk email, self-hosted email, browser automation, local llm, AI safety, cybersecurity, original research,
+  github, vibe coding, ai coding tools, ai agents, docker, self-hosted, automation, open-source, pricing,
+  developer productivity, AI news, news. Add a new tag only when a topic will have 5+ posts (archive pages
+  under 5 posts are noindex). The one-off tag sprawl (558 tags on 98 posts) was the reason for the reset.
 
 **Post images are not stored in this repository.** Every existing post's `image.path` points to an
 external URL, almost always another small GitHub repo (under the `ScriptXeno` or `oceanofanything`

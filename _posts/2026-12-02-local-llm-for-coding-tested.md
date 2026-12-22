@@ -4,7 +4,7 @@ description: "I tested local LLMs for coding on an old CPU laptop and a 4 GB RTX
 author: oceanofanything
 date: 2026-12-02 09:00:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [local llm, Ollama, ai coding tools, Claude Code alternative, OpenCode with Ollama, Open Source AI Coding Tools]
+tags: [OpenCode, Claude Code, local llm, ai coding tools]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-02-local-llm-for-coding-tested-images@main/2026-12-02-local-llm-for-coding-tested.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-02-local-llm-for-coding-tested-images@main/thumb-800w.webp

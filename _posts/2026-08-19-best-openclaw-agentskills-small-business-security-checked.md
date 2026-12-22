@@ -4,7 +4,7 @@ description: A practical guide to vetting OpenClaw's ClawHub skill marketplace a
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, Artificial Intelligence, AI]
-tags: [OpenClaw, ai agents, agentic ai, Small business AI automation, cybersecurity, AI safety, ai agents for smb, AI risk]
+tags: [OpenClaw, AI safety, cybersecurity, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-openclaw-agentskills-small-business-security-checked-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-openclaw-agentskills-small-business-security-checked-images@main/cover-v2-800w.webp

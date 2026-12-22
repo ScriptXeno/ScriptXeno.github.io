@@ -4,7 +4,7 @@ description: OpenClaw, Claude Code, and OpenCode get compared as if they compete
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, Artificial Intelligence, AI]
-tags: [OpenClaw, OpenCode, OpenCode AI, OpenCode vs Claude Code, Claude Code alternative, agentic ai, ai agents, autonomous ai agents]
+tags: [OpenClaw, OpenCode, Claude Code, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-vs-claude-code-vs-opencode-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-vs-claude-code-vs-opencode-images@main/cover-v2-800w.webp

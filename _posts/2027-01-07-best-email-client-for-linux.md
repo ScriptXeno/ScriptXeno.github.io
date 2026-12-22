@@ -4,7 +4,7 @@ description: "The best email client for Linux in December 2026 is Thunderbird. E
 author: oceanofanything
 date: 2027-01-07 09:00:00 +0530
 categories: [tools, productivity]
-tags: [email client, Linux, Ubuntu, Thunderbird, open-source, Flatpak, imap, email privacy, email security, productivity]
+tags: [email security, self-hosted email, cybersecurity, self-hosted]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-30-best-email-client-for-linux-images@main/2026-12-30-best-email-client-for-linux.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-12-30-best-email-client-for-linux-images@main/thumb-800w.webp

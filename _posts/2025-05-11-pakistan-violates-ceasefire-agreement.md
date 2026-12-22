@@ -3,7 +3,7 @@ title: "Pakistan Violates Ceasefire Agreement with India"
 description: "India and Pakistan agree to a sudden ceasefire after heightened border tensions, but violations and explosions raise doubts about its stability."
 date: 2025-05-11
 categories: [Politics, South Asia, Conflict & Peace]
-tags: [india, pakistan, kashmir, ceasefire, nuclear tensions, line of control, indus waters treaty]
+tags: [news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-11-pakistan-violates-ceasefire-agreement-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-11-pakistan-violates-ceasefire-agreement-images@main/cover-v2-800w.webp

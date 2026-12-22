@@ -4,7 +4,7 @@ description: "A first-hand look at the actual tooling behind this blog: the CLAU
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, AI, productivity]
-tags: [Claude Code Tutorial, AI coding workflow, ai coding tools, Chirpy markdown, GitHub Pages, Claude, developer productivity, AI Assisted Development Tools]
+tags: [Claude Code, ai coding tools, automation, developer productivity]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-how-i-run-this-blog-claude-code-mcp-server-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-how-i-run-this-blog-claude-code-mcp-server-images@main/cover-v2-800w.webp

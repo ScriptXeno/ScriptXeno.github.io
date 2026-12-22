@@ -4,7 +4,7 @@ description: "A practical setup guide for BillionMail, the open-source self-host
 author: oceanofanything
 date: 2026-09-12
 categories: [Self-Hosting, Email Marketing]
-tags: [self-hosted email, bulk email, dns, dkim, dmarc, spf, docker, open-source, billionmail]
+tags: [email security, bulk email, self-hosted email, docker]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/self-host-billionmail-bulk-email-guide-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/self-host-billionmail-bulk-email-guide-images@main/cover-v2-800w.webp

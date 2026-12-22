@@ -4,7 +4,7 @@ description: A risk-based look at whether Perplexity's Comet and OpenAI's ChatGP
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, cybersecurity, AI Tools]
-tags: [ai agents, AI prompt injection, AI risk, AI safety, browser automation, cybersecurity, Small business AI automation, agentic ai, OpenAI, Perplexity]
+tags: [browser automation, AI safety, cybersecurity, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-browser-agents-safe-for-small-business-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-ai-browser-agents-safe-for-small-business-images@main/cover-v2-800w.webp

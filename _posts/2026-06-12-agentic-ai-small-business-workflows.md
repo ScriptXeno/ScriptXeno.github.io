@@ -4,7 +4,7 @@ description: Learn how Agentic AI is transforming small business workflows in 20
 author: oceanofanything
 date: 2026-06-12
 categories: [Chatbots, AI Agents, AI]
-tags: [agentic ai, Small business AI automation, AI agents vs chatbots, Business process automation with AI]
+tags: [ai agents, automation, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-12-agentic-ai-small-business-workflows@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-06-12-agentic-ai-small-business-workflows@main/cover-v2-800w.webp

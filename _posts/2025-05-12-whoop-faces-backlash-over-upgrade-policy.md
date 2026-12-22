@@ -4,7 +4,7 @@ description: Whoop's new upgrade policy for the Whoop 5.0 fitness tracker sparks
 author: oceanofanything
 date: 2025-05-12
 categories: [Technology, Wearables, news]
-tags: [Whoop, Whoop 5.0, wearable tech, subscription model, customer feedback, tech-news, hardware upgrade, EKG sensor, user backlash, Reddit feedback, TechCrunch Sessions, AI conference, tech customer service, health tech]
+tags: [news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-12-whoop-faces-backlash-over-upgrade-policy-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-12-whoop-faces-backlash-over-upgrade-policy-images@main/cover-v2-800w.webp

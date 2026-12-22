@@ -4,7 +4,7 @@ description: Compare 7 GitHub email scraper projects with real stars, forks, and
 author: oceanofanything
 date: 2026-06-05
 categories: [automation, email-scraping]
-tags: [email-scraper, automation, python, web-crawler, marketing, data-collection, lead-generation, mailgrab, email-harvesting, contact-extraction]
+tags: [python, email-scraper, self-hosted email, automation]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/best-email-scraper-projects-github@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/best-email-scraper-projects-github@main/cover-v2-800w.webp

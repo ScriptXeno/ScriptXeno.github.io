@@ -4,7 +4,7 @@ description: Von.dev was a free, browser-based AI coding IDE that launched in be
 author: oceanofanything
 date: 2025-05-22
 categories: [AI Tools, Developer Platforms, news]
-tags: [Von.dev, AI IDE, vibe coding, Free AI Coding Tools, developer productivity]
+tags: [vibe coding, ai coding tools, developer productivity, AI news]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-22-build-full-stack-apps-using-ai-von-dev-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-05-22-build-full-stack-apps-using-ai-von-dev-images@main/cover-v2-800w.webp

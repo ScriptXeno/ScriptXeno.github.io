@@ -4,7 +4,7 @@ description: "Trending GitHub repos of fall 2026, picked from all 11,223 repos c
 author: oceanofanything
 date: 2026-11-30 19:45:00 +0530
 categories: [AI Tools, Developer Platforms]
-tags: [best trending github repositories, github trending, github, open-source, ai coding tools, ai agents, MCP, self-hosted, docker]
+tags: [github, open-source, MCP, ai agents]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-trending-github-repos-fall-2026-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-11-30-trending-github-repos-fall-2026-images@main/thumb-v2-800w.webp

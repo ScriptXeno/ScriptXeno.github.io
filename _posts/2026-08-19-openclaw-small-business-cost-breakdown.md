@@ -4,7 +4,7 @@ description: "A real cost breakdown for running OpenClaw as a self-hosted AI age
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, AI, automation]
-tags: [OpenClaw, pricing, smb automation tools]
+tags: [OpenClaw, automation, pricing]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-small-business-cost-breakdown-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-openclaw-small-business-cost-breakdown-images@main/cover-v2-800w.webp

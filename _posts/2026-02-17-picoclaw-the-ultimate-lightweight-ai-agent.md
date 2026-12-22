@@ -4,7 +4,7 @@ description: Discover PicoClaw, the ultra-efficient AI assistant written in Go t
 author: oceanofanything
 date: 2026-02-17
 categories: [Artificial Intelligence, LLMs, news]
-tags: [PicoClaw, OpenClaw, golang, docker, edge computing, self-hosted, ai agents, automation]
+tags: [OpenClaw, ai agents, docker, self-hosted]
 image:
   path: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-02-17-picoclaw-the-ultimate-lightweight-ai-agent-images@main/cover-v2.webp
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-02-17-picoclaw-the-ultimate-lightweight-ai-agent-images@main/cover-v2-800w.webp
