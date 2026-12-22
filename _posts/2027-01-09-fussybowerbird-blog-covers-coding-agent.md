@@ -95,7 +95,10 @@ Agent tokens matter too. `SKILL.md` is 3.7 KB, while the six other cover skills 
 You need Chrome, Chromium or Edge.
 
 ```sh
-# 1. the CLI (or download a binary from the Releases page)
+# 1. the CLI: pick one, or download a binary from the Releases page
+brew install oceanofanything/tap/fussybowerbird        # macOS and Linux
+scoop bucket add ndco https://github.com/OCEANOFANYTHING/homebrew-tap
+scoop install ndco/fussybowerbird                      # Windows, after the line above
 cargo install --git https://github.com/NDcompany/FussyBowerbird --locked
 
 # 2. the skill, for any agent that reads skills

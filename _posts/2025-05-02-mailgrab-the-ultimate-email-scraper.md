@@ -23,15 +23,17 @@ I wrote MailGrab, so this isn't an independent review. Everything below was chec
 
 ## Quick start
 
-You need Git and Python 3.10 or newer.
+You need Git and Python 3.11 or newer.
 
 ```bash
 git clone https://github.com/OCEANOFANYTHING/MailGrab
 cd MailGrab
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r install/requirements.txt
+python install/install.py
 ```
+
+The installer runs `pip install -r requirements.txt` and stops with an error if anything can't be installed.
 
 Then crawl up to 50 pages of one site, with at least a second between requests:
 
@@ -43,9 +45,9 @@ Run `python MailGrab.py` with no flags and it asks for the URL and the page limi
 
 ### Install problems you may hit
 
-- **Skip `install.py` and `install.bat` for now.** The script sends pip's output to a `log` folder that isn't in the repository. The shell can't open that path, so pip never runs, yet the script still prints "Successfully installed". Use the `pip` command above.
-- **The README says Python 3.9. That's out of date for a full install.** The `mcp` package in the requirements needs 3.10. The pinned `requirements.txt` in the repo root needs 3.12, because of its NumPy version. The shorter list in `install/` is easier to satisfy.
-- **`python -m MailGrab.py` fails.** The README shows it, but `-m` takes a module name, not a file name. Use `python MailGrab.py`.
+- **You installed before December 2026.** The old installer could print "Successfully installed" without running pip. [Version 2.0.1](https://github.com/OCEANOFANYTHING/MailGrab/releases/tag/v2.0.1) fixes that. Run `git pull`, then `python install/install.py` again.
+- **Linux refuses to install packages.** Most new distributions block pip outside a virtual environment. The `venv` lines above solve it, and you don't need `sudo`.
+- **Your Python is 3.10 or older.** Older guides say 3.9 is enough, but the packages MailGrab uses now need 3.11.
 - **"Internet Not Connected" when you are online.** MailGrab contacts `oceanofanything.github.io`, our GitHub Pages site, each time it starts. If your network blocks that host, or blocks ping on Windows, it stops. [No flag skips the check](https://github.com/OCEANOFANYTHING/MailGrab/wiki/FAQ-and-Troubleshooting).
 
 ## What it finds
@@ -112,16 +114,16 @@ If you don't have a list yet, business listings are a common source. A Google Ma
 - **Dead mailboxes.** `--verify-mx` checks that the domain can receive mail. It can't tell you whether that person's mailbox exists.
 - **Contact forms.** Many sites publish a form and no address. There's nothing there to scrape.
 
-SOCKS proxies need one more package: `pip install PySocks`. A proxy also doesn't cover everything. The startup check uses your normal connection.
+A proxy doesn't cover everything either. The startup check uses your normal connection.
 
-## robots.txt: on by default, with a gap
+## robots.txt: on by default
 
-MailGrab reads each site's `robots.txt` before fetching pages, skips what's disallowed, and follows whole-number `Crawl-delay` values. `--ignore-robots` turns that off. If the file can't be fetched, the site is treated as allowed.
+MailGrab reads each site's `robots.txt` before fetching pages, skips what's disallowed, and follows whole-number `Crawl-delay` values. It follows the rules for all crawlers (`User-agent: *`) and, since version 2.0.1, rules that name MailGrab. `--ignore-robots` turns that off. If the file can't be fetched, the site is treated as allowed.
 
-The gap is in the name matching. MailGrab's default user agent starts with `Mozilla/5.0`, and Python's robots.txt parser only compares the part before the first slash. So a rule for all crawlers (`User-agent: *`) works, but a rule that names MailGrab is missed. You can fix that and identify yourself at the same time:
+If you crawl sites you don't own, say who you are. MailGrab then follows the rules written for the name you give:
 
 ```bash
-python MailGrab.py --url https://example.com --depth 30 --same-domain --user-agent "MailGrab/2.0 (+https://yoursite.com/contact)"
+python MailGrab.py --url https://example.com --depth 30 --same-domain --user-agent "Mozilla/5.0 (compatible; YourBot/1.0; +https://yoursite.com/contact)"
 ```
 
 ## Use it from Claude Code or another AI agent
@@ -159,7 +161,7 @@ If you do have permission to email a list, our [comparison of bulk email senders
 | Research a domain from public sources, including subdomains and hosts | theHarvester |
 | Scrape pages that need JavaScript | A browser automation tool such as Playwright |
 
-MailGrab is a small project, with 11 GitHub stars as of 23 December 2026. Its latest release is v2.0.0, from September 2026, and commits since then have mostly been dependency updates. Our [roundup of email scraper projects on GitHub](/posts/best-email-scraper-projects-github/) compares it with six others.
+MailGrab is a small project, with 11 GitHub stars as of 23 December 2026. Its latest release is [v2.0.1](https://github.com/OCEANOFANYTHING/MailGrab/releases/tag/v2.0.1), from December 2026. Our [roundup of email scraper projects on GitHub](/posts/best-email-scraper-projects-github/) compares it with six others.
 
 ## FAQ
 
