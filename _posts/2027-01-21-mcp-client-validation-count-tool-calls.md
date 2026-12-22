@@ -12,6 +12,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-21-mcp-client-validation-count-tool-calls-images@main/thumb-800w.webp
   alt: "A two-lane ticket barrier: the call {\"a\": 2} is stopped at a red gate, the call {\"a\": 2, \"b\": 3} passes a green one, and a counter above reads 0001 tools/call sent"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: claude-code
 ---
 I left one number out of an addition and got an error about a missing argument. Then I removed a few lines of client code, ran the same request again and got another error about the same missing number. A dashboard counting failed operations would show two failures. The server saw only one of them.
 

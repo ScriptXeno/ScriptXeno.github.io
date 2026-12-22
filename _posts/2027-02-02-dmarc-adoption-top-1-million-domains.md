@@ -11,6 +11,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-02-02-dmarc-adoption-top-1-million-domains-images@main/thumb-800w.webp
   alt: "Eight burglar alarm positions on a green brick wall: four are empty and labelled no usable policy, two have cut cables and are labelled p=none, one glows amber for quarantine and one glows red for reject"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: email-outreach
 ---
 DMARC is the DNS record that tells other mail servers what to do with mail that uses your domain but fails the checks. It only stops forged mail if you ask it to. So I counted who asks.
 

@@ -11,6 +11,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-25-best-php-email-library-images@main/thumb-800w.webp
   alt: "A red post box with a LAST COLLECTION plate listing Symfony Mailer (15 Dec 2026) and PHPMailer (7 Dec 2026), with SwiftMailer and Laminas Mail struck through and stickered OUT OF USE, beside the headline The best PHP email library in 2026"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: email-outreach
 ---
 Most "best PHP email library" lists name the same three projects and stop there. We wanted the whole picture: every package on Packagist that turns up for mail, email, mailer, SMTP, newsletter or bulk-mail, with its downloads, last release, minimum PHP version, abandoned flag and security advisories. That came to **1,827 packages**.
 

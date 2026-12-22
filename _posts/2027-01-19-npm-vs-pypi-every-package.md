@@ -11,6 +11,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-19-npm-vs-pypi-every-package-images@main/thumb-800w.webp
   alt: "A flat iceberg: a small white tip labelled top 15,000 above the waterline and a large blue mass below reading 4.7 million npm, 930,747 PyPI, 85% one npm maintainer (46% in the top 15,000) and 7% npm provenance (37% in the top 15,000)"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: github-projects
 ---
 Most package-health numbers you read describe the popular end of a registry: the top 1,000, the top 10,000, the packages with the most downloads. That's where most installs happen, so it makes sense. But `npm install` and `pip install` will fetch anything, and the long tail is where a typo, an abandoned helper or a spam package comes from.
 

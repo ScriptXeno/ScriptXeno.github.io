@@ -11,6 +11,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2027-01-09-fussybowerbird-blog-covers-coding-agent-images@main/thumb-800w.webp
   alt: "A library card-catalogue drawer on dark green: index cards for an egg grading line, an iceberg, a station barrier and a carbon order pad, and a front card from covers.json for a travel adapter stamped ALREADY USED, beside the headline Covers that never repeat"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: github-projects
 ---
 Ask a coding agent for a blog cover and you tend to get the same picture: a dark gradient, a glowing shape, the title in a geometric sans. Ask for ten and they start to look like one cover. Hand-made covers fail in a different way: a word runs off the edge, a label hides behind a shape, or the web font never loads and the browser quietly swaps in Arial.
 
