@@ -115,3 +115,4 @@ colour); never copy a pin or someone else's artwork. Build in HTML/CSS with `cov
 | llms-txt-adoption-developer-sites (Feb 10) | Eleven milk bottles on a doorstep against cobalt, four with a yellow 'llms.txt' note in the neck (the measured 36%), Bagel Fat One headline | notes left for the milkman, 1960s dairy advertising, 2026-12-23 |
 | are-hugging-face-models-safe (Feb 12) | Four dark forks standing on lilac, one holding a gherkin (the measured 23% with a pickle file), Chicle headline | 1960s Scandinavian kitchen posters, cut-paper cutlery, 2026-12-23 |
 | hugging-face-no-license (Feb 14) | Seven food tins on a teal shelf against yellow, four with no paper label (4 of 7 = the measured 57.1%), Galindo headline | 1950s grocery advertising, 2026-12-23 |
+| self-hosted-apps-no-longer-maintained (Feb 16) | Three potted plants on a sill against coral, one dead (322 of 979 = one in three stopped), Chelsea Market headline | mid-century botanical wallpaper, 2026-12-23 |
