@@ -23,3 +23,4 @@ Allow: /*.gif$
 
 Sitemap: https://scriptxeno.github.io/sitemap.xml
 Sitemap: https://scriptxeno.github.io/sitemap.txt
+Sitemap: https://cdn.jsdelivr.net/gh/ScriptXeno/ScriptXeno.github.io@sitemap/sitemap.xml
