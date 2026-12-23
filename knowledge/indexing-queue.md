@@ -2,6 +2,8 @@
 
 Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota is per Google account, so use the right Chrome: ScriptXeno = Noktis (noktisorg account); The CBD Blog = oceanofanything, shared with ndcompany.in (Noktis has no access to the CBD property, checked 2026-12-16). Daily limit is not a fixed number: oceanofanything took about 11 on 16 Dec, Noktis took 16 the same day (about 16:00-16:37 IST). On 17 Dec Noktis took 24 (16:53-17:27 IST) with 3 single "Quota Exceeded" messages that went through on retry. One "Quota Exceeded" can be temporary (the next request often works); stop after two in a row. The window looks like a rolling 24 h, so start after the previous day's last request. Tick each one when requested. Re-inspect weekly with the claude-seo gsc_inspect.py batch.
 
+**Evidence, 2026-12-23:** GSC crawl stats for 90 days: 476 requests, 99% refresh, 1% discovery, no host errors. 55 of 72 sitemap URLs still unknown to Google, and neither github.io sitemap has ever been fetched (pending since September). Of the 4 pages requested at 02:30 only MailGrab, which Google already knew, had been crawled again by 13:10. Test started 13:20: robots.txt also lists a sitemap copy on jsDelivr (branch `sitemap`, pushed by the deploy workflow). Compare the unknown count on 2026-12-30 and 2027-01-06; if it has not moved, remove the copy.
+
 **Rule from 2026-12-23 (ScriptXeno):** request indexing only for a post on its go-live day (and once for a post whose content changed a lot). Do not re-request old ScriptXeno posts: about 60 requests on 15-18 Dec moved none of the 55 'unknown' posts (URL Inspection API, 22 Dec: 6 of 61 posts indexed, each with an outside link). Time goes into earning outside links instead.
 
 ## The CBD Blog (first)
@@ -75,16 +77,16 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [x] https://scriptxeno.github.io/posts/mailgrab-the-ultimate-email-scraper/ (rewritten, requested again 2026-12-23; quota hit after 4 at 02:30)
 - [x] https://scriptxeno.github.io/posts/claude-code-hooks-examples/ (rewritten, requested again 2026-12-23; quota hit after 4 at 02:30)
 - [x] https://scriptxeno.github.io/posts/best-bulk-email-sender-free/ (rewritten 2026-12-23; already indexed, so IndexNow only, sent 2026-12-23)
-- [ ] https://scriptxeno.github.io/posts/open-source-email-marketing-software/ (rewritten 2026-12-23, request again)
-- [ ] https://scriptxeno.github.io/posts/docker-mailserver-self-hosted-mail-server/ (rewritten 2026-12-23, request again)
-- [ ] https://scriptxeno.github.io/posts/chatgpt-go-free-in-india/ (rewritten 2026-12-23, request again)
-- [ ] https://scriptxeno.github.io/posts/achieve-github-badge-with-ease/ (rewritten 2026-12-23, request again)
-- [ ] https://scriptxeno.github.io/posts/microsoft-copilot-cowork-vs-claude-cowork/ (rewritten 2026-12-23, request again)
-- [ ] https://scriptxeno.github.io/posts/github-copilot-vs-claude-code-vs-opencode/ (rewritten 2026-12-23, request again)
-- [ ] https://scriptxeno.github.io/posts/n8n-vs-openclaw-vs-custom-agent/ (rewritten 2026-12-23, request again)
-- [ ] https://scriptxeno.github.io/posts/openclaw-small-business-cost-breakdown/ (rewritten 2026-12-23, request again)
+- [x] https://scriptxeno.github.io/posts/open-source-email-marketing-software/ (rewritten, requested again 2026-12-23 13:40-14:00)
+- [x] https://scriptxeno.github.io/posts/docker-mailserver-self-hosted-mail-server/ (rewritten, requested again 2026-12-23 13:40-14:00)
+- [x] https://scriptxeno.github.io/posts/chatgpt-go-free-in-india/ (rewritten, requested again 2026-12-23 13:40-14:00)
+- [x] https://scriptxeno.github.io/posts/achieve-github-badge-with-ease/ (rewritten, requested again 2026-12-23 13:40-14:00)
+- [x] https://scriptxeno.github.io/posts/microsoft-copilot-cowork-vs-claude-cowork/ (rewritten, requested again 2026-12-23 13:40-14:00)
+- [x] https://scriptxeno.github.io/posts/github-copilot-vs-claude-code-vs-opencode/ (rewritten, requested again 2026-12-23 13:40-14:00)
+- [x] https://scriptxeno.github.io/posts/n8n-vs-openclaw-vs-custom-agent/ (rewritten, requested again 2026-12-23 13:40-14:00)
+- [x] https://scriptxeno.github.io/posts/openclaw-small-business-cost-breakdown/ (rewritten, requested again 2026-12-23 13:40-14:00)
 - [x] https://scriptxeno.github.io/posts/chinese-startup-ai-manus-under-us-review/ (rewritten 2026-12-23; already indexed, so IndexNow only, sent 2026-12-23)
-- [ ] https://scriptxeno.github.io/posts/openclaw-ai-agent-automates-everything-for-free/ (rewritten 2026-12-23, request again)
-- [ ] https://scriptxeno.github.io/posts/agentic-ai-small-business-workflows/ (rewritten 2026-12-23, request again)
-- [ ] https://scriptxeno.github.io/posts/vibe-coding-small-teams-custom-apps-2026/ (rewritten 2026-12-23, request again)
+- [x] https://scriptxeno.github.io/posts/openclaw-ai-agent-automates-everything-for-free/ (rewritten, requested again 2026-12-23 13:40-14:00)
+- [x] https://scriptxeno.github.io/posts/agentic-ai-small-business-workflows/ (rewritten, requested again 2026-12-23 13:40-14:00)
+- [x] https://scriptxeno.github.io/posts/vibe-coding-small-teams-custom-apps-2026/ (rewritten, requested again 2026-12-23 13:40-14:00)
 - [ ] https://scriptxeno.github.io/posts/building-custom-portals-with-low-code/ (rewritten 2026-12-23, noindex removed, request once)
