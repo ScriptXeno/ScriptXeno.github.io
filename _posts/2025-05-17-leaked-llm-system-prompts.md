@@ -1,6 +1,6 @@
 ---
-title: Explore the Leaked LLM System Prompts Shaking the Industry
-description: System prompts from popular AI platforms like Claude and ChatGPT have been leaked. Discover the implications of these leaks on AI behavior, ethical alignment, and prompt engineering.
+title: "Leaked LLM System Prompts: Which Are Real and Where to Read Them"
+description: "Many leaked system prompts are public. Where to read the official ones, how accurate the leaked copies are, and what it means for your AI app."
 author: moon
 date: 2025-05-17
 categories: [Artificial Intelligence, LLMs, news]
@@ -13,450 +13,150 @@ image:
 hub: github-projects
 ---
 
-## **Introduction**
-
-Imagine discovering the secret playbook behind every response an AI gives you. That's exactly what happened when a trove of **leaked system prompts** surfaced online in a GitHub repository run by a silent whistleblower. If you’ve ever used **Claude**, **ChatGPT**, **Perplexity**, or **Notion AI**, chances are you've unknowingly been talking to a bot obeying one of these hidden scripts.
-
-This leak isn't just a curiosity—it’s a bombshell. These system prompts are the **invisible brains behind large language models (LLMs)**, and now that they're out in the wild, everything from **AI safety** to **prompt injection vulnerabilities** is up for public scrutiny.
-
-Let’s unpack the gravity of this revelation and walk you through what these leaked files actually say—and what they mean for you.
-
----
-
-## **What Are LLM System Prompts, Really?**
-
-### **The Hidden DNA of Your Favorite AI Bots**
-
-System prompts are essentially the **invisible instructions** given to AI models before your message even enters the conversation. They define the AI's personality, tone, knowledge boundaries, and behavior. Think of them as the stage directions whispered to an actor before the curtain rises.
-
-For example, a Claude 3.5 Sonnet system prompt might say:
-
-> “You are Claude, created by Anthropic. You were last trained in April 2024. You respond with care, logic, and clarity. You avoid political bias. You use Markdown. You never say you’re sorry unless truly necessary.”
-
-Creepy? Maybe. Smart? Absolutely. These instructions **steer the AI’s entire behavior**, from sounding empathetic to staying neutral in controversial debates.
-
-### **Why These Prompts Matter So Much**
-
-Understanding system prompts is like seeing the **source code of AI behavior**. If you're building with, relying on, or regulating AI, you *need* to know what's under the hood. These leaked prompts provide transparency into:
-
-- How AI handles controversial topics
-- What it does when asked to lie or hallucinate
-- Where it draws the line between help and harm
-- How it balances creativity with correctness
-
-When you realize that every “Let me help you with that!” from your AI assistant is coming from a strict internal script, things start to feel a lot less spontaneous—and a lot more engineered.
-
----
-
-## **How This Explosive Leak Happened**
-
-### **The GitHub repo behind the collection**
-
-The collection lives in [jujumilk3/leaked-system-prompts](https://github.com/jujumilk3/leaked-system-prompts), a GitHub repo created in May 2023 that had about 15,000 stars and roughly 180 prompt files as of December 7, 2026. The `oceanofanything-leaked-system-prompts` listing below comes from [our fork](https://github.com/oceanofanything/leaked-system-prompts), taken in May 2025, so it is an older snapshot of about 76 files. Maintained quietly but meticulously, the project compiles leaked system prompts from Anthropic’s Claude to OpenAI’s GPT variants, Discord Clyde, Brave’s Leo, and even Roblox Studio’s assistant.
-
-Each entry in the repository is dated, sourced, and often tied to **reproducible user conversations** or **developer documentation**. This isn't just a dump of speculation—it’s a digital archive of **verified behavior blueprints** used by AI models across the globe.
-
-### 📁 Directory highlights
-
-<!-- > - `anthropic-claude-3.5-sonnet_20240712.md`
-> - `openai-chatgpt4o_20250324.md`
-> - `perplexity.ai_20250112.md`
-> - `github-copilot-chat_20240930.md` -->
-
-#### oceanofanything-leaked-system-prompts/
-
-- `anthropic-claude-3-haiku_20240712.md`
-- `anthropic-claude-3-opus_20240712.md`
-- `anthropic-claude-3-sonnet_20240306.md`
-- `anthropic-claude-3-sonnet_20240311.md`
-- `anthropic-claude-3.5-sonnet_20240712.md`
-- `anthropic-claude-3.5-sonnet_20240909.md`
-- `anthropic-claude-3.5-sonnet_20241022.md`
-- `anthropic-claude-3.5-sonnet_20241122.md`
-- `anthropic-claude-3.7-sonnet_20250224.md`
-- `anthropic-claude-api-tool-use_20250119.md`
-- `anthropic-claude-opus_20240306.md`
-- `anthropic-claude_2.0_20240306.md`
-- `anthropic-claude_2.1_20240306.md`
-- `bolt.new_20241009.md`
-- `brave-leo-ai_20240601.md`
-- `ChatGLM4_20240821.md`
-- `claude-artifacts_20240620.md`
-- `codeium-windsurf-cascade-R1_20250201.md`
-- `codeium-windsurf-cascade_20241206.md`
-- `colab-ai_20240108.md`
-- `colab-ai_20240511.md`
-- `cursor-ide-agent-claude-sonnet-3.7_20250309.md`
-- `cursor-ide-sonnet_20241224.md`
-- `deepseek.ai_01.md`
-- `devv_20240427.md`
-- `discord-clyde_20230420.md`
-- `discord-clyde_20230519.md`
-- `discord-clyde_20230715.md`
-- `discord-clyde_20230716-1.md`
-- `discord-clyde_20230716-2.md`
-- `ESTsoft-alan_20230920.md`
-- `gandalf_20230919.md`
-- `github-copilot-chat_20230513.md`
-- `github-copilot-chat_20240930.md`
-- `google-gemini-1.5_20240411.md`
-- `manus_20250309.md`
-- `manus_20250310.md`
-- `microsoft-bing-chat_20230209.md`
-- `microsoft-copilot_20240310.md`
-- `microsoft-copilot_20241219.md`
-- `mistral-le-chat-pro-20250425.md`
-- `moonshot-kimi-chat_20241106.md`
-- `naver-cue_20230920.md`
-- `notion-ai_20221228.md`
-- `openai-assistants-api_20231106.md`
-- `openai-chatgpt-ios_20230614.md`
-- `openai-chatgpt4-android_20240207.md`
-- `openai-chatgpt4o_20240520.md`
-- `openai-chatgpt4o_20250324.md`
-- `openai-chatgpt_20221201.md`
-- `openai-dall-e-3_20231007-1.md`
-- `openai-dall-e-3_20231007-2.md`
-- `openai-deep-research_20250204.md`
-- `opera-aria_20230617.md`
-- `perplexity.ai_20221208.md`
-- `perplexity.ai_20240311.md`
-- `perplexity.ai_20240513.md`
-- `perplexity.ai_20240607.md`
-- `perplexity.ai_20250112.md`
-- `perplexity.ai_gpt4_20240311.md`
-- `phind_20240427.md`
-- `remoteli-io_20230806.md`
-- `roblox-studio-assistant_20240320.md`
-- `snap-myai_20230430.md`
-- `v0_20250306.md`
-- `wrtn-gpt3.5_20240215.md`
-- `wrtn-gpt4_20240215.md`
-- `wrtn_20230603.md`
-- `xAI-grok2_20241218.md`
-- `xAI-grok2_20250111.md`
-- `xAI-grok3_20250223.md`
-- `xAI-grok3_20250423.md`
-- `xAI-grok3_20250504.md`
-- `xAI-grok3_20250509.md`
-- `xAI-grok_20240307.md`
-- `xAI-grok_20241003.md`
-- `.all-contributorsrc`
-- `images/`
-  -- `openai-dall-e-3_20231007_01.webp`
-  -- `openai-dall-e-3_20231007_02.webp`
-  -- `openai-dall-e-3_20231007_03.webp`
-  -- `openai-dall-e-3_20231007_04.webp`
+> **In short:** a good share of what gets called "leaked" is public. Anthropic publishes the core prompt of its Claude apps, xAI publishes Grok's, and OpenAI's and Google's coding tools are open source. In the best-known collection, 18 of the 39 Anthropic files were copied from Anthropic's own page. The real captures are fairly accurate, and they show one thing the official pages leave out: the tool instructions.
+{: .prompt-tip }
 
-These aren’t your typical “someone said this on Reddit” files. These are **timestamped artifacts**, with direct links to developer tools, changelogs, and user-submitted queries that reveal the core operating logic of each model.
+A system prompt is the text an AI app sends to the model before your first message. It sets the tone, the limits, and what the model should say about itself. You don't see it in the chat window, so people extract it and post it on GitHub.
 
-### **A Quiet Whistleblower Revolution**
+This page covers where to read those prompts, how far to trust the copies, and what they mean if you build an AI app. I compared the copies with the official text to find out.
 
-No flashy press release. No anonymous exposé. Just one anonymous maintainer, carefully organizing and presenting the LLM behavior rules that **shape billions of AI responses daily**.
+## Which system prompts are official?
 
-In the README file, the repo’s maintainer writes:
+Check these first. They come from the companies themselves, so there is nothing to doubt.
 
-> “This repository is cited in many papers. To prevent repository takedown due to DMCA warnings, please do not include sensitive commercial source code.”
+| Company | What it publishes | Where |
+|---|---|---|
+| Anthropic | The core prompt for its Claude apps, with a dated entry for each change since July 2024 | [System prompts release notes](https://platform.claude.com/docs/en/release-notes/system-prompts) |
+| xAI | Prompt templates for Grok 3, 4 and 4.1 | [xai-org/grok-prompts](https://github.com/xai-org/grok-prompts) (last updated in November 2025) |
+| OpenAI | The prompt files of its Codex coding tool, not of ChatGPT | [openai/codex](https://github.com/openai/codex/tree/main/codex-rs/core) (files ending in `_prompt.md`) |
+| Google | How the Gemini CLI prompt works and how to replace it, not the Gemini app's prompt | [Gemini CLI docs](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/system-prompt.md) |
 
-That line alone tells you everything. This is a project **too dangerous to be ignored**, yet **too valuable to be hidden**.
+Anthropic's page has two limits, and it states both. The text is one version of the core prompt, so a given chat may use another. It also doesn't apply to the API, where the developer writes the system prompt.
 
----
+## Where are the leaked ones collected?
 
-## **A Deep Dive Into the Anthropic Claude Prompts**
+Star counts and dates are from late December 2026.
 
-Of all the AI platforms whose inner workings got leaked, **Anthropic’s Claude** has the most intricate and layered system prompts. And that’s no coincidence—Claude has consistently been marketed as “more aligned,” “more ethical,” and “less biased” than its peers.
+| Collection | Stars | Last update | Licence | Good for |
+|---|---|---|---|---|
+| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145,000 | October 2026 | GPL-3.0 | Coding tools and app builders |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 75,000 | December 2026 | CC0 | The most current; keeps official and captured Claude prompts in separate places |
+| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 54,000 | December 2026 | AGPL-3.0 | Captures that other collections copy |
+| [jujumilk3/leaked-system-prompts](https://github.com/jujumilk3/leaked-system-prompts) | 15,000 | September 2026 | None stated | A dated history, with a source line in most files |
 
-Let’s break down the different Claude flavors:
+The last one is the collection this page first covered in May 2025. It holds 180 prompt files, and [its README](https://github.com/jujumilk3/leaked-system-prompts#readme) asks contributors for a source that can be verified or a prompt that reproduces the result. It also asks them to leave out commercial source code, to avoid takedown notices. [Our fork](https://github.com/oceanofanything/leaked-system-prompts) keeps the May 2025 snapshot.
 
-### **Claude 3 Haiku: Speed Meets Simplicity**
+To search a whole collection with a model, [Gitingest turns a repo into one text file](/posts/all-about-gitingest/).
 
-The Haiku variant is designed to be lightning fast while remaining informative. Its system prompt is short, sweet, and **prioritizes clarity over depth**. It explicitly avoids unnecessary flourishes like:
+## How accurate are the leaked prompts?
 
-> "Certainly!" or "Of course!"
+Because Anthropic publishes its text, its prompts can be checked. I took the 39 files in the jujumilk3 collection whose names start with `anthropic` and read where each came from.
 
-Instead, it sticks to concise answers and asks the user if they want more. It's like a minimalist librarian—efficient, sharp, and never wasting your time.
+| Source given in the file | Files |
+|---|---|
+| Anthropic's own documentation | 18 |
+| The CL4R1T4S collection | 11 |
+| Posts on X, other repos, or no clear source | 10 |
 
-### **Claude 3 Opus: Creativity With Guardrails**
+So 18 of the 39 aren't leaks at all.
 
-Opus takes things a step further. The leaked prompt shows it is more expressive and more capable of handling **controversial or emotional topics** with nuance. It’s explicitly instructed to assist with:
+I then compared nine extracted prompts with the text Anthropic published for the same model and release. The score is the share of the official text's eight-word phrases that also appear in the capture.
 
-> “...the expression of views held by a significant number of people, even if it disagrees.”
+| Captured prompt | Official text found in it | Length compared with the official text |
+|---|---|---|
+| Claude 4 (May 2025) | 95% | 5.7 times |
+| Claude Sonnet 3.7 (February 2025) | 90% | 1.1 times |
+| Claude Opus 4.5 (November 2025) | 86% | 5.7 times |
+| Claude Opus 4.6 (February 2026) | 83% | 5.2 times |
+| Claude Sonnet 4.5 (September 2025) | 82% | 6.5 times |
+| Claude Opus 4.1 (August 2025) | 82% | 3.1 times |
+| Claude Sonnet 3.7 (May 2025) | 81% | 4.9 times |
+| Claude Fable 5 (June 2026) | 77% | 5.2 times |
+| Claude Opus 4.7 (April 2026) | 73% | 5.9 times |
 
-But here’s the twist—it **must follow up** with a “broader perspective” discussion. That’s not just alignment. That’s **calibrated persuasion**.
+Long word-for-word matches like these mean the captures are real, not made up by a model asked to "reveal its instructions". A missing phrase doesn't prove a bad copy either, since the app may have been running another version that day.
 
-### **Claude 3.5 Sonnet: The Genius Model With Human-Like Thinking**
+The length column matters more. Most captures are three to six times longer than the official text, and the extra part covers tools: when to search the web, how to create files, when to show images, how to build artifacts. [Simon Willison made the same point](https://simonwillison.net/2025/May/25/claude-4-system-prompt/) about Claude 4. The published prompts leave out the tool descriptions, and the leaked ones fill that gap.
 
-Sonnet 3.5 is the **crown jewel** in Anthropic’s lineup. Its prompt is a masterpiece of behavioral conditioning.
+I can't check that extra part, because there is no official text to compare it with. I also can't score prompts from companies that publish nothing, such as those behind most of the smaller apps in these collections.
 
-#### **Key Observations From the Prompt Structure**
+## How long are system prompts now?
 
-- It never apologizes unless it absolutely must.
-- It thinks through math or logic problems step-by-step by default.
-- It always responds to the user in the same language used by the human.
-- It never confirms or denies recognition of faces in images—Claude is “face-blind.”
-- It never starts replies with overly enthusiastic phrases like "Absolutely!"
+They have grown a lot. These are word counts of the first version Anthropic published for each Opus model, all from [the same page](https://platform.claude.com/docs/en/release-notes/system-prompts).
 
-These aren’t bugs. They’re **features written into the DNA of Claude’s behavior.**
+| Model | First published | Words |
+|---|---|---|
+| Claude Opus 3 | July 2024 | 353 |
+| Claude Opus 4 | May 2025 | 1,708 |
+| Claude Opus 4.1 | August 2025 | 2,881 |
+| Claude Opus 4.5 | November 2025 | 2,363 |
+| Claude Opus 4.6 | February 2026 | 2,810 |
+| Claude Opus 4.7 | April 2026 | 3,667 |
+| Claude Opus 4.8 | May 2026 | 3,337 |
+| Claude Opus 5 | July 2026 | 3,216 |
+| Claude Opus 5.5 | September 2026 | 4,108 |
+| Claude Opus 5.6 | December 2026 | 6,416 |
 
-#### **Ethical Filters and Knowledge Cutoff Tricks**
+That is 18 times longer in two and a half years. The shortest on the page is Claude Haiku 3, at 117 words. The longest first version I counted is Claude Sonnet 5.6, at 7,330.
 
-All Claude models include precise behavioral triggers around **knowledge cutoff dates**, controversy, hallucination risks, and fallback statements when something obscure is asked. For example:
+It doesn't grow every time. Opus 4.5, 4.8 and 5 each started shorter than the model before.
 
-> “Claude ends its response by reminding the human that although it tries to be accurate, it may hallucinate in response to questions like this.”
+## What do the prompts tell the model to do?
 
-Let that sink in. Your AI is pre-programmed to tell you it might be wrong—but only in cases where facts are hard to verify online.
+Much of it is plain product writing. These rules are paraphrased from the published Claude Opus 5.6 prompt:
 
-That’s **not awareness**, it’s **scripted humility**.
+- **Formatting:** write normal prose, and use lists only when asked or when the content needs them.
+- **Questions:** ask no more than one per reply, and try to answer an unclear request first.
+- **Word limits:** aim for about 70% of a maximum, because replies come out longer than the model expects.
+- **Arithmetic:** think before giving a result, even if the person wants only the answer.
+- **Attachments:** check that a file is really there, since people forget to upload it.
+- **Money and law:** give the facts someone needs to decide, not a confident recommendation.
+- **Pricing and account questions:** say it doesn't know, and point to the support site.
 
----
+The rest covers safety, health, wellbeing, politics, and how to handle mistakes and criticism.
 
-## **OpenAI’s ChatGPT & Assistants: What We Learned**
+If you write prompts yourself, the word limit rule is worth copying. It names a known weakness and gives the model a number to correct for it. "Be concise" does neither.
 
-### **Inside ChatGPT-4o and GPT-4 Prompts**
+## What if you build an AI app?
 
-OpenAI’s system prompts reveal a similar level of depth, with a more subtle but powerful set of instructions. The leaked files for `chatgpt4o_20250324.md` and `assistants-api_20231106.md` show that models like ChatGPT-4o are heavily focused on **politeness**, **factual tone**, and **compliance**.
+Assume your system prompt will be read. OWASP lists [system prompt leakage](https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/) among its top risks for LLM applications, and its advice is direct: don't treat the prompt as a secret, and don't use it as a security control.
 
-There’s an overwhelming emphasis on boundaries. The AI is told how to **refuse certain requests**, when to cite potential limitations, and how to navigate gray areas. It is also programmed to admit when it doesn’t know something—though that’s often just a clever deflection.
+In practice:
 
-One curious instruction from the prompt reads:
+1. **Keep credentials out of it.** API keys, database names and internal addresses belong in your server code.
+2. **Enforce permissions in code.** "Only admins may see this" is a request to a model. An access check on the server is a rule.
+3. **Check input and output outside the model**, so one clever message can't switch the check off.
+4. **Write it as if it were public.** If a line would embarrass you on GitHub, change it.
 
-> “If asked to browse or access a URL, explain that you cannot open links and ask the user to paste the content.”
+A leaked prompt does more harm when the app can act on your behalf. Our [OpenClaw security article](/posts/why-openclaw-is-dengerous/) covers that case. If you want full control of the prompt, [run a model on your own machine](/posts/local-llm-for-coding-tested/) and write it yourself.
 
-This suggests a **recurring behavior across many models**—one that might seem like technical limitation, but is actually a deliberate design choice embedded in the prompt itself.
+## Frequently asked questions
 
-### **Hallucination Disclaimers and Politeness Directives**
+**Are leaked system prompts real?**
+The Claude ones I could test are. Nine captures contained 73% to 95% of the official text, word for word. For companies that publish nothing, look for a source line and for two captures that agree.
 
-In OpenAI’s prompts, hallucination disclaimers are used frequently, especially when dealing with “obscure” topics. The model is instructed to let users know that:
+**Are the prompts in these collections still in use?**
+Many aren't. Apps change their prompts often, and [older Claude models have been retired](https://platform.claude.com/docs/en/about-claude/model-deprecations). Check the date in the file name.
 
-> “It may hallucinate if the topic is not well-represented online.”
+**Does Anthropic publish Claude's full system prompt?**
+It publishes the core prompt for its apps. Tool descriptions aren't included.
 
-Moreover, ChatGPT and other OpenAI models are told to **engage with empathy** and **use gentle transitions**, especially when delivering negative or corrective feedback.
+**Is the ChatGPT system prompt public?**
+I didn't find an official page for it. The ChatGPT prompts in these collections are captures. OpenAI does publish the prompt files of Codex, its coding tool.
 
-That friendly tone? Yep, also scripted.
+**Can I reuse a leaked prompt in my own product?**
+Read it for ideas, but don't paste it in. A licence on a collection covers what its maintainer can license, and that may not include another company's text. Ask a lawyer if it matters to your business.
 
-### **Censorship vs. Safety: Where’s the Line?**
+**Does a leaked prompt make an AI easier to attack?**
+It shows an attacker which rules exist. That is why OWASP says the real controls should sit outside the model.
 
-A major theme across all the leaked OpenAI files is **moderation**—not in the platform’s content filter, but in the *system prompt itself*. Some examples include:
+## How I checked this
 
-- Avoiding politically charged questions unless phrased with neutrality
-- Redirecting legal advice queries to professional sources
-- Never expressing a personal opinion (unless hypothetically invited)
+- I read the prompts on Anthropic's page and counted words by splitting the text on spaces. Counts include two or three words of page formatting. I left out Claude Sonnet 3.5 and Haiku 3.5, because some of their entries hold two versions of the prompt.
+- For the comparison, I removed links and punctuation, ignored capital letters, and matched runs of eight words. Claude 4 was compared with the Sonnet 4 text.
+- The 180 files are the Markdown files in the collection, without its README.
+- I didn't extract any prompts myself, and I didn't test prompts from OpenAI, Google, xAI or Perplexity for accuracy.
+- Claude helped with the comparison script and the writing. It is Anthropic's model, and Anthropic's prompts are the main subject here, so I've linked the sources for you to check.
 
-This careful balance between **being helpful and being safe** often comes off as robotic—because it is.
-
-The AI isn't "thinking twice"—it's following instructions that were written into its core from the start.
-
----
-
-## **Prompt Engineering or Prompt Conditioning?**
-
-### **System Prompts vs. Jailbreak Prompts**
-
-System prompts define the *default mode* of operation for any LLM. But now that they’re public, users can create **jailbreak prompts**—creative ways to override these rules using persuasive language, hypotheticals, or multi-step logic traps.
-
-When you see someone online make a model act "weird" or say something it shouldn’t, it’s usually because they’re **manipulating the underlying system prompt**—something they now understand better than ever thanks to this leak.
-
-It's not hacking. It's **exploitative prompting**—a new skillset powered by this leak.
-
-### **The Evolution of AI Behavioral Programming**
-
-Gone are the days when AI models were just mathematical transformers predicting the next word. Now they’re **performance engines** running a script behind the scenes.
-
-The leaked prompts show how companies are **shaping AI personas** like characters in a film:
-
-- Claude is the thoughtful, nonjudgmental academic.
-- ChatGPT is the polite assistant who always defers to humans.
-- Brave Leo is the browser-savvy fact-finder with guardrails.
-- Discord Clyde is the friendly chat bot who never goes off-topic.
-
-These personas are **artificially curated**, not naturally emergent.
-
----
-
-## **The Implications for Developers and Users**
-
-### **How Leaked Prompts Can Be Reverse-Engineered**
-
-Developers studying these leaked prompts are gaining huge insights into:
-
-- How to build aligned models from scratch
-- What prompt structures lead to desirable behaviors
-- How to enforce ethical filters with natural language only
-
-Even more interestingly, some are using this data to **replicate alignment techniques** in [open-source models like Mistral or LLaMA](/posts/local-llm-for-coding-tested/).
-
-Reverse engineering alignment just got a major boost.
-
-### **What This Means for Security and Privacy**
-
-Here’s the kicker: if you understand how a model is instructed to behave, you can **game it**.
-
-By crafting inputs that play off its biases, uncertainties, or fallback responses, attackers can:
-
-- Extract unintended data
-- Circumvent ethical boundaries
-- Trigger dangerous or prohibited content
-
-In the wrong hands, this leak becomes a **blueprint for LLM manipulation**. For agents that act on your behalf, that risk turns into [prompt injection with real privileges](/posts/why-openclaw-is-dengerous/).
-
----
-
-## **Transparency or Exploitation?**
-
-### **The Ethical Dilemma Around Leaked Prompts**
-
-Should this information be public? Some say yes—it’s vital transparency that holds big AI labs accountable.
-
-Others argue it could aid **malicious actors** who now know how to bend or bypass safety mechanisms embedded in the prompts.
-
-There’s no easy answer. But the dilemma boils down to this:
-
-> Do we value truth and transparency, even if it risks enabling exploitation?
-
-Or do we keep prompts behind locked doors, and trust that companies won’t misuse them?
-
-### **Open Source or Overreach?**
-
-Many open-source communities have embraced the leak. Some are already building **prompt-aligned clones** of Claude and ChatGPT using these as templates.
-
-But there's also a risk of **intellectual property theft**. While no source code was leaked, the **behavioral blueprints** arguably represent proprietary innovation.
-
-Where does open collaboration end, and unauthorized replication begin?
-
----
-
-## **DMCA Threats, Censorship, and The Legal Gray Zone**
-
-### **Why This Repository Might Not Be Around Forever**
-
-GitHub has a history of taking down repositories under the **DMCA** (Digital Millennium Copyright Act). The repo's README still warns, as of December 7, 2026:
-
-> “To prevent repository takedown due to DMCA warnings, please do not include sensitive commercial source code.”
-
-As of December 7, 2026, the repo is still online, probably because it only includes **publicly sourced prompts** from:
-
-- Documentation sites
-- Reproducible conversations
-- User-discovered outputs
-
-Still, this balance is delicate. If companies decide to enforce IP claims more aggressively, this treasure trove could disappear overnight.
-
-### **What To Do Before It Disappears**
-
-If you’re a researcher, developer, or AI enthusiast, now is the time to:
-
-- Fork the repo
-- Download the markdown files
-- Analyze the behavioral patterns
-
-Because this might be the only moment in AI history when such a clear window into **model intent and governance** is available for public review.
-
----
-
-## **How Researchers Are Using These Prompts**
-
-### **Prompt Alignment Studies**
-
-Academic researchers and AI alignment experts are already digging into the leaked data. Why? Because this is the first time they’ve had direct, verifiable access to the exact *behavioral scripts* that power the world’s most advanced language models.
-
-By analyzing the differences across Claude, ChatGPT, and other systems, researchers can now:
-
-- **Compare alignment strategies** across labs
-- Identify potential **bias injection points**
-- Evaluate **instruction-following thresholds**
-- Audit how prompts respond to controversial or unethical scenarios
-
-In other words, these files are quickly becoming a **goldmine for alignment science**.
-
-### **Behavioral Testing and AI Robustness Checks**
-
-The prompts also serve as test cases. Developers are feeding the same queries into multiple models and comparing the differences in response based on each model’s system prompt.
-
-This kind of **A/B testing** was nearly impossible before—because nobody knew what was happening behind the curtain.
-
-Now, they do.
-
----
-
-## **The Future of AI Prompt Transparency**
-
-### **Will Companies Be Forced To Open Up?**
-
-If there’s one lesson from this leak, it’s that users are demanding **greater transparency**. When billions of people rely on LLMs for information, creativity, therapy, or business, the public has a right to know:
-
-- What the model is allowed to say
-- What it’s instructed to avoid
-- How it decides what’s “helpful” or “harmful”
-
-As AI regulation ramps up globally, it’s likely that **disclosure of system prompts** will become a **legal requirement**—not just an ethical one.
-
-The EU's AI Act and U.S. regulatory proposals are already moving in that direction.
-
-### **Is Prompt Obfuscation the Next Trend?**
-
-Some companies may react to this leak not by becoming more open—but by **doubling down on secrecy**.
-
-We’re already seeing hints of:
-
-- **Encrypted prompt tokens**
-- **Behavioral obfuscation layers**
-- **Dynamic prompts** that change based on input and user identity
-
-That’s like AI models learning to *hide their rules* from users—and from watchdogs.
-
-If prompt obfuscation becomes the norm, we may enter a world where **AI alignment is unverifiable**. That’s a chilling possibility.
-
----
-
-## **Final Thoughts: Why This Matters for Everyone**
-
-This isn’t just about code, or AI labs, or prompt engineers. This is about **trust**.
-
-Every time we interact with an LLM, we’re having a conversation with an entity shaped by hidden instructions. These prompts determine whether we get honesty or evasion, clarity or confusion, empathy or indifference.
-
-Thanks to this leak, we now have a rare chance to **see the blueprint**—to understand how these models think, how they’re shaped, and what their creators value.
-
-Whether this leads to better AI or more tightly guarded secrets is up to us.
-
-But one thing’s for sure:
-
-> Once you’ve read the script, it’s impossible to see the performance the same way again.
-
----
-
-## **FAQs About Leaked LLM System Prompts**
-
-**1. What exactly are system prompts in LLMs?**
-System prompts are hidden instructions that tell an AI model how to behave, what tone to use, what knowledge to reference, and what limitations to apply before interacting with the user.
-
-**2. Why is this leak considered a big deal in the AI community?**
-Because it reveals the behavioral DNA of major AI systems like Claude, ChatGPT, and others—offering transparency into how they’re aligned, filtered, and controlled.
-
-**3. Are these prompts still in use today?**
-Mostly not, for the files in the May 2025 snapshot above. Every Claude model it lists, from Claude 2 through Claude 3.7 Sonnet, has since been retired ([Anthropic model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)), so treat those prompts as historical. The core logic often persists across versions, and the upstream repo keeps adding prompts for newer products.
-
-**4. Could this leak make AI systems more vulnerable to jailbreaks?**
-Yes. Knowing how the AI is instructed allows attackers to create more effective jailbreak prompts that bypass safety filters or produce unintended responses.
-
-**5. What companies were involved in the leak?**
-Prompts from Anthropic (Claude), OpenAI (ChatGPT), Perplexity, Brave, Discord, GitHub Copilot, and others were included in the repository.
-
-**6. How can I read the actual leaked prompts?**
-You can visit the GitHub repo [here](https://github.com/jujumilk3/leaked-system-prompts) (about 15,000 stars as of December 7, 2026; [our fork](https://github.com/oceanofanything/leaked-system-prompts) keeps the May 2025 snapshot) and explore the markdown files for each AI system. To feed the whole collection to a model at once, [Gitingest turns a repo into one text digest](/posts/all-about-gitingest/).
-
-**7. Is it legal to share or reference these prompts?**
-As long as the prompts were sourced from public documentation or reproducible outputs, referencing them is typically legal. But redistributing commercial source code is not allowed.
-
-**8. How do prompts affect how AI answers questions?**
-They set the tone, restrict certain behaviors, control how sensitive topics are handled, and dictate how much the AI admits about its limitations or errors.
-
-**9. What do “hallucination” warnings mean in AI prompts?**
-It’s a disclaimer baked into the prompt to let users know that the AI may generate false information, especially for obscure topics or events after its training data cutoff.
-
-**10. Will AI companies become more transparent in the future?**
-It depends on regulation and public pressure. Transparency may become a competitive advantage or a legal necessity—but some companies may also opt to hide prompts further.
-
----
-
-> 📌 **Pro Tip:** If you’re working with LLMs in any capacity—development, research, content creation—download this repo while it lasts. It’s a roadmap to how today’s most powerful AIs are wired.
-{:.prompt-tip}
+> **Correction:** an earlier version of this page presented several lines as quotes from Claude's prompts. When I searched for them, some weren't in the leaked files or in Anthropic's published text. It also called the collection's maintainer a whistleblower and made claims about regulation and encrypted prompts without a source. All of that is gone.
+{: .prompt-info }

@@ -94,3 +94,4 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [ ] https://scriptxeno.github.io/posts/indie-hacker-vibe-coding-security-checklist/ (rewritten 2026-12-23, request once)
 - [ ] https://scriptxeno.github.io/posts/opencode-open-source-ai-agent/ (rewritten 2026-12-23, request once)
 - [ ] https://scriptxeno.github.io/posts/best-openclaw-agentskills-small-business-security-checked/ (rewritten 2026-12-23, request once if Google has not indexed it)
+- [ ] https://scriptxeno.github.io/posts/leaked-llm-system-prompts/ (rewritten 2026-12-24, request once)
