@@ -13,7 +13,7 @@ image:
 ---
 ## OpenClaw 2026.8.1: what the new security hardening actually fixes
 
-OpenClaw shipped a security-focused release in mid-August 2026, and it is worth checking against what we actually know is broken. We have covered OpenClaw's security problems in detail before, including the specific attack chains and a full hardening checklist, and separately dug into how bad the ClawHub skill marketplace's malicious-skill problem got. So the real question for this release is not whether OpenClaw cares about security, it clearly does, it is whether this update touches any of the specific things that have actually gone wrong.
+OpenClaw shipped a security-focused release in mid-August 2026, and it is worth checking against what we actually know is broken. We have covered OpenClaw's security problems in detail before, including [which settings are open by default and how to lock them down](/posts/why-openclaw-is-dengerous/), and separately dug into how bad the ClawHub skill marketplace's malicious-skill problem got. So the real question for this release is not whether OpenClaw cares about security, it clearly does, it is whether this update touches any of the specific things that have actually gone wrong.
 
 The short version: partly. There is a real, specific fix in one area, a narrower fix than it sounds in another, and the biggest, best-documented risk on this blog is not touched at all.
 
@@ -31,13 +31,13 @@ Three of those six are security-relevant in the sense this blog cares about. The
 
 This is the change that matters most. Before this release, a secret pulled from OpenClaw's shared credential store could, under the wrong conditions, get substituted into a request going to a host nobody had actually authorized it for. That is what the release notes call sentinel substitution: the agent holds a secret behind a placeholder token, and if that placeholder gets resolved against the wrong destination, plaintext credentials go out over the wire to somewhere they were never scoped to reach.
 
-2026.8.1 binds each shared-store secret to an exact HTTPS destination host, enforced consistently across the CLI, the Gateway RPC layer, and the Control UI. If the destination does not match, substitution fails closed instead of leaking. That is a direct answer to the secrets and identity mismanagement risk in our original security guide, and it is also a meaningful backstop against the specific attack chain described there: prompt injection tricking an agent into posting credentials to an attacker-controlled endpoint. Host binding does not stop the injection itself, but it does mean a successfully injected instruction can no longer walk a scoped secret out to an arbitrary destination. That is a real, useful fix, not a cosmetic one.
+2026.8.1 binds each shared-store secret to an exact HTTPS destination host, enforced consistently across the CLI, the Gateway RPC layer, and the Control UI. If the destination does not match, substitution fails closed instead of leaking. That is a meaningful backstop against one specific attack: prompt injection tricking an agent into posting credentials to an attacker-controlled endpoint. Host binding does not stop the injection itself, but it does mean a successfully injected instruction can no longer walk a scoped secret out to an arbitrary destination. That is a real, useful fix, not a cosmetic one.
 
 ### Browser extension relay security: narrower than it sounds
 
 The second security item requires canonical 64-character relay secrets and validated WebSocket pairing URLs for the browser extension, and it rechecks tab-group consent at the extension edge before any command that claims authority over an existing browser tab.
 
-Read the earlier post's browser automation section again and the gap becomes clear. That writeup was about a malicious web page hiding a form or token in the DOM that the agent copies out while performing a legitimate-looking click, the semantic-snapshot abuse case. What 2026.8.1 hardens is who is allowed to pair with the agent as its browser extension in the first place, and what it can command against a tab it already controls. That is a real gap worth closing since a weak pairing secret or a spoofed relay could let something other than your actual browser extension issue commands, but it does nothing for a malicious page's content being read and acted on by an otherwise correctly paired extension. If your threat model is attacker-controlled web content tricking your agent, this release does not move that needle.
+There is a second browser risk that this does not cover: a malicious web page that hides instructions or a form in its content, which the agent then reads and acts on while doing something that looks legitimate. What 2026.8.1 hardens is who is allowed to pair with the agent as its browser extension in the first place, and what it can command against a tab it already controls. That is a real gap worth closing since a weak pairing secret or a spoofed relay could let something other than your actual browser extension issue commands, but it does nothing for a malicious page's content being read and acted on by an otherwise correctly paired extension. If your threat model is attacker-controlled web content tricking your agent, this release does not move that needle.
 
 ### The ClawHub problem: still not addressed
 
@@ -45,7 +45,7 @@ This is the part worth being blunt about. The one plugin-related change in 2026.
 
 That is the opposite of the fix the marketplace actually needs. Our [guide to vetting ClawHub skills](/posts/best-openclaw-agentskills-small-business-security-checked/) walked through the real numbers: hundreds to over a thousand confirmed-malicious skills depending on which audit and which month, a wave researchers called ClawHavoc, and prompt injection payloads found in over a third of sampled skills in at least one study. None of that gets safer in 2026.8.1. A malicious skill already listed on ClawHub, or one uploaded tomorrow under a name close to something popular, installs through the same trusted, frictionless path this release deliberately left alone. If you are relying on this release to make ClawHub installs safer by default, it does not. The checklist in that post, check the repo, check the publisher's history, check the permissions against the stated job, is still the actual defense, not anything shipped here.
 
-Our broader [security deep dive](/posts/why-openclaw-is-dengerous/) also flagged exposed and misconfigured public-facing instances as a risk category, largely a deployment and configuration problem rather than something a single release patches. Nothing in the 2026.8.1 notes addresses that either. Prompt injection itself, as a class of vulnerability distinct from what an injected instruction can then do with a leaked secret, got its own fix back in version 2026.4.23, months before this release. 2026.8.1 does not reopen or extend that work, it just happens to sit downstream of it.
+Our [security guide](/posts/why-openclaw-is-dengerous/) also covers exposed and misconfigured public-facing instances as a risk category, largely a deployment and configuration problem rather than something a single release patches. Nothing in the 2026.8.1 notes addresses that either. Prompt injection itself has no complete fix. Earlier releases narrowed it: [2026.4.23](https://github.com/openclaw/openclaw/releases/tag/v2026.4.23), for example, stopped WhatsApp contact names and group names from reaching the model as plain instructions. The project's [security policy](https://github.com/openclaw/openclaw/blob/main/SECURITY.md) still says to assume that content can manipulate the model.
 
 ### Should you update for this
 
@@ -67,13 +67,13 @@ No. The release explicitly keeps ClawHub, bundled, and official-catalog installs
 It ties each stored secret to the exact HTTPS host it is allowed to be sent to. If something tries to send that secret somewhere else, the request fails instead of leaking the credential in plaintext.
 
 **Does this release fix prompt injection?**
-Not directly, and it did not need to, since that was addressed separately in version 2026.4.23. What 2026.8.1 adds is a backstop that limits what a successful injection can do with a scoped secret.
+No, and no release fully does. Earlier versions closed off some of the ways in. What 2026.8.1 adds is a backstop that limits what a successful injection can do with a scoped secret.
 
 **Does the browser extension fix stop malicious web pages from tricking my agent?**
-No. It secures the pairing between the extension and the agent and rechecks consent for tab-authority commands. It does not filter or sanitize page content, which is the actual mechanism behind the DOM-based attack chain in our original security guide.
+No. It secures the pairing between the extension and the agent and rechecks consent for tab-authority commands. It does not filter or sanitize page content, so an agent can still be tricked by what it reads on a page. Our [OpenClaw security guide](/posts/why-openclaw-is-dengerous/) covers how to limit the damage.
 
 **Where should I look for the full picture on OpenClaw security?**
-Start with our [security deep dive](/posts/why-openclaw-is-dengerous/) for the full risk model and hardening checklist, and our [ClawHub skill-vetting guide](/posts/best-openclaw-agentskills-small-business-security-checked/) if you are specifically evaluating skills to install.
+Start with our [OpenClaw security guide](/posts/why-openclaw-is-dengerous/) for the default settings and a locked-down config, and our [ClawHub skill-vetting guide](/posts/best-openclaw-agentskills-small-business-security-checked/) if you are specifically evaluating skills to install.
 
 ### Sources
 
@@ -82,4 +82,4 @@ Start with our [security deep dive](/posts/why-openclaw-is-dengerous/) for the f
 - Unit 42 (Palo Alto Networks), OpenClaw's skill marketplace and the emerging AI supply chain threat: https://unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk/
 - Silverfort, ClawHub vulnerability enables attackers to manipulate rankings to become the number one skill: https://www.silverfort.com/blog/clawhub-vulnerability-enables-attackers-to-manipulate-rankings-to-become-the-number-one-skill/
 - openclaw/clawhub GitHub issue #129, security: malicious skills, GitHub persistence, downstream security effects: https://github.com/openclaw/clawhub/issues/129
-- Notra, OpenClaw changelog February 21-28 2026: prompt injection fix, secrets management: https://www.usenotra.com/changelog/openclaw/prompt-injection-fix-secrets-management-and-android-feishu-expansion
+- OpenClaw 2026.4.23 release notes: https://github.com/openclaw/openclaw/releases/tag/v2026.4.23

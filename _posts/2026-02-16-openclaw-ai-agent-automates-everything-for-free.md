@@ -119,7 +119,7 @@ openclaw security audit
 openclaw update
 ```
 
-There's a longer list of settings, with ways to spot trouble, in [Why OpenClaw is a security risk](/posts/why-openclaw-is-dengerous/).
+For a locked-down config, ways to spot trouble and what to do if it's hacked, see my [OpenClaw security guide](/posts/why-openclaw-is-dengerous/).
 
 ## Should you use it?
 
