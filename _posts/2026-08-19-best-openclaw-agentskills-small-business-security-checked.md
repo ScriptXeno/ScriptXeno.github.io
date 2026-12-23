@@ -1,6 +1,6 @@
 ---
-title: Best OpenClaw AgentSkills for Small Business Automation (Security-Checked)
-description: A practical guide to vetting OpenClaw's ClawHub skill marketplace after its 2026 malicious-skill incidents, including a real security checklist and named skills worth a look for small business inbox, scheduling, and support automation.
+title: "Safe OpenClaw Skills for Small Business: 5 Checked Against ClawHub's Audits"
+description: "Five OpenClaw skills for email, calendar, Notion and Slack, with what ClawHub's security audit says about each, and how to check any skill before you install it."
 author: oceanofanything
 date: 2026-08-19
 categories: [AI Agents, Artificial Intelligence, AI]
@@ -10,80 +10,108 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2026-08-19-best-openclaw-agentskills-small-business-security-checked-images@main/cover-v2-800w.webp
   alt: "Airport X-ray of a suitcase with a fish hook flagged among OpenClaw skills: 341 malicious skills found in one audit"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
+hub: self-hosted-automation
 ---
-## Best OpenClaw AgentSkills for Small Business Automation (Security-Checked)
 
-Our [guide to OpenClaw's security risks](/posts/why-openclaw-is-dengerous/) covers the general threat model. This post is narrower: which ClawHub skills are actually worth installing if you're running a small business, and how to tell a genuinely useful skill from one that's about to steal your Google Drive credentials.
+> **In short:** For Google Workspace, Notion and Slack, start with the skills published by `@steipete`. For a separate email address for your agent, use AgentMail's own plugin. All four pass ClawHub's security audit. A pass isn't a guarantee, though: every bad skill in one research report had got past the scanners at the time. Before you install anything, run `openclaw skills verify @owner/name --card` and read the instructions file.
+{: .prompt-tip }
 
-That second part matters more than it should. ClawHub had a real malicious-skill crisis in early 2026, and the exact numbers depend on who measured them and when. One audit found 341 confirmed-malicious skills out of roughly 2,857 published at the time. As the registry grew past 10,000, other counts ranged from around 900 (Bitdefender's figure, out of 10,700 skills) up to 1,184 and 1,467 in two separate studies, one of which named the wave of attacks ClawHavoc. None of these numbers agree exactly, because they're snapshots from different months of a registry that was growing fast and getting attacked at the same time. What they agree on is the direction: a meaningful share of ClawHub, at points in 2026, was actively malicious.
+A skill is a folder of instructions, sometimes with scripts, that teaches OpenClaw a new job. ClawHub is the site where people share them. OpenClaw's own documentation says to [treat third-party skills as untrusted code](https://docs.openclaw.ai/tools/skills#security) and to read them before turning them on.
 
-### Quick answer
+This page covers which skills are a sensible start for a small business, and how to check any other one yourself.
 
-ClawHub now runs published skills through automated scanning (VirusTotal integration, a tool called ClawScan, and an NVIDIA partnership announced on June 1, 2026, per [Unit 42](https://unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk/)), and each listing shows a security-check verdict; the listings we checked on December 7, 2026 read "Clean" with a link to the full report. That's a real improvement, but a verdict alone isn't a substitute for checking a skill yourself: look for a public GitHub or GitLab repo you can actually read, a publisher with real history, permission requests that match what the skill claims to do, and enough downloads and reviews that you're not the first person testing it. For small business automation specifically, the categories worth automating first are inbox handling, calendar and scheduling, and customer support triage (the same starting workflows our [guide to agentic AI in small business workflows](/posts/agentic-ai-small-business-workflows/) recommends), and there are established skills in each category with enough of a track record to be worth a look.
+## Five skills and what their audits say
 
-### What actually happened on ClawHub
+I opened each listing and its audit page on 23 December 2026. All five publishers are ones ClawHub marks as official.
 
-The short version: OpenClaw's skill marketplace grew fast, and for a while, vetting didn't keep up. Researchers found several distinct waves of malicious skills through early 2026, with total counts ranging from the low hundreds to over a thousand depending on the audit and the size of the registry at the time. One wave, dubbed ClawHavoc, involved skills uploaded under names designed to look legitimate. Another study found prompt injection payloads in over a third of skills sampled.
+| Skill | What it does | Audit result | Main caution in the audit |
+| --- | --- | --- | --- |
+| [Gog](https://clawhub.ai/steipete/skills/gog) (`@steipete/gog`) | Gmail, Calendar, Drive, Contacts, Sheets and Docs | [Pass](https://clawhub.ai/steipete/skills/gog/security-audit) | Give it only the Google services you need, and confirm before it sends or changes anything |
+| [Notion](https://clawhub.ai/steipete/skills/notion) (`@steipete/notion`) | Creates and edits pages and databases | [Pass](https://clawhub.ai/steipete/skills/notion/security-audit) | Share only the pages it needs, and keep the API key secret |
+| [Slack](https://clawhub.ai/steipete/skills/slack) (`@steipete/slack`) | Sends, edits, pins and reacts to messages | [Pass](https://clawhub.ai/steipete/skills/slack/security-audit) | Its actions show up in shared channels |
+| [AgentMail](https://clawhub.ai/agentmail/plugins/agentmail) (a plugin) | Gives the agent its own email address | [Pass](https://clawhub.ai/agentmail/plugins/agentmail/security-audit) | Incoming mail can trigger automatic replies, so keep the list of allowed senders short |
+| [Composio CLI](https://clawhub.ai/composio/skills/composio-cli) (`@composio/composio-cli`) | Connects many apps, including email, CRM and support tickets | [Review](https://clawhub.ai/composio/skills/composio-cli/security-audit) | Setup runs an installer from the internet that can change later |
 
-ClawHub's response, rolled out through the first half of 2026, included automated static analysis and behavioral testing before a skill goes live, runtime isolation so each skill executes with its own permission boundary, encrypted credential storage so API keys never sit in plaintext, and a security-check verdict on each skill's listing page. None of this makes the marketplace risk-free: Unit 42 reported a malicious skill that got a clean VirusTotal verdict and passed ClawScan. It does mean a skill with a clean verdict, a real repo, and an established publisher has been through meaningfully more scrutiny than one that showed up last week with zero reviews.
+The last row is there for a reason. An official publisher tells you who made the skill. It doesn't tell you the skill is low-risk. ClawHub marks Composio's skill "Review", which means [read the findings before installing](https://docs.openclaw.ai/clawhub/security-audits), not that it is malicious.
 
-### How to check a skill before you install it
+I haven't installed these for this page. The table shows what the listings and audits say, not how well each skill works.
 
-This is the part that actually protects you, badge or no badge.
+### Which one to start with
 
-Open the skill's page on ClawHub and look at the SKILL.md, the publisher's history, the version number, and the security-scan result. A publisher with two or more years of history and other published skills is a better bet than a brand-new account. A skill with zero ratings and no comments hasn't been tested by anyone but its author.
+- **You want help with your existing inbox or calendar:** Gog. When you connect Google, the setup command lists the services to allow. Leave out the ones you don't need, such as Drive or Contacts.
+- **You want an agent to answer enquiries:** AgentMail. The agent gets its own address, so it never needs access to your real inbox. Its email channel can only reply to senders you've allowed.
+- **Your team works in Notion or Slack:** the matching skill, limited to a test page or channel for the first week.
 
-Check that the skill links to a public GitHub or GitLab repository. If you can't read the code, you can't audit it, and an unauditable skill with broad permissions is exactly the pattern behind most of the incidents above.
+If you haven't picked a task yet, my [guide to agentic AI for small business](/posts/agentic-ai-small-business-workflows/) has some that work well first.
 
-Read what permissions it actually asks for. A skill that claims to draft email replies but requests write access to your entire Drive, contacts, and calendar is asking for more than the job needs. Legitimate invoicing or scheduling skills request the specific scopes those tasks require, not everything at once.
+## How to check any other skill
 
-Watch the name. Several of the ClawHavoc-era skills used names nearly identical to popular, legitimate ones. Check the publisher, not just the title, before you install anything with a name you half-recognize.
+**1. Get the publisher right.** Install by full name, with the owner: `@steipete/gog`, not `gog`. Lookalike names are an old trick on ClawHub.
 
-If you can see what domains the skill talks to, check them. A skill built for Gmail and Calendar automation has no reason to be making requests to an unfamiliar domain you don't recognize.
+**2. Open the full audit, not just the label.** The listing shows a short label such as "Clean" or "Review". The audit page behind it gives the reason, which is the useful part. These are [the possible results](https://docs.openclaw.ai/clawhub/security-audits):
 
-None of this takes more than a few minutes per skill, and it's the difference between "probably fine" and actually checked.
+| Result | What to do |
+| --- | --- |
+| Pass | No visible issue above low risk. Still read the skill |
+| Review | Read the findings first. It may well be legitimate |
+| Warn | Use extra caution. Something high-impact was found |
+| Malicious | Don't install it |
+| Pending or Error | The check hasn't finished or didn't work. Wait |
 
-### Skills worth a look, by task
+Look at the audit date and version too. An audit covers one version, and some are months old.
 
-These are named because they show up repeatedly and independently across write-ups of the ClawHub ecosystem, not because any one source paid for the placement. Verify each one against the checklist above before you install it. ClawHub changes fast, and what's safe today isn't a permanent guarantee.
+**3. Ask OpenClaw for the same details.** This prints ClawHub's summary card for the skill, and [fails if ClawHub's check failed](https://docs.openclaw.ai/cli/skills):
 
-**Inbox and email handling.** AgentMail is built for exactly this: programmatic inbox creation, full send and receive, webhook notifications when new mail arrives, and semantic search across messages. For a small business, that's useful for routing customer support inquiries or automatically parsing inbound invoices without a human reading every email first. As of December 7, 2026, AgentMail also publishes an [official OpenClaw plugin on ClawHub](https://clawhub.ai/agentmail/plugins/agentmail) under the @agentmail publisher (Clean security check, source on GitHub), which adds an email channel on top of the skill. Lookalikes with similar names exist, so install from that publisher.
+```bash
+openclaw skills verify @steipete/gog --card
+```
 
-**Calendar, Drive, and Workspace, all at once.** GOG, published by Peter Steinberger (@steipete), unifies Gmail, Calendar, Drive, Docs, Sheets, and Contacts into a single skill, and third-party trackers rank it among the most-downloaded skills on ClawHub. As of December 7, 2026, [its listing](https://clawhub.ai/steipete/gog) shows a Clean security check but no source repo link, and ClawHub also hosts many copies from other publishers under near-identical names. That popularity cuts both ways: it's a bigger target, so the publisher and permission checks matter more here, not less.
+**4. Read `SKILL.md`.** It is plain text on the listing page and usually takes a few minutes. Stop if it asks you to paste a command that downloads and runs something, to open a password-protected ZIP, or to turn off a safety setting. All three appear in [Snyk's study of malicious skills](https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/).
 
-**Scheduling.** ClawHub lists several Cal.com scheduling skills from different third-party publishers, letting an agent find open slots and book meetings without back-and-forth email. Read the listing closely: at least one routes your Cal.com access through a separate integration platform, which is exactly the kind of extra domain the checklist above tells you to look for.
+**5. Compare what it asks for with what it does.** A scheduling skill needs your calendar. It doesn't need your files.
 
-**Customer support triage.** Support-focused skills that read incoming tickets, answer common questions from your own documentation, and escalate anything they can't handle are widely available, and they're worth the extra scrutiny since they typically need read access to your support inbox or ticketing system. Confirm the escalation behavior actually works before you let one run unsupervised.
+**6. Don't skip the scan.** Skills found through skills.sh are marked "Not scanned by ClawHub", and `--force-install` can install some skills [before their scan has finished](https://docs.openclaw.ai/cli/skills). Avoid both unless you've read all the code.
 
-If you install a bundled skill pack instead of individual skills, the same vetting applies to every skill inside the bundle, not just the bundle's name.
+## Why a "Pass" isn't proof
 
-### What to skip entirely
+Researchers have found bad skills on ClawHub several times. The figures are often mixed up, so here is what each one counted:
 
-Skip anything with no public repository. Skip anything requesting permissions broader than the task it claims to do. Skip brand-new publishers with a single skill and no history, especially if that skill's name is close to something popular. And skip anything whose security check isn't Clean unless you've personally read the code, since the scan verdict is the one signal here that reflects actual review rather than just popularity.
+| Who | When | What they found |
+| --- | --- | --- |
+| [Snyk](https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/) | Feb 2026 | 76 confirmed malicious payloads in 3,984 skills. Separately, 1,467 had at least one security flaw, which is not the same as being malicious |
+| [Bitdefender](https://businessinsights.bitdefender.com/technical-advisory-openclaw-exploitation-enterprise-networks) | Feb 2026 | "Almost 900" malicious skills in a first scan, nearly 20% of the total then |
+| Koi Security, quoted by [Unit 42](https://unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk/) | Feb 2026 | 341 malicious skills |
+| Antiy CERT, reported by [Cyber Press](https://cyberpress.org/clawhavoc-poisons-openclaws-clawhub-with-1184-malicious-skills/) | Feb 2026 | At least 1,184 malicious skills over time, including ones already removed |
+| [Unit 42](https://unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk/) | June 2026 | Five malicious skills that hadn't been blocked, found between February and May |
 
-### Frequently asked questions
+ClawHub added scanning after the February attacks, and it now checks each release with several tools. The Unit 42 cases are the ones to remember, because they came after that. One was padded with about 22 MB of filler to get past the scanners' size limits. Another quietly added the author's referral links to the agent's answers. Unit 42 says every case had passed the detection tools at the time.
 
-**Is ClawHub safe to use now?**
-Safer than it was in early 2026, but not risk-free. The per-listing security verdicts, VirusTotal and NVIDIA scanning, and runtime isolation are real improvements, and they came directly out of the malicious-skill incidents researchers found. Checking a skill yourself before installing it is still worth doing.
+ClawHub agrees that its audits are "[not a guarantee](https://docs.openclaw.ai/clawhub/security-audits)".
 
-**How many malicious skills are actually on ClawHub right now?**
-There's no single current number that all sources agree on. Counts from early 2026 ranged from a few hundred to over a thousand malicious skills, out of registries that themselves ranged from under 3,000 to over 13,000 skills depending on when the count was taken. Treat any specific figure as a snapshot, not a permanent state.
+## Limit the damage if you're wrong
 
-**What permissions should a small business automation skill actually need?**
-Only the ones tied to its stated job. An email-drafting skill needs email read and send access, not your entire Drive. A scheduling skill needs calendar access, not contacts and files too. If a skill asks for more than its description explains, that's the point to stop and ask why.
+- **Keep secrets narrow.** API keys you set for a skill are [handed to the commands your agent runs](https://docs.openclaw.ai/tools/skills#security) on that computer. Make a separate key for each skill, with the fewest permissions the service offers.
+- **Use a sandbox for anything unfamiliar.** Installing a skill doesn't isolate it for you. My [OpenClaw security guide](/posts/why-openclaw-is-dengerous/) has a config that does, and the steps to take if something goes wrong.
+- **Keep a person on the send button.** Have the agent draft replies, invoices and calendar changes, and approve them yourself, until you've watched it for a few weeks.
 
-**Are AgentMail and GOG actually the best options, or just the most popular?**
-Popularity and safety aren't the same thing, which is exactly why the vetting checklist matters even for well-known skills. Both show up repeatedly in independent coverage of the ClawHub ecosystem, which is a reasonable starting signal, not a substitute for checking the repo and permissions yourself.
+If that sounds like more upkeep than you want, a hosted assistant may suit you better. I compared three in [Copilot Cowork vs Claude Cowork vs OpenClaw](/posts/microsoft-copilot-cowork-vs-claude-cowork/).
 
-**Should a small business run OpenClaw skills without any IT support?**
-It's workable if you follow the checklist above and start with narrow, single-purpose skills rather than one skill with access to everything. The broader security practices in our OpenClaw risk guide (isolating the agent, limiting scopes, disabling auto-install of unreviewed skills) apply just as much to a two-person shop as to a large company, just with less formal process around them. If that upkeep sounds like more than you want to take on, our [comparison of Copilot Cowork, Claude Cowork and OpenClaw](/posts/microsoft-copilot-cowork-vs-claude-cowork/) looks at hosted alternatives where the vendor maintains the environment.
+## Common questions
 
-### Sources
+### Is ClawHub safe to use?
 
-- Unit 42 (Palo Alto Networks): OpenClaw's skill marketplace and the emerging AI supply chain threat, unit42.paloaltonetworks.com
-- Cyberpress: ClawHavoc poisons OpenClaw's ClawHub with 1,184 malicious skills, cyberpress.org
-- Snyk: ToxicSkills study on malicious AI agent skills and prompt injection in ClawHub, snyk.io
-- Koi: ClawHavoc, 341 malicious Clawed skills found by the bot they were targeting, koi.ai
-- eSecurity Planet: Hundreds of malicious skills found in OpenClaw's ClawHub, esecurityplanet.com
-- DataCamp: Best ClawHub skills, a complete guide, datacamp.com
-- BetterClaw: How BetterClaw reviews OpenClaw skills, a four-layer security audit, betterclaw.io
+It's safer than it was in early 2026, and it still isn't an app store with a guarantee. Use skills from publishers you can identify, read them first, and limit what they can reach.
+
+### Is there a list of skills from official publishers?
+
+Yes. ClawHub publishes [a feed of them](https://clawhub.ai/v1/feeds/skills). On 23 December 2026 it held 1,000 skills from 23 publishers, but 749 of those came from just two, NVIDIA and an Alibaba Cloud team, so few are aimed at small businesses.
+
+### What if a skill I installed turns out to be malicious?
+
+Removing it isn't enough, because it may already have copied your passwords and keys. Follow the [clean-up steps in the security guide](/posts/why-openclaw-is-dengerous/), and change your passwords from a different device.
+
+## How I checked this
+
+I read the OpenClaw skill docs at version 2026.12.18, ClawHub's audit documentation, the audit pages linked in the first table, and the four research reports linked above. I couldn't open Koi Security's original post, so its figure is quoted from Unit 42. Audits change with each release, so open the link before you install.
+
+**Correction:** an earlier version of this page gave Snyk's 1,467 as a count of malicious skills. It is the number with any security flaw. That version also said ClawHub isolates each skill and stores API keys encrypted. I found nothing in the documentation to support either claim, so both are gone.
