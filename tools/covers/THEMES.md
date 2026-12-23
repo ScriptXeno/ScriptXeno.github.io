@@ -116,3 +116,4 @@ colour); never copy a pin or someone else's artwork. Build in HTML/CSS with `cov
 | are-hugging-face-models-safe (Feb 12) | Four dark forks standing on lilac, one holding a gherkin (the measured 23% with a pickle file), Chicle headline | 1960s Scandinavian kitchen posters, cut-paper cutlery, 2026-12-23 |
 | hugging-face-no-license (Feb 14) | Seven food tins on a teal shelf against yellow, four with no paper label (4 of 7 = the measured 57.1%), Galindo headline | 1950s grocery advertising, 2026-12-23 |
 | self-hosted-apps-no-longer-maintained (Feb 16) | Three potted plants on a sill against coral, one dead (322 of 979 = one in three stopped), Chelsea Market headline | mid-century botanical wallpaper, 2026-12-23 |
+| npm-pypi-packages-no-longer-maintained (Feb 18) | Cardboard parcel under a glass bell jar on an oxblood museum plinth, brass ARCHIVED plate, pistachio wall, Abril Fatface headline | Victorian natural-history cloches, 1970s museum posters, 2026-12-23 |
