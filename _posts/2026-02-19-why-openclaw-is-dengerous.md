@@ -20,7 +20,7 @@ This guide covers the settings. For what OpenClaw is and what its 723 published 
 
 ## What can go wrong
 
-OpenClaw can run commands, read files, use a browser and send messages as you. The project's own [threat model](https://docs.openclaw.ai/gateway/security/trust-model) says most failures aren't clever exploits. Someone messages the bot, and the bot does what they ask. These four have all happened:
+OpenClaw can run commands, read files, use a browser and send messages as you. The project's own [threat model](https://docs.openclaw.ai/gateway/security/trust-model) says most failures aren't clever exploits. Someone messages the bot, and the bot does what they ask. These four are all on record:
 
 - **An email gave away a private key.** The head of Archestra.AI sent an email with hidden instructions to an inbox that OpenClaw was connected to, then asked the bot to check the mail. It handed over a private key from the computer, [Kaspersky reports](https://www.kaspersky.com/blog/openclaw-vulnerabilities-exposed/55263/).
 - **Installs were left open to the internet.** In late January 2026 a researcher found nearly a thousand that anyone could reach without a password, according to the same Kaspersky article. Another researcher reportedly got into some and found API keys, bot tokens and chat histories.
