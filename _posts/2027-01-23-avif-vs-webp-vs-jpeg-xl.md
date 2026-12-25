@@ -144,6 +144,10 @@ About 66 in `avifenc`. Most photos fell between 58 and 73.
 
 Start from the original if you have it. Converting a compressed JPEG again loses a little more detail, and part of the saving goes to storing the JPEG's own flaws.
 
+### How do I convert a few images without installing anything?
+
+A browser converter is enough. [ToolsPix's WebP converter](https://toolpixs.com/tools/webp-converter) turns JPEG and PNG files into WebP, or WebP back into JPEG or PNG. I ran a test JPEG through it and saw no upload request: the browser did the work. It uses one fixed quality setting and doesn't make AVIF, so for a whole site use the encoders above and choose the quality yourself. (ToolsPix and this blog link to each other. Nobody paid for this.)
+
 ### Does Chrome support JPEG XL?
 
 Yes, from version 155. In versions 145 to 154 it was there but switched off.
