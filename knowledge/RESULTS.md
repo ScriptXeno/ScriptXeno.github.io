@@ -51,3 +51,7 @@ Data-backed roundup (11,223 new repos, top 300 activity-checked, 14 picks). Time
 - Late night, one more: OpenClaw skills guide rewritten around five named skills with their live ClawHub audit results. Corrected on the page: 1,467 is Snyk's count of flawed skills, not malicious ones (76); the claims that ClawHub isolates skills and encrypts keys had no source. Measure 2027-01-20.
 - 24 December, one more: leaked system prompts rewritten with our own accuracy test (nine captured Claude prompts hold 73% to 95% of the official text; 18 of 39 files in the collection came from Anthropic's own page) and the growth of the Opus prompts. Invented prompt quotes removed and declared on the page. 3 outside links before, 13 now. Unknown to Google before; measure 2027-01-20.
 - 24 December: the "How I run this blog" page corrected. Statements about who writes the posts that were no longer true came out, the post count and cover process were brought up to date, and six source links were added (none before).
+
+## 2026-12-25 — Post: contribute to open source without coding (scheduled 2027-01-07)
+
+16 tasks for people who don't write Rust, from the 38 open tasks of our four tools, plus one ShoutingToad rule written and tested with 1.4.1 (first version flagged 2 of 2 test pages, the corrected one 1 of 2). The Linux email client post moved from 7 January to 20 February. No measurement yet. Time: about 1 h.
