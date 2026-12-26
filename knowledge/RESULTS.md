@@ -55,3 +55,7 @@ Data-backed roundup (11,223 new repos, top 300 activity-checked, 14 picks). Time
 ## 2026-12-25 — Post: contribute to open source without coding (scheduled 2027-01-07)
 
 16 tasks for people who don't write Rust, from the 38 open tasks of our four tools, plus one ShoutingToad rule written and tested with 1.4.1 (first version flagged 2 of 2 test pages, the corrected one 1 of 2). The Linux email client post moved from 7 January to 20 February. No measurement yet. Time: about 1 h.
+
+## 2026-12-26 — Pre-publication recheck: open-source AI coding agents (goes live 2026-12-28)
+
+Figures were from 8 December. The recheck found that Cline is joining Replit (sign-ups closed 16 December, credits and ClinePass end 15 January 2027), so the VS Code pick changed to Kilo Code; Kilo's 5% credit fee is gone; stars, releases and the cover now show 26 December. The two live posts that recommend Cline got a note. No measurement. Time: about 15 min.

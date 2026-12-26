@@ -30,8 +30,8 @@ h1 span{display:block;color:var(--red)}
 .row.dead .s{font:500 17px var(--body);color:var(--red);text-align:right}
 .foot{position:absolute;left:82px;right:16px;bottom:16px;font:400 15px var(--body);color:var(--muted)}
 """
-    rows = [('OpenCode', 'MIT', '231,727'), ('Codex CLI', 'Apache-2.0', '137,601'), ('Pi', 'MIT', '126,165'),
-            ('OpenHands', 'MIT', '95,122'), ('Cline', 'Apache-2.0', '72,114'), ('Goose', 'Apache-2.0', '57,425')]
+    rows = [('OpenCode', 'MIT', '236,395'), ('Codex CLI', 'Apache-2.0', '140,075'), ('Pi', 'MIT', '129,722'),
+            ('OpenHands', 'MIT', '96,388'), ('Cline', 'Apache-2.0', '72,357'), ('Goose', 'Apache-2.0', '58,239')]
     rs = ''.join(f'<div class="row"><span class="n">{i}</span><span class="a">{a}</span><span class="l">{l}</span><span class="s">{s}</span></div>'
                  for i, (a, l, s) in enumerate(rows, 1))
     rs += '<div class="row dead"><span class="n">7</span><span class="a">Roo Code</span><span class="l">Apache-2.0</span><span class="s">shut down 2026</span></div>'
@@ -39,7 +39,7 @@ h1 span{display:block;color:var(--red)}
 <div class="sub">The open-source AI coding agents worth using, with licenses, local models and MCP support.</div>
 <div class="marks">{svg("opencode", 30, "var(--ink)")}{svg("cline", 32, "var(--ink)")}{svg("qwen", 32, "var(--ink)")}{svg("ollama", 32, "var(--ink)")}{svg("claude", 30, "var(--ink)")}<span class="t">9 agents checked</span></div>
 <div class="book"><div class="hd"><span></span><span>Agent</span><span>License</span><span style="text-align:right">GitHub stars</span></div>{rs}
-<div class="foot">Stars pulled with gh api on December 8, 2026</div></div>"""
+<div class="foot">Stars pulled with gh api on December 26, 2026</div></div>"""
     return page(fonts, css, body)
 
 if __name__ == '__main__':
