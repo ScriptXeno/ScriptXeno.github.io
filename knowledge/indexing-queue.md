@@ -97,3 +97,4 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [x] https://scriptxeno.github.io/posts/leaked-llm-system-prompts/ (rewritten 2026-12-24, requested 2026-12-24 19:00-19:20)
 - [x] https://scriptxeno.github.io/posts/how-i-run-this-blog-claude-code-mcp-server/ (corrected 2026-12-24, requested 2026-12-24 19:00-19:20)
 - [x] https://scriptxeno.github.io/posts/local-dev-checks-json-regex-jwt/ (live 2026-12-24, requested 2026-12-24 19:00-19:20)
+- [x] https://scriptxeno.github.io/posts/best-free-email-clients/ (live 2026-12-26, requested 2026-12-26 10:00)
