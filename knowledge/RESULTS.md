@@ -67,3 +67,7 @@ A check of 664 facts in the 65 posts dated before 28 October found 29 that diffe
 ## 2026-12-28: Fact corrections in 23 posts, docker-mailserver guide moved to version 18
 
 Second part of the 27 December fact check. Each fact was confirmed at the maker's page or GitHub first. The largest: the docker-mailserver guide now covers 18.0.1 (security fix for every version since 10.3.0), and its config download works again (the project removed `mailserver.env` from master on 26 December). Also corrected: Zapier's app count and default AI tier, n8n's integration count and licence wording, Make's plan names (its pricing page refuses scripts, so the 3 December figures stay, with a note that the help centre still lists Core, Pro and Teams), stars and releases of 11 coding agents, ClawHub's free-skills rule, HyperFrames HDR limits. Not adopted: "25 MB message limit" for docker-mailserver; the 18.0.1 source still says 10 MB. No measurement. Time: about 40 min.
+
+## 2026-12-28: Google Maps Scraper Kit review rewritten for version 2
+
+The September review described a Docker wrapper around gosom's scraper. Version 2 has its own engine, no Docker, AGPL on the main branch (release 2.3.2 is still MIT), and has merged outside fixes. Rewritten from the repo, licence files and pull requests; about 1,500 words instead of about 3,000, new cover text. Not hands-on, and the page says so. Compare Google and Bing landings on 2027-01-25. Time: about 20 min.

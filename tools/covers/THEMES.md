@@ -93,7 +93,7 @@ colour); never copy a pin or someone else's artwork. Build in HTML/CSS with `cov
 | best-ai-coding-assistants-2026-tested-and-ranked (redone Dec 2026) | County fair rosettes on gingham | Pinterest rosettes, 2026-12-17 |
 | brag-claude-code-launch-video-skill (redone Dec 2026) | Pop art comic panel | Pinterest pop-art megaphones, 2026-12-17 |
 | cursor-vs-claude-code-comparison (redone Dec 2026) | Tennis court from above | Pinterest tennis courts, 2026-12-17 |
-| google-maps-scraper-kit-claude-code-review (redone Dec 2026) | Folded city map | Pinterest folded topographic maps, 2026-12-17 |
+| google-maps-scraper-kit-claude-code-review (redone Dec 2026, text updated 28 Dec) | Folded city map | Pinterest folded topographic maps, 2026-12-17 |
 | how-to-self-host-n8n-installation-guide (redone Dec 2026) | Recipe card with a pot | Pinterest retro recipe cards, 2026-12-17 |
 | hyperframes-heygen-html-to-video-ai-agents (redone Dec 2026) | 35mm contact strips | Pinterest film contact sheets, 2026-12-17 |
 | n8n-vs-zapier-vs-make-comparison (redone Dec 2026) | Coin-op washers | Pinterest laundromats, 2026-12-17 |
