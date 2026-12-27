@@ -4,7 +4,7 @@ seo_title: "What Is OpenClaw? Cost, Setup and 723 Security Advisories"
 description: "OpenClaw is a free, open-source AI assistant that runs on your computer and answers in your chat apps. I counted its 723 security advisories to see how safe it is."
 author: oceanofanything
 date: 2026-02-16
-last_modified_at: 2026-12-23 12:00:00 +0530
+last_modified_at: 2026-12-28 02:30:00 +0530
 categories: [Artificial Intelligence, LLMs, news]
 tags: [OpenClaw, browser automation, AI safety, cybersecurity]
 image:
@@ -30,7 +30,7 @@ You may have met it under another name. It was called Clawdbot, then Moltbot, be
 | Licence | MIT |
 | GitHub repository created | 24 November 2025 |
 | GitHub stars | about 396,600 |
-| Latest stable version | 2026.12.18, released 22 December |
+| Latest stable version | 2026.12.21, released 25 December |
 | Stable releases so far | 177 |
 | Runs on | macOS, Windows, Linux, plus iOS and Android apps |
 | Needs | Node.js 24.16 or newer, and an AI model |
@@ -78,7 +78,7 @@ There were none in July, August, October or December.
 
 **Is 723 bad?** It's a high number, but it doesn't prove OpenClaw is less safe than a tool that publishes nothing. A project with this many users gets a lot of researchers looking at it, and this one publishes small problems too. What the number does tell you is that an old copy is a risk. Of the 723, 487 were fixed in versions newer than 2026.3.1, and 102 in versions newer than 2026.6.1. A copy installed in the spring and never updated is missing hundreds of security fixes, including most of the critical ones.
 
-The newest advisory I found, from 19 November, is fixed in version 2026.10.33. Anything older is missing at least one published security fix.
+The newest advisory I found, from 19 November, is [fixed in 2026.10.33 and 2026.11.4](https://github.com/openclaw/openclaw/security/advisories/GHSA-pw3x-g8v8-fvj2). Versions 2026.11.1 to 2026.11.3 still have the flaw, and anything older than 2026.10.33 is missing at least one published security fix.
 
 You can check the count yourself with the GitHub command line tool:
 
@@ -149,7 +149,7 @@ It can be reasonably safe on a separate machine, kept up to date, with the sandb
 
 ### Which version of OpenClaw should I run?
 
-The latest stable one. At a minimum, 2026.10.33, which fixes the newest advisory published as of 23 December 2026.
+The latest stable one. At a minimum, use 2026.10.33 or, if you're on a 2026.11 version, 2026.11.4. Both fix the newest advisory published as of 28 December 2026.
 
 ## How I counted
 
