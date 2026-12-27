@@ -59,3 +59,7 @@ Data-backed roundup (11,223 new repos, top 300 activity-checked, 14 picks). Time
 ## 2026-12-26 — Pre-publication recheck: open-source AI coding agents (goes live 2026-12-28)
 
 Figures were from 8 December. The recheck found that Cline is joining Replit (sign-ups closed 16 December, credits and ClinePass end 15 January 2027), so the VS Code pick changed to Kilo Code; Kilo's 5% credit fee is gone; stars, releases and the cover now show 26 December. The two live posts that recommend Cline got a note. No measurement. Time: about 15 min.
+
+## 2026-12-27 — Fact corrections in seven older posts
+
+A check of 664 facts in the 65 posts dated before 28 October found 29 that differ from the maker's page and 42 out of date. Eight of them, in seven posts, were confirmed at the source and fixed: Google Maps scraper kit (now its own engine and AGPL-3.0, update note only), Claude Code 2.0 date, n8n licence, n8n Cloud behaviour at the cap, retired Hetzner CX22, GPT-5.6 names in OpenClaw, Grok 4.5 date in Cursor, WHOOP's upgrade rule. The rest, and a rewrite of the Google Maps post, are still open. No measurement. Time: about 15 min.

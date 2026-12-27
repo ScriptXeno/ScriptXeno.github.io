@@ -23,7 +23,7 @@ The real release is 2026.8.1-beta.2, shipped August 15, 2026, and when this was 
 
 ### What actually shipped
 
-Per the release notes on GitHub, 2026.8.1-beta.2 covers six things: secret egress host binding, browser extension relay security, a provenance requirement for arbitrary executable plugin sources, macOS app profile isolation, atomic model and runtime switching (adding GPT-5.6 Ultra across three thinking-effort tiers OpenClaw calls Sol, Terra, and Luna), and SQLite snapshot backup and restore through a new `openclaw backup sqlite` command set. Gateway reliability also got attention, with message delivery across Telegram, Signal, and Slack now meant to survive a gateway restart without dropping in-flight messages.
+Per the release notes on GitHub, 2026.8.1-beta.2 covers six things: secret egress host binding, browser extension relay security, a provenance requirement for arbitrary executable plugin sources, macOS app profile isolation, atomic model and runtime switching (adding the GPT-5.6 models Sol, Terra and Luna, with [Ultra as a thinking level](https://github.com/openclaw/openclaw/pull/98021)), and SQLite snapshot backup and restore through a new `openclaw backup sqlite` command set. Gateway reliability also got attention, with message delivery across Telegram, Signal, and Slack now meant to survive a gateway restart without dropping in-flight messages.
 
 Three of those six are security-relevant in the sense this blog cares about. The other three, model switching, snapshots, and gateway durability, are reliability and feature work that happen to ship in the same release. Worth knowing so you do not read a longer security changelog than there actually is.
 

@@ -20,7 +20,7 @@ The launch of **Whoop 5.0** has stirred more frustration than fanfare, as custom
 
 Earlier this week, Whoop revealed its latest **fitness tracker model**, initially offering users two options: extend their subscription by **12 months** or pay a **one-time upgrade fee** — $49 for the standard version and $79 for the one with **EKG sensors**.
 
-This sparked immediate backlash from loyal members, especially since the company's long-standing promise was clear — **free hardware upgrades** for users with at least **six months of membership**. That’s been a major selling point for Whoop’s **premium-priced subscription model**, which ranges between **$199 and $359 annually**.
+This sparked immediate backlash from loyal members. A WHOOP blog article had promised **free hardware upgrades** after **six months of membership**. WHOOP later [said that article was wrong](https://www.community.whoop.com/t/clarifying-and-updating-our-upgrade-policy/756) and that the rule had been six months or more *remaining* on the membership. Upgrades had been a major selling point for Whoop’s **premium-priced subscription model**, which ranges between **$199 and $359 annually**.
 
 After the uproar, Whoop backtracked — partially.
 

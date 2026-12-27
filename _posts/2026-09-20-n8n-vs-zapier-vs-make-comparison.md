@@ -11,7 +11,7 @@ image:
   alt: "Three launderette washers for n8n, Zapier and Make with their prices and what each one counts"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: self-hosted-automation
-last_modified_at: 2026-12-03 12:00:00 +0530
+last_modified_at: 2026-12-27 10:00:00 +0530
 ---
 ## TL;DR
 
@@ -47,7 +47,7 @@ n8n's [pricing page](https://n8n.io/pricing/) lists four cloud tiers, billed ann
 - **Business**: €667/month, 40,000 executions/month, 6 shared projects, SSO/SAML/LDAP, Git-based version control.
 - **Enterprise**: custom, unlimited shared projects, 200+ concurrent executions.
 
-Every cloud tier includes unlimited users, unlimited workflows, and every integration: no premium-app gating, which is a real differentiator from the other two. The bigger story is the **self-hosted Community Edition**: free, open-source under n8n's fair-code license, with no cap on executions. You pay only for the server, commonly cited around $4-7/month on a small VPS ([nocode.mba](https://www.nocode.mba/articles/n8n-pricing), [goodspeed.studio](https://goodspeed.studio/blog/n8n-pricing)). Our [self-hosted n8n installation guide](/posts/how-to-self-host-n8n-installation-guide/) covers the Docker Compose setup, VPS sizing and the encryption-key mistake that breaks saved credentials. As of December 3, 2026, n8n's pricing page lists Business as self-hosted only, with a waitlist for a hosted version ([n8n pricing](https://n8n.io/pricing/)).
+Every cloud tier includes unlimited users, unlimited workflows, and every integration: no premium-app gating, which is a real differentiator from the other two. The bigger story is the **self-hosted Community Edition**: free under n8n's [fair-code license](https://github.com/n8n-io/n8n/blob/master/LICENSE.md) (the source is public, but it isn't an open-source license), with no cap on executions. You pay only for the server, commonly cited around $4-7/month on a small VPS ([nocode.mba](https://www.nocode.mba/articles/n8n-pricing), [goodspeed.studio](https://goodspeed.studio/blog/n8n-pricing)). Our [self-hosted n8n installation guide](/posts/how-to-self-host-n8n-installation-guide/) covers the Docker Compose setup, VPS sizing and the encryption-key mistake that breaks saved credentials. As of December 3, 2026, n8n's pricing page lists Business as self-hosted only, with a waitlist for a hosted version ([n8n pricing](https://n8n.io/pricing/)).
 
 ### Zapier
 

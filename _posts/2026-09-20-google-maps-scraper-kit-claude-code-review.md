@@ -14,6 +14,9 @@ hub: email-outreach
 ---
 ## TL;DR
 
+> **Update:** this review describes version 1 of the kit, as it stood in September 2026. Since version 2.0 the kit runs on its own Python engine and no longer needs Docker or gosom's scraper. Releases after 2.3.2 are licensed under AGPL-3.0 with a commercial option, while 2.3.2 and earlier stay MIT. See the kit's [README](https://github.com/Mahanaicoach/google-maps-scraper-kit) and [CREDITS.md](https://github.com/Mahanaicoach/google-maps-scraper-kit/blob/master/CREDITS.md) for what applies now.
+{: .prompt-info }
+
 - **It's a thin wrapper, not a new scraper.** [google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) is Docker Compose, two helper scripts, and a Claude Code Skill built around [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper), a much older, MIT-licensed engine with 5,943 stars and 942 forks. The kit's own [CREDITS.md](https://github.com/Mahanaicoach/google-maps-scraper-kit/blob/master/CREDITS.md) says as much.
 - **Real code activity stopped June 29, 2026 — the "last pushed" date is misleading.** The repo shows a September 7 push, but that commit is on an unrelated branch (a personal marketing-carousel skill for the maintainer's own use) that never touched the scraper and was never merged. The four commits that built the actual kit all landed June 21–29.
 - **All three open pull requests are real bug reports from strangers, and none are merged.** Two fix a broken macOS setup path (an unbound-variable bash crash, a dead Playwright driver CDN); one bumps a pinned Docker image tag to stop jobs from hanging forever. As of this writing, the maintainer hasn't commented on any of them.
