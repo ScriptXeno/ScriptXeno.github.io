@@ -106,9 +106,8 @@ The free models work without an account, but their terms differ a lot. This is w
 
 | Free model | What happens to your data |
 | --- | --- |
-| DeepSeek V4.1 Flash 1214, Hy4 flash | Not kept and not used for training |
+| DeepSeek V4.1 Flash 1214, Hy4.1 flash | Not kept and not used for training |
 | Muse Ember 1.1 | Not used for training, kept for 30 days |
-| SubQ Savant 1.4 | Not used for training, but kept and may be reviewed for misuse |
 | Big Pickle, Flint 1.1 | May be used to improve the model |
 | Tidepool Alpha, Iceman | Kept and used to improve the model |
 | Nemotron 3.5 Lightning, Nemotron 3.5 Super VL | Logged by NVIDIA. The terms say not to submit personal or confidential data |

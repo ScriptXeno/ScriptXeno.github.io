@@ -11,7 +11,7 @@ image:
   alt: "Jukebox title strips listing 15 trending GitHub repositories with the stars each gained in two weeks"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
-last_modified_at: 2026-12-23 12:00:00 +0530
+last_modified_at: 2026-12-28 02:00:00 +0530
 ---
 
 **Orca is the fastest-growing repo on this list.** It gained 39,983 stars between 8 and 22 December 2026. T3 Code (15,875), REA (14,845), HyperFrames (14,829) and Matt Pocock's skills (13,026) come next. All five are tools for AI coding agents, or built to be used by one.
@@ -34,7 +34,7 @@ Data from the GitHub API, 22 December 2026, 20:29 UTC. None of the 20 is archive
 | [Ponytail](https://github.com/DietrichGebert/ponytail) | 11,409 (5.5%) | 218,263 | 12,889 | MIT | 12 Dec 2026 | 14 Dec 2026 | 186 | Jun 2026 |
 | [ECC](https://github.com/affaan-m/ECC) | 7,942 (2.5%) | 326,756 | 47,687 | MIT | 1 Oct 2026 | 22 Dec 2026 | 120 | Jan 2026 |
 | [Superpowers](https://github.com/obra/superpowers) | 7,659 (2.3%) | 342,302 | 30,324 | MIT | 12 Dec 2026 | 12 Dec 2026 | 173 | Oct 2025 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 6,663 (2.3%) | 298,798 | 37,669 | MIT | none | 17 Dec 2026 | off | Aug 2026 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 6,663 (2.3%) | 298,798 | 37,669 | MIT | pre-releases only | 17 Dec 2026 | off | Aug 2026 |
 | [Graphify](https://github.com/Graphify-Labs/graphify) | 5,646 (3.6%) | 163,953 | 15,851 | Apache-2.0 | 20 Dec 2026 | 20 Dec 2026 | 955 | Apr 2026 |
 | [Anthropic's skills](https://github.com/anthropics/skills) | 5,206 (2.5%) | 210,867 | 24,611 | Per skill (see note) | none | 22 Dec 2026 | 499 | Sep 2025 |
 | [OpenCode](https://github.com/anomalyco/opencode) | 3,606 (1.6%) | 235,327 | 32,433 | MIT | 22 Dec 2026 | 22 Dec 2026 | 3,203 | Apr 2025 |
@@ -113,7 +113,7 @@ What changed this time:
 
 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) is DeepSeek AI's agent harness, where everything is a plugin. `npx @deepseek-ai/dsh web` starts a local web UI.
 
-**Good for:** people who like to rewire their tools. **Know first:** it's a developer preview with no GitHub release yet. The README warns of breaking changes and asks you to read its safety notice before you run it.
+**Good for:** people who like to rewire their tools. **Know first:** it's a developer preview, and every GitHub release so far is marked as a pre-release. The README warns of breaking changes and asks you to read its safety notice before you run it.
 
 ### OpenClaw
 

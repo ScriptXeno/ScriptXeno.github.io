@@ -138,7 +138,7 @@ There's migration tooling and HeyGen claims around 80% of a typical composition 
 The GitHub numbers (about 96,800 stars and nearly 6 million monthly npm downloads as of December 7, 2026) are real. Organic community discussion is not: our September searches found zero threads across nine major subreddits, and no Hacker News submission has passed 6 points. Treat the stars as vendor-distribution reach, not a grassroots signal.
 
 **What can HyperFrames render to, and where?**
-MP4, MOV, WebM, GIF, and PNG, including 4K/HDR, either locally or via AWS Lambda and GCP Cloud Run, with deployment templates for Vercel, Cloudflare, and Modal.
+MP4, MOV, WebM, GIF, and PNG, either locally or via AWS Lambda and GCP Cloud Run. HDR works for MP4 only, and only when you render locally ([HDR guide](https://hyperframes.heygen.com/guides/hdr)). It also comes with deployment templates for Vercel, Cloudflare, and Modal.
 
 **Is this good for professional video editing work?**
 HeyGen's own engineers say no, directly — it isn't trying to replace a professional NLE like Premiere or Resolve. It's built for programmatic, template-driven, and agent-authored video, not frame-accurate manual editing.

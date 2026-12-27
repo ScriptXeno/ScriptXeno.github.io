@@ -110,7 +110,7 @@ This tool doesn't just stop at fonts. You can fine-tune:
 
 - **Font size** (default is 10)
 - **Ink color** (blue, black, and custom)
-- **Page size** (A4, etc.)
+- **Page size** (A4 only)
 - **Shadow effects** and **image resolution**
 
 These options give your output the polished, authentic feel of real handwriting on paper.

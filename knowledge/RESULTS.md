@@ -63,3 +63,7 @@ Figures were from 8 December. The recheck found that Cline is joining Replit (si
 ## 2026-12-27 — Fact corrections in seven older posts
 
 A check of 664 facts in the 65 posts dated before 28 October found 29 that differ from the maker's page and 42 out of date. Eight of them, in seven posts, were confirmed at the source and fixed: Google Maps scraper kit (now its own engine and AGPL-3.0, update note only), Claude Code 2.0 date, n8n licence, n8n Cloud behaviour at the cap, retired Hetzner CX22, GPT-5.6 names in OpenClaw, Grok 4.5 date in Cursor, WHOOP's upgrade rule. The rest, and a rewrite of the Google Maps post, are still open. No measurement. Time: about 15 min.
+
+## 2026-12-28: Fact corrections in 23 posts, docker-mailserver guide moved to version 18
+
+Second part of the 27 December fact check. Each fact was confirmed at the maker's page or GitHub first. The largest: the docker-mailserver guide now covers 18.0.1 (security fix for every version since 10.3.0), and its config download works again (the project removed `mailserver.env` from master on 26 December). Also corrected: Zapier's app count and default AI tier, n8n's integration count and licence wording, Make's plan names (its pricing page refuses scripts, so the 3 December figures stay, with a note that the help centre still lists Core, Pro and Teams), stars and releases of 11 coding agents, ClawHub's free-skills rule, HyperFrames HDR limits. Not adopted: "25 MB message limit" for docker-mailserver; the 18.0.1 source still says 10 MB. No measurement. Time: about 40 min.

@@ -3,7 +3,7 @@ title: Best Free AI Coding Tools in 2026 for Solo Developers (No Credit Card Nee
 description: "AI coding tools with real no-credit-card free tiers, rechecked for November 2026, plus 11 free and open-source Claude Code alternatives compared."
 author: oceanofanything
 date: 2026-08-19
-last_modified_at: 2026-11-30 12:30:00 +0530
+last_modified_at: 2026-12-28 02:00:00 +0530
 categories: [AI Tools, AI, Developer Platforms]
 tags: [OpenCode, GitHub Copilot, Claude Code, ai coding tools]
 image:
@@ -39,11 +39,11 @@ The weak spot is the credit allowance. GitHub moved every Copilot plan to usage-
 
 ### OpenCode plus Opencode Zen's free models: the option most lists underweight
 
-This is where ScriptXeno's coverage differs from the generic listicle format. OpenCode is a fully open-source, terminal-first coding agent that isn't tied to any single model provider (our [full OpenCode overview](/posts/opencode-open-source-ai-agent/) covers the architecture and how it compares to Claude Code and Cursor in more depth). Opencode Zen is the model gateway built into it, which OpenCode's docs now call OpenCode Console. On 30 November 2026 its catalog listed a dozen free models, including Big Pickle, DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free and two Nemotron 3.5 models ([OpenCode Console models](https://opencode.ai/docs/console/models/)).
+This is where ScriptXeno's coverage differs from the generic listicle format. OpenCode is a fully open-source, terminal-first coding agent that isn't tied to any single model provider (our [full OpenCode overview](/posts/opencode-open-source-ai-agent/) covers the architecture and how it compares to Claude Code and Cursor in more depth). Opencode Zen is the model gateway built into it, which OpenCode's docs now call OpenCode Console. On 28 December 2026 its docs listed 11 free models, including Big Pickle, DeepSeek V4.1 Flash 1214 Free, MiMo-V2.6-Flash Free and two Nemotron 3.5 models ([OpenCode Console models](https://opencode.ai/docs/console/models/)).
 
 Read the fine print on those, though. The docs say most free models are free "for a limited time", work only inside OpenCode, and come with different data rules: some providers keep zero data, while others retain prompts and use them to improve the model during the free period, and the Nemotron trials say not to submit personal or confidential data. The docs don't publish a daily request cap for the free models, and they don't say whether you need a card to use them; paid models in the same gateway need billing details and credits.
 
-The other caveat, which we broke down in detail in our [Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/), is that none of those free models are Claude. You get a Claude Code-style agent, but the model writing your code on the free tier is an open-weight model from another provider. If you specifically want real Claude models without paying $100 to $200 a month for Claude Max, our [Opencode Zen setup guide](/posts/claude-code-unlimited-opencode-zen/) walks through pointing Claude Code at Zen's pay-as-you-go rates instead, which is a different, non-free tier but still far cheaper than a flat subscription for light and moderate use. For a solo developer who just wants an agent that can read a repo, run tests, and iterate, though, the free models cost nothing.
+The other caveat, which we broke down in detail in our [Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/), is that none of those free models are Claude. You get a Claude Code-style agent, but the model writing your code on the free tier is an open-weight model from another provider. If you specifically want real Claude models without paying $100 a month for Claude Max or $200 for Claude Ultra, our [Opencode Zen setup guide](/posts/claude-code-unlimited-opencode-zen/) walks through pointing Claude Code at Zen's pay-as-you-go rates instead, which is a different, non-free tier but still far cheaper than a flat subscription for light and moderate use. For a solo developer who just wants an agent that can read a repo, run tests, and iterate, though, the free models cost nothing.
 
 ### Cursor's free plan: fine for evaluation, thin for daily use
 
@@ -59,7 +59,7 @@ Windsurf (the product formerly branded as Codeium) became Devin Desktop on June 
 
 ### Google Antigravity: what replaced the old free Gemini tools
 
-Since Gemini Code Assist for individuals and the free tier of Gemini CLI no longer serve requests, Antigravity is Google's current free answer for solo developers, and it's worth including here because so many older lists still point at the products it replaced. The Individual plan costs $0 and includes parallel background agents, subagents, browser use and scheduled tasks, running on Gemini 4 Hydrogen and Gemini 3.8 Flash. The free plan also listed Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b, but Google's pricing page marks all three "Will be removed on November 30, 2026" ([Antigravity pricing](https://antigravity.google/pricing)). The terminal version, Antigravity CLI (`agy`), is the free replacement for Gemini CLI.
+Since Gemini Code Assist for individuals and the free tier of Gemini CLI no longer serve requests, Antigravity is Google's current free answer for solo developers, and it's worth including here because so many older lists still point at the products it replaced. The Individual plan costs $0 and includes parallel background agents, subagents, browser use and scheduled tasks, running on Gemini Helium and Gemini Hydrogen. Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b, which Google had marked for removal on November 30, 2026, are no longer on its pricing page; Claude models now start with the paid plans ([Antigravity pricing](https://antigravity.google/pricing)). The terminal version, Antigravity CLI (`agy`), is the free replacement for Gemini CLI.
 
 Treat Antigravity as a free way to try Google's current coding agent, not as a stable daily driver you can plan around long term. The quota has already been cut once, and Google has changed the terms on this category of product twice in one year. Our earlier [look at Google Antigravity](/posts/google-antigravity/) covers what the tool does and how it started.
 
@@ -77,21 +77,21 @@ Claude Code isn't on the free list above because Anthropic's Free plan doesn't i
 
 If either of those is why you're looking for an alternative, there are now plenty of open-source terminal and IDE agents that do the same basic job: read your repo, edit files, run commands and loop on the results. Keep in mind that "open source" and "free" mean different things here. The agent is usually free. The model behind it usually isn't, unless you run one locally or use a gateway's free models.
 
-The stars and releases below come from the GitHub API on 30 November 2026. We haven't benchmarked these tools against each other for this post, so read the table as a map of what each one offers, not a ranking.
+The stars and releases below come from the GitHub API on 28 December 2026. We haven't benchmarked these tools against each other for this post, so read the table as a map of what each one offers, not a ranking.
 
 | Tool | Where it runs | License | Free path | Local models | Windows | GitHub stars | Latest release |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [OpenCode](https://github.com/anomalyco/opencode) | Terminal, desktop app | MIT | Free models in its own gateway | Yes: Ollama, LM Studio, vLLM | Yes | 230,177 | v1.19.6, 17 Nov 2026 |
-| [Codex CLI](https://github.com/openai/codex) | Terminal, IDE, desktop app | Apache-2.0 | ChatGPT Free plan includes Codex | Yes: `--oss` with Ollama or LM Studio | Yes | 136,882 | rust-v0.172.0, 24 Nov 2026 |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Terminal | Apache-2.0 | None since 18 Jun 2026 | No | Yes | 109,427 | v0.71.1, 24 Nov 2026 |
-| [Cline](https://github.com/cline/cline) | VS Code, terminal, desktop app | Apache-2.0 | Free tool, bring your own model | Yes: Ollama, LM Studio | Yes | 72,001 | v4.1.28, 26 Nov 2026 |
-| [Goose](https://github.com/aaif-goose/goose) | Terminal, desktop app | Apache-2.0 | Free tool, bring your own model | Yes: loads local models directly | Yes | 57,162 | v1.61.1, 26 Nov 2026 |
-| [Aider](https://github.com/Aider-AI/aider) | Terminal | Apache-2.0 | Free tool, bring your own model | Yes: Ollama | Yes | 50,321 | v0.86.0, 9 Aug 2025 |
-| [Qwen Code](https://github.com/QwenLM/qwen-code) | Terminal, desktop app | Apache-2.0 | Free OAuth tier ended 15 Apr 2026 | Yes: Ollama, vLLM | Yes | 31,051 | v0.29.1, 29 Nov 2026 |
-| [Crush](https://github.com/charmbracelet/crush) | Terminal | FSL-1.1-MIT (source available) | Free tool, bring your own model | Yes: Ollama via provider config | Yes: PowerShell, WSL | 29,240 | v0.104.0, 27 Nov 2026 |
-| [Kilo Code](https://github.com/Kilo-Org/kilocode) | VS Code, JetBrains, CLI | MIT | Free plan with "Auto Free" models | Yes: Ollama, LM Studio | Yes | 28,167 | v7.8.40, 27 Nov 2026 |
-| [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code) | Terminal, ACP editors | MIT | No free tier documented | Not documented | Yes, with Git for Windows | 8,332 | 2.8.1, 26 Nov 2026 |
-| [Roo Code](https://github.com/RooCodeInc/Roo-Code) | VS Code | Apache-2.0 | Archived, no longer maintained | n/a | n/a | 24,234 | v3.54.0, 15 May 2026 |
+| [OpenCode](https://github.com/anomalyco/opencode) | Terminal, desktop app | MIT | Free models in its own gateway | Yes: Ollama, LM Studio, vLLM | Yes | 236,865 | v2.6.7, 22 Dec 2026 |
+| [Codex CLI](https://github.com/openai/codex) | Terminal, IDE, desktop app | Apache-2.0 | ChatGPT Free plan includes Codex | Yes: `--oss` with Ollama or LM Studio | Yes | 140,283 | rust-v0.180.0, 23 Dec 2026 |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Terminal | Apache-2.0 | None since 18 Jun 2026 | No | Yes | 110,310 | v0.74.1, 17 Dec 2026 |
+| [Cline](https://github.com/cline/cline) | VS Code, terminal, desktop app | Apache-2.0 | Free tool, bring your own model | Yes: Ollama, LM Studio | Yes | 72,395 | v4.1.30, 16 Dec 2026 |
+| [Goose](https://github.com/aaif-goose/goose) | Terminal, desktop app | Apache-2.0 | Free tool, bring your own model | Yes: loads local models directly | Yes | 58,279 | v1.64.0, 17 Dec 2026 |
+| [Aider](https://github.com/Aider-AI/aider) | Terminal | Apache-2.0 | Free tool, bring your own model | Yes: Ollama | Yes | 50,627 | v0.86.0, 9 Aug 2025 |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | Terminal, desktop app | Apache-2.0 | Free OAuth tier ended 15 Apr 2026 | Yes: Ollama, vLLM | Yes | 31,617 | v0.32.0, 26 Dec 2026 |
+| [Crush](https://github.com/charmbracelet/crush) | Terminal | FSL-1.1-MIT (source available) | Free tool, bring your own model | Yes: Ollama via provider config | Yes: PowerShell, WSL | 29,879 | v1.2.1, 24 Dec 2026 |
+| [Kilo Code](https://github.com/Kilo-Org/kilocode) | VS Code, JetBrains, CLI | MIT | Free plan with "Auto Free" models | Yes: Ollama, LM Studio | Yes | 28,416 | v7.11.3, 23 Dec 2026 |
+| [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code) | Terminal, ACP editors | MIT | No free tier documented | Not documented | Yes, with Git for Windows | 8,504 | 2.11.1, 27 Dec 2026 |
+| [Roo Code](https://github.com/RooCodeInc/Roo-Code) | VS Code | Apache-2.0 | Archived, no longer maintained | n/a | n/a | 24,217 | v3.54.0, 15 May 2026 |
 
 ### Which one to try first
 
@@ -119,7 +119,7 @@ This comparison mostly ended on 18 June 2026. Gemini CLI's own README now says i
 
 ### Claude Code alternatives for local LLMs
 
-If the reason you want an alternative is to keep code on your own machine, OpenCode, Aider, Goose, Crush, Cline, Kilo Code, Codex CLI and Qwen Code can all talk to a local model. Ollama also documents a way to point Claude Code itself at a local model with `ollama launch claude`, and recommends a context window of at least 64k tokens ([Ollama Claude Code docs](https://docs.ollama.com/integrations/claude-code)). Context length is where local setups usually go wrong: Aider's docs warn that Ollama defaults to a 2k context window and silently drops anything past it ([Aider Ollama docs](https://aider.chat/docs/llms/ollama.html)).
+If the reason you want an alternative is to keep code on your own machine, OpenCode, Aider, Goose, Crush, Cline, Kilo Code, Codex CLI and Qwen Code can all talk to a local model. Ollama also documents a way to point Claude Code itself at a local model with `ollama launch claude`, and recommends a context window of at least 64k tokens ([Ollama Claude Code docs](https://docs.ollama.com/integrations/claude-code)). Context length is where local setups usually go wrong: Ollama sets the default by your graphics memory, and below 24 GiB it's only 4k tokens ([Ollama context length docs](https://docs.ollama.com/context-length)). Aider's docs warn that Ollama silently drops anything past the limit ([Aider Ollama docs](https://aider.chat/docs/llms/ollama.html)).
 
 Two newer projects from our [fall 2026 trending GitHub repos roundup](/posts/trending-github-repos-fall-2026/) are worth a look here. Strata is a local runner aimed at big models on consumer hardware, and magpie pools the AI plans, API keys and local models you already have behind one local gateway so any agent can use them.
 
@@ -139,7 +139,7 @@ For the free tiers named in the first half of this post, yes. GitHub Copilot Fre
 
 ### Which of these lets me use real Claude models for free?
 
-None of them, reliably. Copilot Free picks models for you through auto selection, so you can't choose Claude. Antigravity's free plan listed Claude Sonnet 4.6 and Opus 4.6, but Google marked both for removal on 30 November 2026. Opencode Zen's free tier runs models from other providers, not Claude, as we detail in our cost calculator post. If you want Sonnet or Opus specifically, Zen's pay-as-you-go rates are a pass-through of Anthropic's own pricing and usually far cheaper than a flat Claude Max subscription for light to moderate use.
+None of them, reliably. Copilot Free picks models for you through auto selection, so you can't choose Claude. Antigravity's free plan used to list Claude Sonnet 4.6 and Opus 4.6, but now offers only Gemini models. Opencode Zen's free tier runs models from other providers, not Claude, as we detail in our cost calculator post. If you want Sonnet or Opus specifically, Zen's pay-as-you-go rates are a pass-through of Anthropic's own pricing and usually far cheaper than a flat Claude Max subscription for light to moderate use.
 
 ### What is the best free Claude Code alternative?
 

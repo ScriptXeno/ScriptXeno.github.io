@@ -49,7 +49,7 @@ Our [security guide](/posts/why-openclaw-is-dengerous/) also covers exposed and 
 
 ### Should you update for this
 
-If you are running OpenClaw with external secrets or a paired browser extension, yes (it has since shipped as a stable release, and as of December 7, 2026 the [latest release](https://github.com/openclaw/openclaw/releases) is 2026.12.4), since host binding closes a real credential-exfiltration path with essentially no downside. If your concern is the skill marketplace, this release changes nothing about your risk, and the vetting habits from our checklist still apply exactly as before. Treat 2026.8.1 as a genuine but partial security update: real progress on secrets and browser pairing, silence on the marketplace problem that has caused the most actual damage.
+If you are running OpenClaw with external secrets or a paired browser extension, yes (it has since shipped as a stable release, and as of December 28, 2026 the [latest release](https://github.com/openclaw/openclaw/releases) is 2026.12.21), since host binding closes a real credential-exfiltration path with essentially no downside. If your concern is the skill marketplace, this release changes nothing about your risk, and the vetting habits from our checklist still apply exactly as before. Treat 2026.8.1 as a genuine but partial security update: real progress on secrets and browser pairing, silence on the marketplace problem that has caused the most actual damage.
 
 ### What changed since
 

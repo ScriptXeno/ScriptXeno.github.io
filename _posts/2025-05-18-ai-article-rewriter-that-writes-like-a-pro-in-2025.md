@@ -207,7 +207,7 @@ Yes, the code is open-source under the MIT License. You only need an OpenAI API 
 
 ### **2. Can I rewrite multiple articles at once?**
 
-Unfortunately, no. But batch processing is on the roadmap for future updates.
+Yes. The tool can [select and process several files](https://github.com/OCEANOFANYTHING/ai-human-like-article-rewriter#readme) from one input folder.
 
 ### **3. Is the output SEO-friendly?**
 

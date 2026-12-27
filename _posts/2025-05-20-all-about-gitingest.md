@@ -11,7 +11,7 @@ image:
   alt: "Worn purple paperback titled Gitingest: a whole GitHub repo your LLM can read in one text file"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
-last_modified_at: 2026-12-23 12:00:00 +0530
+last_modified_at: 2026-12-28 02:00:00 +0530
 ---
 
 Gitingest turns a Git repository or a local folder into one text file you can paste into an AI chat. The fastest way to use it is in the browser: change `hub` to `ingest` in a GitHub URL, so `github.com/owner/repo` becomes `gitingest.com/owner/repo`.
@@ -140,7 +140,7 @@ Checked on 22 December 2026 against each project's repo and docs. We didn't inst
 | | Gitingest | Repomix | code2prompt | files-to-prompt |
 |---|---|---|---|---|
 | Stars | 16,397 | 30,073 | 7,800 | 2,813 |
-| Last release | 0.3.1, Jul 2025 | 1.19.0, Nov 2026 | 4.2.0, Dec 2025 | 0.6, Feb 2025 |
+| Last release | 0.3.1, Jul 2025 | 1.19.0, Nov 2026 | 4.4.0, 27 Dec 2026 | 0.6, Feb 2025 |
 | Last commit | 16 Aug 2025 | 20 Dec 2026 | 22 Dec 2026 | 19 Feb 2025 |
 | Licence | MIT | MIT | MIT | Apache-2.0 |
 | Install with | pip | npm, Homebrew | cargo, Homebrew | pip |

@@ -23,7 +23,7 @@ This post started as launch coverage in November 2025. I rewrote it on December 
 - **VS Code fork?** The standalone Antigravity IDE is a Code - OSS fork built on Windsurf technology Google licensed (per [Thoughtworks' Technology Radar](https://www.thoughtworks.com/radar/tools/google-antigravity) and [VentureBeat](https://venturebeat.com/ai/google-antigravity-introduces-agent-first-architecture-for-asynchronous)). Google hasn't confirmed it.
 - **Antigravity in VS Code?** Yes. Install the `Google.google-antigravity` extension from the VS Code Marketplace (VS Code 1.90 or newer). It sets up the local `agy` agent service on first launch.
 - **Antigravity 2.0** (May 19, 2026) is an agent app without a code editor. The old IDE is still a separate download (standalone v2.10.0 on December 8, 2026).
-- **Free?** Yes. The free plan has a weekly agent quota with Gemini 4 Hydrogen. Google AI Pro and Ultra get bigger quotas that refresh every five hours, plus Claude models.
+- **Free?** Yes. The free plan has a weekly agent quota with Gemini Helium and Gemini Hydrogen. Google AI Pro and Ultra get bigger quotas that refresh every five hours, plus Claude models.
 - **Browser agent:** current versions drive your own Chrome through the Chrome DevTools MCP server, or use a built-in browser in the app. There is no documented way to use Anthropic's Claude in Chrome extension with it.
 
 ## Is Antigravity a VS Code fork?
@@ -49,7 +49,7 @@ Yes, and for most people this is now the better option. Google [announced IDE ex
 | Editor | Extension version | Requirement |
 |---|---|---|
 | VS Code and VS Code Insiders | v1.14.0 | VS Code 1.90 or newer |
-| Visual Studio 2026 | v1.0.261130.0 | Windows 10 or 11 |
+| Visual Studio 2026, or 2022 (17.14 or later) | v1.0.261130.0 | Windows 10 or 11 |
 | JetBrains IDEs (IntelliJ, PyCharm, WebStorm, GoLand, CLion, Rider and others) | v1.5.0 | 2026.2.1 or newer |
 | Zed | v1.5.0 | macOS and Linux |
 | Xcode | v1.5.0 | Xcode 27 beta 6 or newer |
@@ -67,9 +67,9 @@ Per the [VS Code extension docs](https://antigravity.google/docs/ide/extensions/
 
 Google split Antigravity into several products at I/O on [May 19, 2026](https://antigravity.google/blog/google-io-2026):
 
-- **Antigravity app (v2.39.0):** a desktop "command center" for running several agents at once. It grew out of the IDE's Agent Manager and has no code editor ([InfoWorld hands-on](https://www.infoworld.com/article/4234567/hands-on-with-antigravity-2-no-ide-just-agent-chat.html)).
+- **Antigravity app (v2.43.1, December 24, 2026):** a desktop "command center" for running several agents at once. It grew out of the IDE's Agent Manager and has no code editor ([InfoWorld hands-on](https://www.infoworld.com/article/4234567/hands-on-with-antigravity-2-no-ide-just-agent-chat.html)).
 - **Antigravity IDE (standalone v2.10.0):** the original VS Code fork, still offered as its own download. Enterprise sign-in doesn't work in it, only in the app, CLI and extensions ([FAQ](https://antigravity.google/docs/faq)).
-- **Antigravity CLI (v1.5.16):** a terminal agent, installed with a curl script on macOS and Linux or a PowerShell script on Windows. It replaced Gemini CLI for consumer plans: since June 18, 2026, Gemini CLI no longer serves Google AI Pro, Ultra or free Code Assist users ([Google Developers Blog](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli)).
+- **Antigravity CLI (v1.5.30, December 12, 2026):** a terminal agent, installed with a curl script on macOS and Linux or a PowerShell script on Windows. It replaced Gemini CLI for consumer plans: since June 18, 2026, Gemini CLI no longer serves Google AI Pro, Ultra or free Code Assist users ([Google Developers Blog](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli)).
 - **Python SDK (v0.1.24):** needs Python 3.10 or newer.
 - **IDE extensions:** the table above.
 
@@ -81,7 +81,7 @@ Platforms for the app: macOS 13 or newer (Apple Silicon or Intel), Windows 10 64
 
 The free preview from launch is gone. Per the [pricing page](https://antigravity.google/pricing), as of December 2026:
 
-- **Individuals ($0):** a baseline agent quota that refreshes weekly, with Gemini 4 Hydrogen, across the app, CLI, IDE extensions and Python SDK.
+- **Individuals ($0):** a baseline agent quota that refreshes weekly, with Gemini Helium and Gemini Hydrogen, across the app, CLI, IDE extensions and Python SDK.
 - **Google AI Pro:** a higher quota that refreshes every five hours, more Gemini 4 models, Claude Sonnet 5.5 and Opus 5.5 (non-trial subscriptions only), and optional AI credit overages.
 - **Google AI Ultra:** the highest quota, refreshed every five hours, with full access to the partner models.
 - **Business (Google Cloud):** seat plans from $30 per seat per month, or pay-as-you-go with no seat fee.
@@ -127,7 +127,7 @@ The standalone IDE installs VS Code-style extensions, from Open VSX rather than 
 
 ### Is Google Antigravity free?
 
-Yes, there is a free plan with a weekly agent quota and Gemini 4 Hydrogen. Paid Google AI Pro and Ultra plans raise the quota and add Claude models.
+Yes, there is a free plan with a weekly agent quota, Gemini Helium and Gemini Hydrogen. Paid Google AI Pro and Ultra plans raise the quota and add Claude models.
 
 ### Does Antigravity work on Linux?
 

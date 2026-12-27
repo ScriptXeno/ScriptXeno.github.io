@@ -84,6 +84,8 @@ The catches: it's dual-licensed under AGPL-3.0 and a proprietary enterprise lice
 
 ## docker-mailserver
 
+**If you already run it, update to [18.0.1](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.0.1).** That release, from 24 December 2026, fixes a security hole in every version since 10.3.0.
+
 docker-mailserver (DMS) is one container with Postfix, Dovecot, Rspamd, Amavis, SpamAssassin, ClamAV, Fail2ban and Postscreen. There's no web UI and no database. You add accounts with `docker exec -ti mailserver setup email add user@example.com` and keep the rest in files, which suits a homelab kept in git.
 
 The [DMS FAQ](https://docker-mailserver.github.io/docker-mailserver/latest/faq/) recommends 1 vCore and 2 GB RAM, with 512 MB possible if ClamAV stays off (the default). ClamAV alone takes about 850 MB. Images cover amd64 and arm64, and there's an active [Helm chart](https://github.com/docker-mailserver/docker-mailserver-helm).

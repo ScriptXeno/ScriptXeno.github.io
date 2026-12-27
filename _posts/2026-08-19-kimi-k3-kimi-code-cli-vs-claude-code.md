@@ -3,7 +3,7 @@ title: "Kimi K3 and Kimi Code CLI: Is Moonshot's Free Coding Agent Worth a Look"
 description: Moonshot AI's Kimi K3 model and Kimi Code CLI get pitched as a free Claude Code alternative. Here's what the specs, pricing, license, and benchmarks actually show, verified against current sources.
 author: oceanofanything
 date: 2026-08-19
-last_modified_at: 2026-12-03 12:00:00 +0530
+last_modified_at: 2026-12-28 02:00:00 +0530
 categories: [AI Tools, AI, Developer Platforms]
 tags: [OpenCode, Claude Code, original research, ai coding tools]
 image:
@@ -35,7 +35,7 @@ Take that with the usual grain of salt that applies to any vendor's own comparis
 
 ### Pricing: cheaper, not free
 
-Through Moonshot's own API, Kimi K3 costs $3 per million input tokens and $15 per million output tokens, with cached input tokens dropping to about $0.30 per million, a 90 percent discount, and no surcharge for the full 1 million token context. Through OpenRouter, which aggregates roughly a dozen third-party hosts including Fireworks, Together, DeepInfra, and Baseten, blended pricing runs slightly lower, around $2.60 input and $13 output per million tokens. Either way, that undercuts Claude's per-token pricing by a wide margin; for the specific numbers on Claude's side, see our [Claude Code plus Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/).
+Through Moonshot's own API, Kimi K3 costs $3 per million input tokens and $15 per million output tokens, with cached input tokens dropping to about $0.30 per million, a 90 percent discount, and no surcharge for the full 1 million token context. Through OpenRouter, which aggregates roughly a dozen third-party hosts including Fireworks, Together, DeepInfra, and Baseten, customers paid far less for input on average: about $0.38 per million input tokens and $13.22 per million output tokens on December 28, 2026, because of caching and discounts ([OpenRouter](https://openrouter.ai/moonshotai/kimi-k3)). Either way, that undercuts Claude's per-token pricing by a wide margin; for the specific numbers on Claude's side, see our [Claude Code plus Opencode Zen cost calculator](/posts/claude-code-opencode-zen-cost-calculator/).
 
 The "free" part of the pitch needs a caveat. Moonshot's consumer app has a free tier, but it only includes the older K2.7 model with a handful of agent credits a month and no access to the Kimi Code agent product. Getting K3 through the hosted app requires a paid tier, priced around $19 a month and up in US pricing, with higher tiers adding more parallel agents and the full 1 million token context. What's actually free is the Kimi Code CLI software itself, since it's MIT licensed and costs nothing to download. You still need to bring your own inference: a Moonshot API key billed pay-as-you-go, a paid Kimi subscription, or another provider's API pointed at through the CLI's config.
 

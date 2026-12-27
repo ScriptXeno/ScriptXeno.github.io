@@ -11,14 +11,14 @@ image:
   alt: "Recipe card for self-hosted n8n listing 2 to 4 vCPU, 4 to 8 GB RAM, 40 to 80 GB SSD and one Docker Compose file"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: self-hosted-automation
-last_modified_at: 2026-12-27 10:00:00 +0530
+last_modified_at: 2026-12-28 02:00:00 +0530
 ---
 If you've followed an n8n self-hosting tutorial from 2024 and hit a dead link or a config that silently doesn't work, you're not doing anything wrong: n8n's docs and Docker Compose setup have both changed enough that older guides are actively stale. This is a from-scratch walkthrough based on n8n's current official docs and hosting repo, plus the pitfalls that actually show up in n8n's GitHub issues and community forum, not a fictional dry-run.
 
 ## TL;DR
 
 - n8n's [Docker Compose docs](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose) now start you on a bundled stack: n8n on SQLite, a task-runner container, and a code sandbox plus search service for the n8n Assistant. For production, the same page says to swap in Postgres and points to the `withPostgres` example in the [n8n-hosting repo](https://github.com/n8n-io/n8n-hosting), which runs **three services**: `postgres`, `n8n`, and a separate `n8n-runner`. Neither looks like the two-container setup most 2024-era tutorials still show.
-- The current stable release is [n8n 3.4.3](https://github.com/n8n-io/n8n/releases/tag/n8n@3.4.3) (December 3, 2026). From 3.0 on, `npm install n8n` and `npx n8n` no longer work for new installs; n8n ships as Docker images ([one-line setup docs](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)).
+- The current stable release is [n8n 3.7.6](https://github.com/n8n-io/n8n/releases/tag/n8n@3.7.6) (December 24, 2026). From 3.0 on, `npm install n8n` and `npx n8n` no longer work for new installs; n8n ships as Docker images ([one-line setup docs](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)).
 - Budget **2-4 vCPU / 4-8 GB RAM / 40-80 GB SSD** for a real production instance; a 1 vCPU / 2 GB box is fine for testing only ([Cherry Servers](https://www.cherryservers.com/blog/n8n-self-hosting-requirements), [Latenode](https://latenode.com/blog/low-code-no-code-platforms/n8n-setup-workflows-self-hosting-templates/n8n-system-requirements-2025-complete-hardware-specs-real-world-resource-analysis)).
 - Set `N8N_ENCRYPTION_KEY` explicitly **before** first boot and back it up somewhere durable. Losing it (or letting n8n auto-generate one inside a volume you later discard) permanently breaks every saved credential ([n8nlogic](https://n8nlogic.com/blog/n8n-environment-variables-the-complete-reference)).
 - Skip **queue mode** unless you're genuinely past tens of thousands of executions a month. It requires Postgres and Redis, and adds real operational complexity most small-business workflows don't need yet ([Enable queue mode](https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode)).

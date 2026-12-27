@@ -3,7 +3,7 @@ title: "Claude Code + Opencode Zen: Cheaper Than Claude Max, Not Unlimited"
 description: "Set up Claude Code with Opencode Zen or OpenCode Go instead of paying for Claude Max: which models work, what they cost, and the real limits as of December 2026."
 author: oceanofanything
 date: 2026-06-17
-last_modified_at: 2026-12-03 12:00:00 +0530
+last_modified_at: 2026-12-28 02:00:00 +0530
 categories: [Vibe Coding, AI Agents, AI]
 tags: [OpenCode, Claude Code, vibe coding, ai coding tools]
 image:
@@ -41,7 +41,7 @@ No. "Unlimited" here means you stop running into Claude Max's caps, not that usa
 
 ### Limits and costs
 
-- **Free models are temporary.** Each free model is listed as available "for a limited time", and the list changes. On December 3, 2026 it included Big Pickle, DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free and Nemotron 3.5 Super VL Free, plus a few stealth models. MiniMax M2.5, used in this guide's original example, was retired on August 5, 2026. Check the models endpoint before you configure anything.
+- **Free models are temporary.** Each free model is listed as available "for a limited time", and the list changes. On December 28, 2026 it included Big Pickle, DeepSeek V4.1 Flash 1214 Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free and Nemotron 3.5 Super VL Free, plus a few stealth models. MiniMax M2.5, used in this guide's original example, was retired on August 5, 2026. Check the models endpoint before you configure anything.
 - **Free models don't work from Claude Code.** The [harness docs](https://opencode.ai/docs/console/harnesses/) say free-tier chat models are only available inside OpenCode, and other harnesses, Claude Code included, get an HTTP 403 for them even with a Console API key. Use the free models in the OpenCode CLI, or point Claude Code at a paid model or a Go subscription.
 - **Pay-as-you-go is per request, plus a fee.** You buy credits up front, and each purchase carries a processing fee of 4.6% plus $0.31.
 - **The flat-rate plan has caps.** OpenCode Go costs $10/month (Go Plus is $40, Go Teams $20 per member). You can use at most 20% of your monthly allowance in any 5-hour window and 50% in a week. Go lists Claude Code as a validated client.
@@ -50,7 +50,7 @@ No. "Unlimited" here means you stop running into Claude Max's caps, not that usa
 ### Privacy
 
 - OpenCode says its paid model providers keep zero data and don't train on it, with stated exceptions: Anthropic, OpenAI and xAI keep requests for 30 days, and Google for up to 55 days.
-- Free models are where your code can be reused. During their free period, data sent to Big Pickle "may be used to improve the model", and data sent to Tidepool Alpha Free, Seaglass Alpha Free and Iceman Free "is retained and used to improve the model". NVIDIA's free Nemotron models say not to submit personal or confidential data.
+- Free models are where your code can be reused. During their free period, data sent to Big Pickle "may be used to improve the model", and data sent to Tidepool Alpha Free and Iceman Free "is retained and used to improve the model". NVIDIA's free Nemotron models say not to submit personal or confidential data.
 - In practice: keep client code, secrets and anything under NDA away from the free models.
 
 If you mainly want a free agent rather than Claude Code specifically, our list of [free AI coding tools for solo developers](/posts/best-free-ai-coding-tools-2026-solo-developers/) compares the no-card options, and the [OpenCode overview](/posts/opencode-open-source-ai-agent/) covers the CLI the free models now require. All our Claude Code guides are collected on the [Claude Code hub](/claude-code/).

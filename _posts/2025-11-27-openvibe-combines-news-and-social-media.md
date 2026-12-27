@@ -78,7 +78,7 @@ RSS support is now available across:
 * **iOS**
 * **Android**
 
-Openvibe remains **free to download** and offers **no in-app purchases** at the moment, though a subscription model is expected in the future.
+Openvibe is **free to download**, with a paid Pro plan as an in-app purchase: the US App Store lists it at $3.99 a month or $39.99 a year (checked December 28, 2026).
 
 The company is backed by:
 

@@ -46,9 +46,9 @@ An OpenClaw task isn't shaped like a coding session. It's usually shorter: read 
 
 Using Sonnet 5's blended rate, weighted toward input since most of an agent's tokens go to reading context and tool output rather than generating replies, works out to roughly $3 to $4 per million tokens total. That puts a light task at $0.02 to $0.06, a medium task at $0.06 to $0.20, and a complex task at $0.25 to $0.80. Multiply by however many tasks your business actually generates in a day, not how many you imagine it will.
 
-### 3. ClawHub skills: usually free, occasionally not
+### 3. ClawHub skills: free, but some need a paid service
 
-ClawHub is OpenClaw's official skill registry, built to work like an npm-style package index for agent capabilities. Its own listing pages don't publish a price list, and the overwhelming majority of skills are free and open source, consistent with how the ecosystem markets itself. A minority of developers monetize a skill through a paid tier or a companion product sold outside ClawHub entirely. Budget this as a small, variable line item, usually $0, occasionally a few dollars a month per skill, and check the specific listing rather than assuming a blanket price. Our earlier security piece is worth rereading here too: before installing any skill, paid or free, the same vetting and sandboxing advice applies, since the skill marketplace has already had real malware incidents. Our [security-checked guide to OpenClaw skills for small business](/posts/best-openclaw-agentskills-small-business-security-checked/) turns that into a per-skill checklist.
+ClawHub is OpenClaw's official skill registry, built to work like an npm-style package index for agent capabilities. It [doesn't support paid skills](https://docs.openclaw.ai/clawhub/skill-format) or per-skill pricing, so the skill itself costs $0. What can cost money is an outside service a skill connects to. ClawHub asks authors to state that cost in the skill's instructions, so read them before you install. Our earlier security piece is worth rereading here too: before installing any skill, paid or free, the same vetting and sandboxing advice applies, since the skill marketplace has already had real malware incidents. Our [security-checked guide to OpenClaw skills for small business](/posts/best-openclaw-agentskills-small-business-security-checked/) turns that into a per-skill checklist.
 
 ### 4. The line item most guides skip: keeping it running safely
 
@@ -58,7 +58,7 @@ None of the cost breakdowns above account for the time it takes to run OpenClaw 
 
 Putting the four line items together across three usage levels:
 
-| Usage level | Compute | Tokens | Skills | Total |
+| Usage level | Compute | Tokens | Paid services used by skills | Total |
 |---|---|---|---|---|
 | Pilot (a few light tasks a day) | $5-20 | $5-15 | $0 | $10-35/month |
 | Regular (one business function, dozens of tasks a day) | $10-25 | $30-70 | $0-10 | $40-105/month |
@@ -82,7 +82,7 @@ LLM API tokens, by a wide margin. Compute is close to fixed once you pick a serv
 We found none on the project's site on December 23, 2026. OpenClaw Enterprise exists, but it's free and you host it yourself. Various third-party companies advertise managed hosting for it; verify their pricing directly rather than treating it as an OpenClaw price.
 
 **Are ClawHub skills free?**
-Most are. A minority carry a paid tier from the developer who built them. Check the individual listing, and review any skill's permissions before installing it regardless of price.
+Yes. ClawHub doesn't support paid skills, though a skill can rely on an outside service that charges. Check the skill's instructions for that, and review any skill's permissions before installing it regardless of price.
 
 **Is OpenClaw worth it for a small business given the security concerns?**
 That depends on whether you can run it the way our security guide recommends: sandboxed, scoped, and monitored. Done properly, it's cheap. Done carelessly, the risk is the real cost, not the token bill.

@@ -12,16 +12,19 @@ image:
   alt: "Blue shipping container doors lettered docker and mailserver: one Compose file, your own mail"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: email-outreach
-last_modified_at: 2026-12-23 12:00:00 +0530
+last_modified_at: 2026-12-28 02:00:00 +0530
 ---
 
 [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) (DMS) is a complete mail server in one Docker container. It sends and receives mail with Postfix, stores it with Dovecot, and is set up with a Compose file, an environment file and a command-line tool. It's free under the MIT licence and can run in 512 MB of RAM.
 
 Pick it if you're comfortable with config files and already use a mail app such as Thunderbird. **It has no admin website and no webmail.** If you want either included, use mailcow, Mailu or Mox instead.
 
-Three defaults need changing before real use: TLS is off, spam scoring is off, and Fail2Ban is off. The steps below cover all three.
+Two defaults need changing before real use: TLS is off and Fail2Ban is off. The steps below cover both. Spam filtering with Rspamd is on by default since version 18.
 
-This guide is based on the project's docs and source code for v17.0.0, the current release as of 23 December 2026. It isn't a hands-on review.
+> **Already running it? Update to 18.0.1.** This release, from 24 December 2026, [fixes a security hole](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.0.1) in every version since 10.3.0. On a default setup with aliases, the owner of one account could sometimes log in as another account's alias. Versions 16 and 17 don't have the fix. See [updating from 17 to 18](#updating-from-version-17-to-18) first, because 18 changes a lot of settings.
+{: .prompt-warning }
+
+This guide is based on the project's docs and source code for v18.0.1, the current release as of 28 December 2026. It isn't a hands-on review.
 
 ## What you need first
 
@@ -53,7 +56,7 @@ The docs [recommend 465 and 993](https://docker-mailserver.github.io/docker-mail
 
 ## How to set up docker-mailserver
 
-Commands are from the official [usage guide](https://docker-mailserver.github.io/docker-mailserver/latest/usage/) and TLS page. Replace `example.com` with your domain throughout.
+Commands are for version 18.0.1, from the official [usage guide](https://docker-mailserver.github.io/docker-mailserver/latest/usage/) and TLS page. Replace `example.com` with your domain throughout.
 
 ### 1. Create the basic DNS records
 
@@ -64,10 +67,12 @@ Commands are from the official [usage guide](https://docker-mailserver.github.io
 ### 2. Download the two config files
 
 ```bash
-DMS_GITHUB_URL="https://raw.githubusercontent.com/docker-mailserver/docker-mailserver/master"
+DMS_GITHUB_URL="https://raw.githubusercontent.com/docker-mailserver/docker-mailserver/v18.0.1"
 wget "${DMS_GITHUB_URL}/compose.yaml"
 wget "${DMS_GITHUB_URL}/mailserver.env"
 ```
+
+The address names the release on purpose. Many guides point at `master`, where `mailserver.env` was [removed on 26 December 2026](https://github.com/docker-mailserver/docker-mailserver/pull/5026), so that download now fails with a 404.
 
 In `compose.yaml`, change `hostname: mail.example.com` to your own. Also look at the image line:
 
@@ -75,7 +80,7 @@ In `compose.yaml`, change `hostname: mail.example.com` to your own. Also look at
 image: ghcr.io/docker-mailserver/docker-mailserver:latest
 ```
 
-`latest` moves to the next major version as soon as it's out, and major versions here do break things. Use `:17` to stay on version 17 and still get its fixes. The same image is on Docker Hub as `docker.io/mailserver/docker-mailserver`.
+`latest` moves to the next major version as soon as it's out, and major versions here do break things. Use `:18` to stay on version 18 and still get its fixes. The same image is on Docker Hub as `docker.io/mailserver/docker-mailserver`.
 
 ### 3. Get a TLS certificate
 
@@ -98,28 +103,15 @@ Then add this to the `mailserver` service in `compose.yaml`, keeping the volumes
       - ./docker-data/certbot/certs/:/etc/letsencrypt
 ```
 
-**Don't skip this step.** With `SSL_TYPE` empty, which is the default, DMS accepts passwords over unencrypted connections. Its own startup log calls that ["INSECURE"](https://github.com/docker-mailserver/docker-mailserver/blob/v17.0.0/target/scripts/helpers/ssl.sh) and says not to use it in production.
+**Don't skip this step.** With `SSL_TYPE` empty, which is the default, DMS accepts passwords over unencrypted connections. Its own startup log calls that ["INSECURE"](https://github.com/docker-mailserver/docker-mailserver/blob/v18.0.1/rootfs/usr/local/lib/dms/helpers/ssl.sh) and says not to use it in production.
 
 Certificates expire, so [automate the renewal](https://docker-mailserver.github.io/docker-mailserver/latest/config/security/ssl/).
 
-### 4. Turn on spam filtering and login protection
+### 4. Turn on login protection
 
-Out of the box, DMS checks SPF, DKIM and DMARC, but neither of its spam scorers is on. The docs encourage everyone to use Rspamd, which is due to become the default. In `mailserver.env`, set:
+Since version 18, [Rspamd](https://docker-mailserver.github.io/docker-mailserver/latest/config/security/rspamd/) is on by default. It scores spam and checks SPF, DKIM and DMARC, so there's nothing to switch on. Two lines in `mailserver.env` are still worth changing:
 
-```env
-ENABLE_RSPAMD=1
-ENABLE_OPENDKIM=0
-ENABLE_OPENDMARC=0
-ENABLE_POLICYD_SPF=0
-ENABLE_AMAVIS=0
-ENABLE_SPAMASSASSIN=0
-```
-
-Rspamd takes over the jobs of the five services you're turning off, according to the [Rspamd page](https://docker-mailserver.github.io/docker-mailserver/latest/config/security/rspamd/).
-
-Two more lines are worth changing in the same file:
-
-- `ENABLE_FAIL2BAN=1` blocks IPs that keep failing to log in. Also uncomment `cap_add` and `NET_ADMIN` in `compose.yaml`, or the bans won't work.
+- `ENABLE_FAIL2BAN=1` blocks IPs that keep failing to log in. Also change `cap_add: []` in `compose.yaml` to a list with `NET_ADMIN` in it, or the bans won't work.
 - `SPOOF_PROTECTION=1` stops one user sending mail as another. The docs mark the default, off, as "not recommended".
 
 ### 5. Start it and add an account
@@ -141,14 +133,14 @@ docker exec -ti mailserver setup alias add postmaster@example.com user@example.c
 docker exec -it mailserver setup config dkim
 ```
 
-This creates a key for signing your mail. With Rspamd on, it also prints the DNS value to publish as a TXT record at `mail._domainkey.example.com`. Then add two more TXT records, starting with a DMARC policy that only reports:
+This creates a key for signing your mail. It also prints the DNS value to publish as a TXT record at `mail._domainkey.example.com`. Then add two more TXT records, starting with a DMARC policy that only reports:
 
 ```text
 example.com.         TXT  "v=spf1 mx ~all"
 _dmarc.example.com.  TXT  "v=DMARC1; p=none; rua=mailto:dmarc.report@example.com"
 ```
 
-Create the report address as an account or alias. Tighten the DMARC policy once the reports look clean. If you host more than one domain with Rspamd, run `setup config dkim domain another-example.com` for each.
+Create the report address as an account or alias. Tighten the DMARC policy once the reports look clean. If you host more than one domain, run `setup config dkim domain another-example.com` for each.
 
 Restart DMS, then send a message to a tester such as [mail-tester.com](https://www.mail-tester.com/) before you rely on the server:
 
@@ -207,10 +199,21 @@ docker compose down
 docker compose up -d
 ```
 
-- **Pull regularly, even with no new release.** The project checks daily for Debian updates and rebuilds the newest v16 and v17 images when there are some. By 16 December 2026, v17.0.0 had been rebuilt ten times. Older releases [don't get this](https://github.com/docker-mailserver/docker-mailserver/blob/v17.0.0/SECURITY.md).
-- **Expect work at major versions.** Version 16 moved to Dovecot 2.4, and custom `dovecot.cf` files in the old format won't load. Version 17 replaced Redis with Valkey, so Rspamd's learned spam data from v16 is lost.
+- **Pull regularly, even with no new release.** The project checks daily for Debian updates and rebuilds the newest v16, v17 and v18 images when there are some. Older releases [don't get this](https://github.com/docker-mailserver/docker-mailserver/blob/v18.0.1/SECURITY.md). A rebuild brings newer Debian packages, not fixes to docker-mailserver itself.
+- **Expect work at major versions.** Version 16 moved to Dovecot 2.4, and custom `dovecot.cf` files in the old format won't load. Version 17 replaced Redis with Valkey, so Rspamd's learned spam data from v16 is lost. Version 18 is covered below.
 - **Watch IPv6.** If your host has IPv6 but Docker isn't set up for it, every IPv6 visitor can appear to come from one internal address. Fail2Ban may then ban everyone at once. The [IPv6 page](https://docker-mailserver.github.io/docker-mailserver/latest/config/advanced/ipv6/) has the fix.
-- **Leave `PERMIT_DOCKER` at `none`** unless you know why you're changing it. Trusting Docker's network can turn your server into an open relay that spammers use.
+- **Leave `DMS_TRUSTED_NETWORKS` at `none`** unless you know why you're changing it. It was called `PERMIT_DOCKER` before version 18. Trusting Docker's network can turn your server into an open relay that spammers use.
+
+### Updating from version 17 to 18
+
+Read the [changelog](https://github.com/docker-mailserver/docker-mailserver/blob/v18.0.1/CHANGELOG.md) first. These are the changes most likely to catch you out:
+
+- **Spam and DKIM services switched.** Rspamd is on, and Amavis, OpenDKIM, OpenDMARC and policyd-spf are off, unless your `mailserver.env` says otherwise. To keep the old ones, set `ENABLE_RSPAMD=0` and turn each of them on.
+- **It may refuse to start over DKIM keys.** That happens when old OpenDKIM keys exist and `ENABLE_OPENDKIM` isn't set. Either keep OpenDKIM, or set it to `0` and [move your keys to Rspamd](https://docker-mailserver.github.io/docker-mailserver/latest/config/best-practices/dkim_dmarc_spf/#dkim).
+- **Two settings have new names.** `PERMIT_DOCKER` is now `DMS_TRUSTED_NETWORKS`, and `TLS_LEVEL` is now `DMS_TLS_LEVEL`. The old names are ignored, with an error in the log.
+- **Custom Dovecot files and `user-patches.sh` may break.** Most files in `/etc/dovecot/conf.d/` are gone, internal scripts have moved, and the `docker` user is now `vmail`.
+
+If you can't update yet, the project says to set `ENABLE_QUOTAS=0` and restart the container. That closes the security hole on older versions, but it also turns off mailbox limits.
 
 ## What docker-mailserver doesn't include
 
