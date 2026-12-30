@@ -4,6 +4,8 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 
 **Evidence, 2026-12-23:** GSC crawl stats for 90 days: 476 requests, 99% refresh, 1% discovery, no host errors. 55 of 72 sitemap URLs still unknown to Google, and neither github.io sitemap has ever been fetched (pending since September). Of the 4 pages requested at 02:30 only MailGrab, which Google already knew, had been crawled again by 13:10. Test started 13:20: robots.txt also lists a sitemap copy on jsDelivr (branch `sitemap`, pushed by the deploy workflow). Compare the unknown count on 2026-12-30 and 2027-01-06; if it has not moved, remove the copy.
 
+**Reading of 2026-12-30:** 75 sitemap URLs: 15 indexed, 58 unknown, 2 crawled but not indexed. No effect so far. Last reading 2027-01-06.
+
 **Rule from 2026-12-23 (ScriptXeno):** request indexing only for a post on its go-live day (and once for a post whose content changed a lot). Do not re-request old ScriptXeno posts: about 60 requests on 15-18 Dec moved none of the 55 'unknown' posts (URL Inspection API, 22 Dec: 6 of 61 posts indexed, each with an outside link). Time goes into earning outside links instead.
 
 ## The CBD Blog (first)
@@ -98,3 +100,5 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [x] https://scriptxeno.github.io/posts/how-i-run-this-blog-claude-code-mcp-server/ (corrected 2026-12-24, requested 2026-12-24 19:00-19:20)
 - [x] https://scriptxeno.github.io/posts/local-dev-checks-json-regex-jwt/ (live 2026-12-24, requested 2026-12-24 19:00-19:20)
 - [x] https://scriptxeno.github.io/posts/best-free-email-clients/ (live 2026-12-26, requested 2026-12-26 10:00)
+- [ ] https://scriptxeno.github.io/posts/best-open-source-ai-coding-agents/ (live 2026-12-28)
+- [ ] https://scriptxeno.github.io/posts/github-readme-stats-not-working/ (live 2026-12-30)

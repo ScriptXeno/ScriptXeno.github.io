@@ -1,5 +1,5 @@
-# Cover for the GitHub profile widgets post: a club trophy cabinet with nine places, two of them empty but for the dust
-# mark and a tag with the real error code. 2 of 9 is the measured share: 447 of 1,983 profiles with live widgets (22.5%).
+# Cover for the GitHub profile widgets post: a club trophy cabinet with nine places, three of them empty but for the dust
+# mark and a tag with the real error code (retest of 2026-12-30: the stats card is paused, 503).
 # Reference direction (2026-12-23): 1950s bowling-club trophy cases and engraved plaques; drawn for this post.
 # Run from tools/covers: python cover_cabinet.py, then fussybowerbird check out2/cabinet.html
 from covers import page, render
@@ -10,9 +10,8 @@ CUPS = {  # drawn standing on y=0, about 120 tall
     'star': '<path d="M0 -124L10 -98L38 -96L16 -78L24 -51L0 -66L-24 -51L-16 -78L-38 -96L-10 -98Z"/><path d="M-6 -62H6L10 -28H-10Z"/>',
     'pin': '<path d="M0 -122C13 -122 15 -106 9 -94C5 -84 20 -72 20 -54C20 -42 14 -32 9 -28H-9C-14 -32 -20 -42 -20 -54C-20 -72 -5 -84 -9 -94C-15 -106 -13 -122 0 -122Z"/>'}
 BASE = '<path d="M-26 -28H26V-16H34V0H-34V-16H-26Z"/>'
-PLACES = [('cup', 'Stats'), ('star', 'Streak'), (None, '402', 'cup', 'Trophies'), ('pin', 'Views'), ('cup', 'Icons'), ('star', 'Typing'),
+PLACES = [(None, '503', 'cup', 'Stats'), ('star', 'Streak'), (None, '402', 'cup', 'Trophies'), ('pin', 'Views'), ('cup', 'Icons'), ('star', 'Typing'),
           (None, '410', 'pin', 'Counter'), ('star', 'Quotes'), ('cup', 'Banner')]
-assert round(9 * 447 / 1983) == sum(p[0] is None for p in PLACES)
 
 
 def place(i, p):
