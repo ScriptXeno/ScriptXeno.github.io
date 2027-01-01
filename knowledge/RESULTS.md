@@ -71,3 +71,8 @@ Second part of the 27 December fact check. Each fact was confirmed at the maker'
 ## 2026-12-28: Google Maps Scraper Kit review rewritten for version 2
 
 The September review described a Docker wrapper around gosom's scraper. Version 2 has its own engine, no Docker, AGPL on the main branch (release 2.3.2 is still MIT), and has merged outside fixes. Rewritten from the repo, licence files and pull requests; about 1,500 words instead of about 3,000, new cover text. Not hands-on, and the page says so. Compare Google and Bing landings on 2027-01-25. Time: about 20 min.
+
+## 2027-01-01: Bulk email post updated, three smaller fixes
+
+`best-bulk-email-sender-free`: SendPortal added (table, short answer, own section), stars and releases of 1 January, a table of nine hosted free plans with their sending limits, the Gmail, Yahoo and Outlook.com rules, CAN-SPAM, no more advice to collect addresses for bulk mail. Corrected: phpList's hosted trial does everything a paid account does and is limited only to 300 messages a month; we had said it withholds features. Search title now "Free Open-Source Bulk Email Software, PHP and More (2027)". Before: 9 to 28 December 43 clicks, 1,889 impressions, position 12.8; "open source bulk email software php" 138 impressions in 28 days, position 3.0, 0 clicks. Compare on 2027-01-20 and 2027-01-31.
+Also: ChatGPT Go post (Google's student year closed on 31 December), achievements post links the README cards study, author link in the Bangla sales agent post taken out until the site's certificate works. Time: about 25 min.

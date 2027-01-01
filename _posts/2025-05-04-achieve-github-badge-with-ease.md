@@ -11,7 +11,7 @@ image:
   alt: "Two embroidered merit patches for the GitHub Pull Shark and Pair Extraordinaire badges"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 hub: github-projects
-last_modified_at: 2026-12-23 12:00:00 +0530
+last_modified_at: 2027-01-01 21:45:00 +0530
 ---
 **Pull Shark** comes from opening pull requests that get merged. The first tier takes two. **Pair Extraordinaire** comes from co-authored commits in a merged pull request. The first tier takes one. Ordinary work on a shared project earns both.
 
@@ -132,6 +132,8 @@ These steps are from [GitHub's docs](https://docs.github.com/en/account-and-prof
 **Just one:** open your profile, click the badge under "Achievements", then click the eye icon. You'll still see it, but nobody else will.
 
 **Private work:** on your profile, click **Contribution settings** above the calendar, then **Private contributions**. People without access see daily counts, not repository details.
+
+**Trophy card instead of a badge?** The trophies and stats cards people add to a profile README are drawn by other sites, not by GitHub, and several are down. We [tested which README cards still work](/posts/github-readme-stats-not-working/).
 
 ## Don't automate it
 

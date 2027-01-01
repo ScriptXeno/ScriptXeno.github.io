@@ -102,3 +102,4 @@ Google knew only 14 of 71 sitemap URLs on 2026-12-15 (URL Inspection API). Quota
 - [x] https://scriptxeno.github.io/posts/best-free-email-clients/ (live 2026-12-26, requested 2026-12-26 10:00)
 - [ ] https://scriptxeno.github.io/posts/best-open-source-ai-coding-agents/ (live 2026-12-28)
 - [ ] https://scriptxeno.github.io/posts/github-readme-stats-not-working/ (live 2026-12-30)
+- [ ] https://scriptxeno.github.io/posts/bangla-sales-agent-facebook-messenger/ (live 2027-01-01)

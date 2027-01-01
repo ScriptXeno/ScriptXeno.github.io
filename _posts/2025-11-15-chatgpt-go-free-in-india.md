@@ -10,7 +10,7 @@ image:
   path_sm: https://cdn.jsdelivr.net/gh/ScriptXeno/2025-11-15-chatgpt-go-free-in-india@main/cover-v2-800w.webp
   alt: "Indian matchbox label for ChatGPT Go, free in India for 12 months; the offer ended on 21 January 2026"
   lqip: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-last_modified_at: 2026-12-23 12:00:00 +0530
+last_modified_at: 2027-01-01 21:00:00 +0530
 ---
 **No, you can't get ChatGPT Go free in India any more.** OpenAI's [release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) say the 12-month promotion had ended as of 21 January 2026. Go now costs ₹399 a month.
 
@@ -21,7 +21,7 @@ If you claimed the free year in time, you keep it for 12 months from the day you
 - **You claimed it and want to stop:** cancel where you subscribed, at least 24 hours before the renewal date. [Steps are below](#how-to-cancel-chatgpt-go).
 - **You claimed it and want to keep Go:** do nothing, but check that your card or UPI mandate still works.
 - **You never claimed it:** use the free plan first. It now has unlimited text chats, so many people don't need Go.
-- **You're a university student:** Google AI Plus is free for a year if you redeem by 31 December 2026. See [the alternatives](#free-alternatives-in-india).
+- **You're a university student:** Google's free year for students has closed too. See [what is still free](#free-alternatives-in-india).
 
 Ignore anyone selling a "ChatGPT Go free year" link or code. The offer never needed a promo code, and it's closed.
 
@@ -100,7 +100,7 @@ Most of the big telecom offers have closed too.
 |---|---|---|
 | ChatGPT Free | Open | Unlimited text chats, limited uploads and images |
 | Gemini free plan | Open | Includes image generation, Deep Research and Gemini Live |
-| [Google AI Plus for students](https://gemini.google/in/students/) | **Open until 31 December 2026** | One year free for verified university students aged 18+. Needs a payment method, then ₹399 a month unless cancelled |
+| Google AI Plus for students | Closed on 31 December 2026 | Google's [student page for India](https://gemini.google/in/students/) now offers only the free plan. If you claimed the year, it renews at ₹399 a month unless you cancel |
 | Jio: Google AI Pro for 18 months | Closed on 29 October 2026 | Existing users keep it only while on a Jio unlimited 5G plan of ₹349 or more ([Beebom](https://gadgets.beebom.com/news/jio-discontinues-free-google-ai-pro-subscription-for-new-users)) |
 | Airtel: Perplexity Pro for 12 months | [Closed on 16 January 2026](https://www.perplexity.ai/help-center/en/articles/11842322-perplexity-pro-airtel-promo) | Claimed years run 12 months from activation |
 

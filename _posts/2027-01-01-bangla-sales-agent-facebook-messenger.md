@@ -331,4 +331,4 @@ Start with comment-to-DM and text replies. Add voice notes once the text flow is
 
 ---
 
-**About the author:** MD Tarek is the founder of [HaatBot AI](https://haatbotai.com/){:rel="nofollow"} (ArtXDev), a Bangladeshi f-commerce platform that helps Facebook sellers run an in-app Messenger mini-store with a 24/7 AI salesman. He writes about Messenger commerce, chatbots and automation for small businesses in Bangladesh.
+**About the author:** MD Tarek is the founder of HaatBot AI (ArtXDev), a Bangladeshi f-commerce platform that helps Facebook sellers run an in-app Messenger mini-store with a 24/7 AI salesman. He writes about Messenger commerce, chatbots and automation for small businesses in Bangladesh.
