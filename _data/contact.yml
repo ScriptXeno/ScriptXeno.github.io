@@ -22,10 +22,6 @@
   icon: 'fab fa-linkedin'
   url:  'https://linkedin.com/in/nakshatra-ranjan-saha-93a31b262'
 
-- type: stack-overflow
-  icon: 'fab fa-stack-overflow'
-  url:  'https://stackoverflow.com/users/ocean-of-anything'
-
 - type: bluesky
   icon: 'fa-brands fa-bluesky'
   url: 'https://bsky.app/profile/oceanofanything'
